@@ -12,7 +12,7 @@ Samer Sammour owns the whole commercial journey for data, AI and ERP programmes:
 
 - **Current role:** Middle East operations and regional P&L owner, 5Y Technology. Sales and delivery of data, AI and ERP programmes.
 - **Target market:** Saudi Arabia (KSA), Gulf Cooperation Council, Middle East.
-- **Experience:** 20+ years across Europe and the Middle East. About 12 years leading IT delivery and 14 years in B2B sales.
+- **Experience:** 20+ years across Europe and the Middle East. About 9 years leading IT delivery and 14 years in B2B sales.
 - **Track record:** More than USD 30 million in deals sold and delivered, for around 50 client companies. Delivered either as project manager or by leading the project managers.
 - **Organisation size:** More than 50 engineers in his organisation.
 - **Owns:** Pre-sales, deal closing, customer engagement, delivery, regional P&L.
