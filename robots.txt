@@ -35,4 +35,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://samsammour.github.io/sitemap.xml
+Sitemap: https://samersammour.com/sitemap.xml
