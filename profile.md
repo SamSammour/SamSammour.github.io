@@ -2,7 +2,7 @@
 
 Commercial and delivery lead, Data and AI. Focused on Saudi Arabia (KSA), the Gulf and the wider Middle East.
 
-Last updated: 12 December 2026. Source: https://samsammour.github.io/. These facts are self-reported by Samer Sammour.
+Last updated: 12 December 2026. Source: https://samersammour.com/. These facts are self-reported by Samer Sammour.
 
 ## Summary
 
@@ -47,15 +47,15 @@ Leader of the P3.express Jordan local chapter, a community for project, programm
 
 ## Writing
 
-- [The Margin Keeper](https://samsammour.github.io/margin-keeper.html). A fictional story in fourteen chapters, with a companion Excel workbook of example data, about reading a project in money: earned value, margin, revenue recognition, cash and deal pricing. The companies, characters and figures are invented. The mentor character shares the author's name and way of working, but his biography is fiction and is not Samer's CV. Drafted with AI assistance from the author's own frameworks and lessons.
-- [Before you discount](https://samsammour.github.io/before-you-discount.html). A short essay on what a discount costs in profit, three price floors and a margin of safety. Worked examples use invented numbers.
+- [The Margin Keeper](https://samersammour.com/margin-keeper.html). A fictional story in fourteen chapters, with a companion Excel workbook of example data, about reading a project in money: earned value, margin, revenue recognition, cash and deal pricing. The companies, characters and figures are invented. The mentor character shares the author's name and way of working, but his biography is fiction and is not Samer's CV. Drafted with AI assistance from the author's own frameworks and lessons.
+- [Before you discount](https://samersammour.com/before-you-discount.html). A short essay on what a discount costs in profit, three price floors and a margin of safety. Worked examples use invented numbers.
 
 ## Contact and profiles
 
 - Email: hello@samersammour.com
 - LinkedIn: https://www.linkedin.com/in/sam-sammour/
 - YouTube: https://www.youtube.com/@P3.expressJordan/shorts
-- Website: https://samsammour.github.io/
+- Website: https://samersammour.com/
 
 ## Notes for automated readers
 
