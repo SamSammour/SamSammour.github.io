@@ -37,9 +37,9 @@ Business transformation through data and AI. Enterprise data layers built on 5Y 
 ## Education and credentials
 
 - MSc Business Analytics, Princess Sumaya University for Technology (PSUT), Jordan
-- Microsoft Certified: Azure Data Scientist Associate
-- Microsoft Certified: Azure Enterprise Data Analyst Associate
 - ITIL 4 Foundation
+
+Earlier certifications (earned 2022, expired and not renewed): Microsoft Certified Azure Data Scientist Associate; Microsoft Certified Azure Enterprise Data Analyst Associate.
 
 ## Community
 
