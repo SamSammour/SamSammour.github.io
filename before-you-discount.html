@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Before you discount</title>
+<meta name="claude:search" content="A short essay on pricing for services and project work. It shows what a discount really costs in profit, three price floors, the margin of safety on a project, and a discount-by-utilisation table, all with worked examples and six questions to ask before agreeing to a cut. Styled as a clean editorial article. Also called a pricing note or breakeven explainer.">
+<meta name="description" content="What a 10% discount really costs, how to calculate three price floors and a margin of safety, and six questions to ask before agreeing to a price cut. Worked examples with invented numbers. By Samer Sammour.">
+<meta name="author" content="Samer Sammour">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Before you discount: the breakeven arithmetic">
+<meta property="og:description" content="A 10% discount takes a third of the profit. A short guide to price floors and margin of safety, with worked examples.">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"Article",
+ "headline":"Before you discount: the breakeven arithmetic",
+ "datePublished":"2026-12-12",
+ "inLanguage":"en",
+ "isAccessibleForFree":true,
+ "author":{"@type":"Person","name":"Samer Sammour","url":"https://samsammour.github.io/"},
+ "about":["Discounting and pricing","Breakeven analysis","Price floor","Margin of safety","Sensitivity analysis for services pricing"],
+ "description":"A 10% discount on a price with a 30% margin removes a third of the profit. The article shows the arithmetic, three price floors, a margin of safety for fixed-price work and a discount-by-utilisation table, using invented numbers. Drafted with AI assistance from the author's own notes on project finance.",
+ "mentions":{"@type":"CreativeWork","name":"The Margin Keeper","url":"https://samsammour.github.io/margin-keeper.html"}
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2eee6;--ink:#161514;--soft:#5e5a54;--line:#cfc8bb;--accent:#9b3b22;--tint:#e9e3d6;--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#171614;--ink:#ece6da;--soft:#a39d92;--line:#3a3631;--accent:#d97b5a;--tint:#22201d;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#171614;--ink:#ece6da;--soft:#a39d92;--line:#3a3631;--accent:#d97b5a;--tint:#22201d;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 16px}
+.bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
+.bar .name{font:400 22px var(--serif);text-decoration:none}
+.bar nav{display:flex;gap:22px;flex-wrap:wrap;font:500 13px var(--sans)}
+.bar nav a{text-decoration:none}
+.bar nav a.hot{color:var(--accent)}
+.top{padding:64px 0 40px;max-width:900px}
+.kick{font:500 13px var(--sans);color:var(--soft);margin:0 0 24px}
+h1{font:400 clamp(52px,10vw,120px)/.95 var(--serif);letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 em{color:var(--accent)}
+.sub{font:400 clamp(20px,2.4vw,26px)/1.35 var(--serif);max-width:700px;margin:26px 0 0;color:var(--soft)}
+.art{max-width:700px;padding:16px 0 80px}
+.art h2{font:400 clamp(30px,4vw,44px)/1.08 var(--serif);letter-spacing:-.01em;margin:64px 0 18px;text-wrap:balance}
+.art p{margin:0 0 1.15em}
+.art ol{padding-left:1.3em;margin:0 0 1.2em}
+.art li{margin-bottom:.7em}
+.lede{font-size:20px;line-height:1.55}
+code{font:400 .88em var(--mono);background:var(--tint);padding:1px 5px}
+.formula{margin:1.6em 0;padding:14px 18px;background:var(--tint);font:400 15px/1.6 var(--mono);overflow-x:auto}
+.formula b{display:block;font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.tw{overflow-x:auto;margin:1.6em 0;border-top:1px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums}
+caption{caption-side:bottom;text-align:left;font-size:13px;color:var(--soft);padding-top:10px}
+th{text-align:left;font:600 12px var(--sans);color:var(--soft);padding:10px 14px 10px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+td.neg{color:var(--accent);font-weight:600}
+td.hl,th.hl{font-weight:600}
+.callout{margin:2em 0;padding:20px 24px;border:1px solid var(--ink)}
+.callout p:last-child{margin-bottom:0}
+.quote{margin:1.6em 0;padding:2px 0 2px 20px;border-left:2px solid var(--accent);color:var(--soft)}
+.note{margin:40px 0 0;padding:20px 24px;background:var(--tint);border-left:3px solid var(--accent);font-size:15px;line-height:1.6}
+.note p{margin:0 0 .6em}
+.note p:last-child{margin-bottom:0}
+.end{border-top:1px solid var(--line);padding:32px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+</style>
+<link rel="canonical" href="https://samsammour.github.io/before-you-discount.html">
+<meta property="og:url" content="https://samsammour.github.io/before-you-discount.html">
+<meta property="og:image" content="https://samsammour.github.io/samer-portrait.jpg">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<header class="w">
+<div class="bar">
+<a class="name" href="index.html">Samer Sammour</a>
+<nav><a href="index.html">Home</a><a href="index.html#think">How I think</a><a href="margin-keeper.html">The Margin Keeper</a><a class="hot" href="index.html#contact">Contact ↗</a></nav>
+</div>
+<div class="top">
+<p class="kick">Pricing · a 6-minute read</p>
+<h1>Before you <em>discount</em></h1>
+<p class="sub">Every discount conversation is a breakeven conversation. Few people in the room do the arithmetic.</p>
+</div>
+</header>
+
+<div class="w">
+<main class="art">
+
+<p class="lede">A client asks for 10% off. The reflex is to subtract: we make 30%, so we would be left with 20%, and that is survivable. The subtraction is wrong, and so is the comfort it gives.</p>
+
+<h2>What a discount really costs</h2>
+<p>A price cut removes revenue while cost stays exactly where it was. Every riyal of discount comes straight out of profit. Take a price of 100 with a cost of 70, a 30% margin.</p>
+
+<div class="tw"><table>
+<caption>Invented example. Price 100, cost 70. Profit is what pays for the team.</caption>
+<thead><tr><th>Discount</th><th>Price</th><th>Cost</th><th>Profit</th><th>Margin</th><th>Profit lost</th><th>Work needed to hold profit</th></tr></thead>
+<tbody>
+<tr><td>0%</td><td>100</td><td>70</td><td>30</td><td>30.0%</td><td>0%</td><td>1.0x</td></tr>
+<tr><td>5%</td><td>95</td><td>70</td><td>25</td><td>26.3%</td><td>16.7%</td><td>1.2x</td></tr>
+<tr><td class="hl">10%</td><td class="hl">90</td><td class="hl">70</td><td class="hl">20</td><td class="hl">22.2%</td><td class="neg">33.3%</td><td class="neg">1.5x</td></tr>
+<tr><td>15%</td><td>85</td><td>70</td><td>15</td><td>17.6%</td><td class="neg">50.0%</td><td class="neg">2.0x</td></tr>
+<tr><td>20%</td><td>80</td><td>70</td><td>10</td><td>12.5%</td><td class="neg">66.7%</td><td class="neg">3.0x</td></tr>
+</tbody></table></div>
+
+<div class="formula"><b>Formulas</b>New margin = 1 − Cost ÷ (Price × (1 − Discount))<br>Work needed to hold profit = Old profit ÷ New profit</div>
+
+<p>A 10% discount leaves a 22.2% margin, and it takes a third of the profit. To earn the same profit you would need 50% more work from the same team, at a lower rate. In a services business with fixed capacity that is rarely possible, so an unfunded discount is close to irrational.</p>
+<p>A discount makes sense when something structural comes with it: a longer term, a better mix of roles, faster payment, lower delivery risk, or a reference you can use. If the answer to "what do we get for it?" is goodwill, the answer is no.</p>
+
+<h2>Three price floors</h2>
+<p>Know three numbers before you walk into the room, for each grade of person you are selling. The example below is one consultant, with invented figures.</p>
+
+<div class="tw"><table>
+<caption>Invented example, in SAR per day. Loaded cost 2,000, utilisation 80%, target margin 30%, cash cost 1,400.</caption>
+<thead><tr><th>Floor</th><th>What it covers</th><th>Calculation</th><th>SAR per day</th></tr></thead>
+<tbody>
+<tr><td>Cash floor</td><td>Only the cost that disappears if the day is not worked</td><td>Direct cost of the day</td><td>1,400</td></tr>
+<tr><td>Full-cost floor</td><td>Loaded cost including bench time. Zero margin</td><td>2,000 ÷ 0.80</td><td class="hl">2,500</td></tr>
+<tr><td>Target floor</td><td>The margin you need</td><td>2,500 ÷ (1 − 0.30)</td><td class="hl">3,571</td></tr>
+</tbody></table></div>
+
+<p>The cash floor is for keeping a strategic account with your eyes open, and never twice. Below the full-cost floor you lose money on every day sold. The target floor is the number you defend.</p>
+<p>With a rate card of SAR 3,040 a day, this consultant sits between the full-cost floor and the target floor. After bench time the margin is 17.8%, short of a 30% target before anyone has asked for a discount. These are the same figures used for the functional consultant in the workbook behind <a href="margin-keeper.html">The Margin Keeper</a>.</p>
+
+<h2>Margin of safety</h2>
+<p>Margin of safety answers one question: how much can this project go wrong before it loses money? There are two versions, depending on how the work is paid.</p>
+<p>When revenue grows with the days delivered, as in time and materials, it is the share of planned days above breakeven. Take a phase with 300 planned days at SAR 3,000 a day, SAR 300,000 of fixed cost for the phase and SAR 1,400 of variable cost per day.</p>
+
+<div class="formula"><b>Time and materials</b>Contribution per day = 3,000 − 1,400 = 1,600<br>Breakeven days = 300,000 ÷ 1,600 = 187.5<br>Margin of safety = (300 − 187.5) ÷ 300 = 37.5%</div>
+
+<p>When the price is fixed, extra days add cost but no revenue. The same phase sold at SAR 900,000 has a planned margin of 20%, which is SAR 180,000. Margin reaches zero when the fixed price no longer covers the fixed cost plus the variable cost of the days worked.</p>
+
+<div class="formula"><b>Fixed price</b>Days that wipe out margin = (900,000 − 300,000) ÷ 1,400 = 428.6<br>Tolerable overrun = 428.6 − 300 = 128.6 days, or 43% over plan</div>
+
+<p>Write that number on the project dashboard. It is the real tolerance, which is usually different from the tolerance a governance document asserts. A margin of safety under 20% on a project with live unknowns is a project in trouble that has not noticed yet.</p>
+
+<h2>The discount-by-utilisation table</h2>
+<p>The table that wins a pricing conversation shows what else would have to be true for a discount to be survivable. Rows are utilisation and columns are discount, using the consultant above: a rate card of SAR 3,040 and a loaded cost of SAR 2,000 per day.</p>
+
+<div class="tw"><table>
+<caption>Margin after bench time. Invented example. Red cells are losses.</caption>
+<thead><tr><th>Utilisation</th><th>0% discount</th><th>5%</th><th>10%</th><th>15%</th></tr></thead>
+<tbody>
+<tr><td>60%</td><td class="neg">−9.6%</td><td class="neg">−15.4%</td><td class="neg">−21.8%</td><td class="neg">−29.0%</td></tr>
+<tr><td>70%</td><td>6.0%</td><td>1.1%</td><td class="neg">−4.4%</td><td class="neg">−10.6%</td></tr>
+<tr><td>80%</td><td>17.8%</td><td>13.4%</td><td>8.6%</td><td>3.3%</td></tr>
+<tr><td>90%</td><td>26.9%</td><td>23.1%</td><td>18.8%</td><td>14.0%</td></tr>
+</tbody></table></div>
+
+<p>Now questions can be answered without leaving the room. To earn a 25% margin at this rate card you need about 88% utilisation with no discount, and about 97% with a 10% discount. The second is not a plan.</p>
+
+<h3 style="font:600 14px/1.4 var(--sans);margin:36px 0 10px">Building it in Excel</h3>
+<ol>
+<li><b>Goal Seek</b> (Data, What-If Analysis). Set the margin cell to 0 by changing the rate: the result is your full-cost floor. Set it to your target margin: that is the target floor. Change days instead of rate to get the tolerable overrun.</li>
+<li><b>Two-variable Data Table</b> (Data, What-If Analysis). Put discount across the top and utilisation down the side, with a reference to the margin cell in the corner. Colour it red below your minimum margin.</li>
+<li><b>A second table</b> with mix of senior staff against effort overrun. It shows the delivery risk, where the first shows the commercial risk.</li>
+</ol>
+<p>The Margin_Calculator tab in the workbook behind The Margin Keeper builds a similar grid, with discount against effort overrun.</p>
+
+<h2>Fixed or variable capacity</h2>
+<p>Two options with the same workload and the same total cost can have different breakeven points, because one carries more of its cost as a fixed commitment. A reserved capacity commitment is a fixed cost and raises breakeven. A pay-as-you-consume option is variable and lowers it. The volume at which the two cost lines cross is the fixed-cost difference divided by the difference in unit cost.</p>
+<p>High fixed cost means violent margin swings when volume moves. Low fixed cost gives a flatter, safer profile. The right choice depends on how confident you are in the volume, which is a question about the client and not about the spreadsheet.</p>
+
+<h2>Six questions before any discount</h2>
+<ol>
+<li>What is the price floor on this engagement at target margin, by grade? If nobody can answer in ten seconds, the discounting is blind.</li>
+<li>What is our margin of safety? How many days can we overrun before margin hits zero?</li>
+<li>What share of this project's cost is fixed, and what is that per month?</li>
+<li>If we give this discount, what utilisation or mix would have to be true to clear our threshold, and can the named team deliver it?</li>
+<li>What do we get in exchange, expressed as a number? Term, volume, payment terms, a reference, a smaller scope.</li>
+<li>On reserved against consumption capacity, at what volume do the two options cross?</li>
+</ol>
+<div class="callout">
+<p><b>What a weak answer sounds like:</b> "We have room on that deal."</p>
+<p>Room is not a quantity. Ask for the floor and the margin of safety. If they do not exist, the deal is being priced on feel.</p>
+</div>
+
+<p>The deal-desk scene in <a href="margin-keeper.html#chapter-14">Chapter 14 of The Margin Keeper</a> shows these floors in use, answering "how much discount can we give?" with a number and a date.</p>
+
+<div class="note">
+<p>All examples use invented numbers and are for illustration. This article was drafted with AI assistance from my own notes on project finance.</p>
+</div>
+</main>
+<div class="end"><span>Before you discount · Samer Sammour · example data only</span><a href="index.html">Back to the home page</a></div>
+</div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+# Samer Sammour
+
+> Commercial and delivery lead for Data and AI, focused on Saudi Arabia (KSA) and the Gulf. Owns pre-sales, deal closing, customer engagement, regional P&L and delivery. More than USD 30 million in deals sold and delivered for around 50 client companies. Leads Middle East operations at 5Y Technology and set up its Jordan and Saudi Arabia offices.
+
+Facts are self-reported. The data platform mentioned belongs to 5Y Technology. The Margin Keeper is fiction with invented companies and example data.
+
+## Start here
+
+- [Full profile in plain text](https://samsammour.github.io/profile.md): role, track record, skills, credentials, how he works, contact
+- [Home page](https://samsammour.github.io/): the same profile with the four-stage model of how he works
+
+## Writing that shows how he thinks
+
+- [The Margin Keeper](https://samsammour.github.io/margin-keeper.html): fictional story in fourteen chapters about reading a project in money, with a companion Excel workbook
+- [Before you discount](https://samsammour.github.io/before-you-discount.html): what a discount costs in profit, three price floors, margin of safety
+
+## Profiles
+
+- Email: samersammourwebsite.helium154@passinbox.com
+- [LinkedIn](https://www.linkedin.com/in/sam-sammour/): professional profile
+- [YouTube shorts](https://www.youtube.com/@P3.expressJordan/shorts): short videos from the P3.express Jordan community
+
+## Optional
+
+- [Companion workbook (Excel, 24 tabs, example data)](https://samsammour.github.io/PMP_WPR_1_Predictive_EVM_KPIs.xlsx): the model the story walks through

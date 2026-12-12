@@ -1,0 +1,4926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Margin Keeper</title>
+<meta name="claude:search" content="A long-form business story in fourteen chapters that teaches project margin, earned value, revenue recognition, cash and deal pricing through a project manager and a CFO. Readers follow the story with a downloadable Excel workbook that has 24 tabs of example data. Styled as a book-length essay with a chapter index. Also called a teaching case or business fiction.">
+<meta name="description" content="The Margin Keeper is a fictional story that teaches project margin, earned value, cash and deal pricing through a Dynamics 365 rollout in Saudi Arabia. By Samer Sammour. Companies, characters and figures are invented; the workbook uses example data.">
+<meta name="author" content="Samer Sammour">
+<meta property="og:type" content="article">
+<meta property="og:title" content="The Margin Keeper: a story about project margin">
+<meta property="og:description" content="Fourteen chapters, one Excel workbook, one CFO who wants the numbers, not the narrative. Fiction by Samer Sammour.">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "CreativeWork",
+ "name": "The Margin Keeper",
+ "alternativeHeadline": "A story-mode guide to project cost, margin and cash",
+ "genre": "Business fiction and teaching case",
+ "inLanguage": "en",
+ "isAccessibleForFree": true,
+ "author": {
+  "@type": "Person",
+  "name": "Samer Sammour",
+  "url": "https://samsammour.github.io/"
+ },
+ "about": [
+  "Earned value management",
+  "Project gross margin",
+  "Revenue recognition under IFRS 15",
+  "Project cash flow and funding",
+  "Deal pricing and discount headroom",
+  "Steering committee communication"
+ ],
+ "description": "A fictional story that follows a project manager and a CFO through a fixed-price Dynamics 365 rollout. Each chapter explains one tab of a working Excel model and the sentence that turns its numbers into a decision. Companies, characters and figures are invented. It shows how the author reads a project in money, traces every number and gives the verdict first. Drafted with AI assistance from the author's own frameworks and lessons.",
+ "associatedMedia": {
+  "@type": "MediaObject",
+  "name": "PMP_WPR_1_Predictive_EVM_KPIs.xlsx",
+  "description": "Excel workbook with 24 tabs and example data that the story walks through. All figures are illustrative.",
+  "encodingFormat": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+  "contentUrl": "https://samsammour.github.io/PMP_WPR_1_Predictive_EVM_KPIs.xlsx"
+ },
+ "wordCount": 21082
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#f2eee6;--ink:#161514;--soft:#5e5a54;--line:#cfc8bb;--accent:#9b3b22;--tint:#e9e3d6;--serif:"Instrument Serif","Iowan Old Style",Georgia,serif;--sans:"Hanken Grotesk","Helvetica Neue",Helvetica,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#171614;--ink:#ece6da;--soft:#a39d92;--line:#3a3631;--accent:#d97b5a;--tint:#22201d;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#171614;--ink:#ece6da;--soft:#a39d92;--line:#3a3631;--accent:#d97b5a;--tint:#22201d;color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+html,body{margin:0}
+body{overflow-x:clip}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.w{max-width:1200px;margin:0 auto;padding:0 16px}
+.bar{display:flex;justify-content:space-between;align-items:baseline;gap:16px;flex-wrap:wrap;padding:22px 0;border-bottom:1px solid var(--line)}
+.bar .name{font:400 22px var(--serif);text-decoration:none}
+.bar nav{display:flex;gap:22px;flex-wrap:wrap;font:500 13px var(--sans)}
+.bar nav a{text-decoration:none}
+.bar nav a.hot{color:var(--accent)}
+.top{padding:64px 0 48px}
+.kick{font:500 13px var(--sans);color:var(--soft);margin:0 0 24px}
+h1{font:400 clamp(52px,10vw,132px)/.92 var(--serif);letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1 em{color:var(--accent)}
+.sub{font:400 clamp(20px,2.4vw,26px)/1.35 var(--serif);max-width:720px;margin:28px 0 0;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px 32px;margin:40px 0 0;padding:20px 0 0;border-top:1px solid var(--ink);font-size:15px}
+.facts dt{font-size:13px;color:var(--soft)}
+.facts dd{margin:2px 0 0}
+.note{display:grid;grid-template-columns:1fr;gap:24px;margin:40px 0 0;padding:24px;background:var(--tint);border-left:3px solid var(--accent)}
+@media(min-width:860px){.note{grid-template-columns:1fr 1fr;gap:40px}}
+.note h2{font:600 15px/1.4 var(--sans);margin:0 0 8px;letter-spacing:0}
+.note p{margin:0 0 10px;font-size:15px;line-height:1.6}
+.note p:last-child{margin-bottom:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+.btn{display:inline-block;padding:12px 20px;border:1px solid var(--ink);font:500 14px var(--sans);text-decoration:none}
+.btn.pri{background:var(--ink);color:var(--paper)}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.btn.pri:hover{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+.layout{display:grid;grid-template-columns:minmax(0,1fr);gap:0;border-top:1px solid var(--line)}
+@media(min-width:1000px){.layout{grid-template-columns:250px minmax(0,1fr);gap:56px}}
+.toc{padding:24px 0}
+@media(min-width:1000px){.toc{position:sticky;top:0;align-self:start;max-height:100vh;overflow:auto;padding:32px 0}}
+.toc summary{font:500 13px var(--sans);color:var(--soft);cursor:pointer;margin-bottom:12px}
+.toc ol{list-style:none;margin:0;padding:0;font:400 14px/1.35 var(--sans)}
+.toc li{border-top:1px solid var(--line)}
+.toc li a{display:block;padding:9px 0;text-decoration:none;color:var(--soft)}
+.toc li a:hover,.toc li a.on{color:var(--accent)}
+.story{max-width:700px;min-width:0;padding:32px 0 96px}
+.chap{padding-top:8px}
+.story h2{font:400 clamp(34px,4.6vw,56px)/1.05 var(--serif);letter-spacing:-.01em;margin:72px 0 20px;text-wrap:balance;scroll-margin-top:16px}
+.chap:first-child h2{margin-top:8px}
+.story h3{font:600 14px/1.4 var(--sans);margin:44px 0 12px;padding-top:14px;border-top:1px solid var(--line);color:var(--ink);letter-spacing:.01em}
+.story h3.tab{color:var(--soft)}
+.story h3.clinic{color:var(--accent)}
+.story h3.move{color:var(--accent);border-top:2px solid var(--accent)}
+.story h3.twist{font:400 30px/1.1 var(--serif);border-top:0;padding-top:0;margin-top:48px}
+.story p{margin:0 0 1.15em}
+.story p.tabs{font:500 13px var(--sans);color:var(--soft);margin:-8px 0 28px;letter-spacing:.02em}
+.story p.tabs em{font-style:normal}
+.story ul,.story ol{padding-left:1.2em;margin:0 0 1.2em}
+.story li{margin-bottom:.4em}
+.story hr{border:0;border-top:1px solid var(--line);margin:56px 0}
+.story code{font:400 .88em var(--mono);background:var(--tint);padding:1px 5px}
+blockquote{margin:1.6em 0}
+blockquote p:last-child{margin-bottom:0}
+blockquote.quote{padding:2px 0 2px 20px;border-left:2px solid var(--line);color:var(--soft)}
+blockquote.quote strong{color:var(--ink)}
+blockquote.napkin{padding:20px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);font:400 clamp(26px,3.4vw,34px)/1.2 var(--serif);text-wrap:balance}
+blockquote.napkin strong,blockquote.napkin em{font-weight:400;font-style:normal}
+blockquote.formula{padding:14px 18px;background:var(--tint);font:400 15px/1.55 var(--mono);overflow-x:auto}
+blockquote.formula p{margin:0 0 .5em}
+blockquote.formula strong{font:600 12px var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}
+blockquote.takeaway{padding:18px 22px;border:1px solid var(--ink);font-size:16px}
+.tw{overflow-x:auto;margin:1.6em 0;border-top:1px solid var(--ink)}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px;line-height:1.45;font-variant-numeric:tabular-nums}
+th{text-align:left;font:600 12px var(--sans);color:var(--soft);padding:10px 14px 10px 0;border-bottom:1px solid var(--line);white-space:nowrap}
+td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.end{border-top:1px solid var(--line);padding:32px 0 40px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+</style>
+<link rel="canonical" href="https://samsammour.github.io/margin-keeper.html">
+<meta property="og:url" content="https://samsammour.github.io/margin-keeper.html">
+<meta property="og:image" content="https://samsammour.github.io/samer-portrait.jpg">
+<meta name="twitter:card" content="summary">
+</head>
+<body>
+<header class="w">
+<div class="bar">
+<a class="name" href="index.html">Samer Sammour</a>
+<nav><a href="index.html">Home</a><a href="index.html#think">How I think</a><a href="PMP_WPR_1_Predictive_EVM_KPIs.xlsx">Workbook</a><a class="hot" href="index.html#contact">Contact ↗</a></nav>
+</div>
+<div class="top">
+<p class="kick">A story in fourteen chapters · about 90 minutes of reading · fiction</p>
+<h1>The Margin <em>Keeper</em></h1>
+<p class="sub">A story-mode guide to project cost, margin and cash, told through a project manager, a CFO and one Excel workbook.</p>
+<dl class="facts">
+<div><dt>Setting</dt><dd>A Dynamics 365 rollout for a trading company in Riyadh, fixed price, SAR 1.6 million</dd></div>
+<div><dt>You will meet</dt><dd>Earned value, forecast methods, gross margin, revenue recognition, cash funding, change requests and deal pricing</dd></div>
+<div><dt>Companion file</dt><dd>PMP_WPR_1_Predictive_EVM_KPIs.xlsx, 24 tabs, live formulas, example data</dd></div>
+<div><dt>Length</dt><dd>About 21,000 words: prologue, 14 chapters, epilogue and four appendices</dd></div>
+</dl>
+<div class="note">
+<div>
+<h2>What this is</h2>
+<p>A teaching story. Each chapter takes one tab of the workbook and shows what it measures, how it is calculated and the sentence that turns it into a decision in a steering committee.</p>
+<p>It shows how I work: I read a project in money, trace every number to a cell, lead with the verdict and protect the margin from the deal desk to the final invoice.</p>
+</div>
+<div>
+<h2>What is invented</h2>
+<p>The companies, the client, the characters and every figure are invented, and the workbook runs on example data. The mentor in the story shares my name and my way of working. His biography is fiction and is not my CV.</p>
+<p>Drafted with AI assistance from my own frameworks and lessons.</p>
+</div>
+</div>
+<div class="btns">
+<a class="btn pri" href="#prologue">Start with the prologue</a>
+<a class="btn" href="PMP_WPR_1_Predictive_EVM_KPIs.xlsx">Open the workbook (Excel)</a>
+</div>
+</div>
+</header>
+
+<div class="w">
+<div class="layout">
+<aside class="toc" aria-label="Chapters">
+<details open>
+<summary>Chapters</summary>
+<ol><li><a href="#prologue">Prologue — The Thursday Before Everything</a></li><li><a href="#chapter-1">Chapter 1 — The Status Date</a></li><li><a href="#chapter-2">Chapter 2 — The Baseline</a></li><li><a href="#chapter-3">Chapter 3 — Timesheets Don&#x27;t Lie</a></li><li><a href="#chapter-4">Chapter 4 — The Engine Room</a></li><li><a href="#chapter-5">Chapter 5 — Control Accounts</a></li><li><a href="#chapter-6">Chapter 6 — The Report</a></li><li><a href="#chapter-7">Chapter 7 — People or Prices?</a></li><li><a href="#chapter-8">Chapter 8 — Four Futures</a></li><li><a href="#chapter-9">Chapter 9 — Days, Not Riyals</a></li><li><a href="#chapter-10">Chapter 10 — The Other Side of the Table</a></li><li><a href="#chapter-11">Chapter 11 — Revenue You Haven&#x27;t Earned</a></li><li><a href="#chapter-12">Chapter 12 — Cash Is a Different Animal</a></li><li><a href="#chapter-13">Chapter 13 — The Steering Committee</a></li><li><a href="#chapter-14">Chapter 14 — The Deal Desk</a></li><li><a href="#epilogue">Epilogue — The Margin Keeper</a></li><li><a href="#appendix-a">Appendix A — The KPI glossary</a></li><li><a href="#appendix-b">Appendix B — The tab-by-tab cheat sheet</a></li><li><a href="#appendix-c">Appendix C — Five exercises to do in the workbook</a></li><li><a href="#appendix-d">Appendix D — The Counselor&#x27;s moves used in this book</a></li></ol>
+</details>
+</aside>
+<main class="story" id="story">
+<section class="chap"><h2 id="prologue">Prologue — The Thursday Before Everything</h2>
+<p>The numbers were already wrong. Nobody in the building knew yet.</p>
+<p>At 6:40 on the evening of Thursday 7 May 2026, Rami Haddad sat alone on the eleventh floor of Sahara Systems in Riyadh. The cleaners had come and gone. The air conditioning had switched to its night setting, the one that hums half a tone lower. On his second screen sat a workbook called <code>PMP_WPR_1_Predictive_EVM_KPIs.xlsx</code>.</p>
+<p>Rami had been a project manager for six years. He had delivered four Dynamics 365 rollouts, two of them on time. He had a PMP certificate framed in a drawer he never opened. And in four months he had never once been asked to explain his project in money.</p>
+<p>That changed at 4:12 that afternoon, with an email of two lines.</p>
+<blockquote class="quote">
+<p><strong>From:</strong> Nadia Al-Sayegh, Chief Financial Officer <strong>Subject:</strong> Al-Noor Steering review Sunday, 9 a.m. Bring the numbers, not the narrative.</p>
+</blockquote>
+<p>Rami read it eleven times. The project was Al-Noor Trading's move to Dynamics 365 Finance &amp; Operations. It was eighteen tasks across seven phases, worth SAR 1.6 million to Sahara, and it was going reasonably well. He believed that. He had said it in every status meeting since January.</p>
+<p>He opened the workbook. A tab called <strong>Guide</strong> opened first, the way the PMO had built it. Under it sat thirteen more tabs, then ten newer ones in blue, green and gold. Someone had added those last month. He had never clicked them.</p>
+<p>His phone lit up. It was a voice note from a number he had not seen in two years.</p>
+<p><em>"Rami. Samer. I heard Nadia asked for you on Sunday. Do not walk in with adjectives. Come to the café on Tahlia at eight. Bring the file."</em></p>
+<p>Samer Sammour had run the programme office at Sahara for eleven years, then left without a farewell lunch. People called him <strong>the Counselor</strong>, half as a joke. He never raised his voice. He never said <em>I think</em>. When he spoke in a steering committee, the room stopped auditing him and started auditing itself.</p>
+<p>Rami closed the laptop and picked up his keys. Over the next three days he would learn every tab in that workbook. He would learn something else too: the project he thought he was running was not the project in the numbers.</p>
+<h3>How this book works</h3>
+<p>Each chapter follows Rami through one stretch of those three days, and later the weeks after. Each chapter teaches one part of the workbook. You will find four kinds of passage:</p>
+<ul>
+<li><strong>The story.</strong> What happens, who says what, and the twist that the numbers reveal.</li>
+<li><strong>Inside the tab.</strong> What the tab holds, column by column, and how its numbers are built.</li>
+<li><strong>KPI clinic.</strong> Every KPI explained plainly: what it stands for, the formula, the worked number from the file, and how to read it.</li>
+<li><strong>The Counselor's move.</strong> How to say it in the room. These moves come from my own <em>Communicate with Authority</em> lessons and the <em>Stay Grounded</em> ARC protocol: lead with the verdict, load-bearing nouns, burden shifting, sharp concessions and deadbolt closes.</li>
+</ul>
+<p>The numbers in this book are the numbers in the workbook at its status date of 7 May 2026. Open <a href="PMP_WPR_1_Predictive_EVM_KPIs.xlsx">the workbook</a> beside the story. When a chapter says "look at EVM_Calc row 12", look at it.</p>
+<h3>The cast</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Character</th>
+<th>Role</th>
+<th>What they want</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rami Haddad</td>
+<td>Project manager, Al-Noor D365 rollout</td>
+<td>To keep his project and his reputation</td>
+</tr>
+<tr>
+<td>Samer Sammour, "the Counselor"</td>
+<td>Former head of the PMO, Rami's mentor</td>
+<td>To teach Rami to speak in verdicts</td>
+</tr>
+<tr>
+<td>Nadia Al-Sayegh</td>
+<td>CFO, Sahara Systems</td>
+<td>The truth about margin and cash, early</td>
+</tr>
+<tr>
+<td>Faris Mansour</td>
+<td>Head of Delivery, Rami's boss</td>
+<td>A clean quarter</td>
+</tr>
+<tr>
+<td>Tariq Bakr</td>
+<td>Lead functional consultant</td>
+<td>To look busy and indispensable</td>
+</tr>
+<tr>
+<td>Lina Qasim</td>
+<td>Data migration specialist</td>
+<td>To be heard about the vendor master data</td>
+</tr>
+<tr>
+<td>Hessa Al-Dosari</td>
+<td>Client PMO lead, Al-Noor Trading</td>
+<td>Go-live on 20 August, no excuses</td>
+</tr>
+</tbody>
+</table></div>
+<h3>The workbook in one picture</h3>
+<p>The workbook has two halves. The original fourteen tabs are an earned value engine. They turn hours, dates and invoices into a monthly Work Performance Report. The ten newer tabs sit on top of that engine and ask two new questions: <em>what does the PM need to forecast?</em> and <em>what does Finance need to decide?</em></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Tabs</th>
+<th>Built from</th>
+<th>Answers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Original engine</td>
+<td>Guide, Inputs, Plan, Actuals, EVM_Calc, Rollup, S_Curve, Milestones, WPR, Trace, Exam_Tips, EVM_Summary, EVM_Example, EVM_FAQ</td>
+<td>Hours, rates, dates, % complete, invoices</td>
+<td>Where are we against the plan?</td>
+</tr>
+<tr>
+<td>Hub (gold)</td>
+<td>KPI_Hub</td>
+<td>Everything</td>
+<td>One-screen headline and map</td>
+</tr>
+<tr>
+<td>PM KPIs (blue)</td>
+<td>PM_KPI_Summary, PM_Resources, PM_Forecast</td>
+<td>WPR, EVM_Calc, S_Curve, Milestones</td>
+<td>Is it people or prices? When do we really finish? What will it really cost?</td>
+</tr>
+<tr>
+<td>Finance KPIs (green)</td>
+<td>FIN_Inputs, FIN_KPI_Summary, FIN_PnL, FIN_Cashflow, FIN_CFO_Review</td>
+<td>The selected forecast plus commercial inputs</td>
+<td>What margin, what revenue, what cash, what is the deal worth?</td>
+</tr>
+<tr>
+<td>Standalone (gold)</td>
+<td>Margin_Calculator</td>
+<td>Typed role table</td>
+<td>What should we charge next time?</td>
+</tr>
+</tbody>
+</table></div>
+<p>The chain runs one way. Plan and Actuals feed EVM_Calc. EVM_Calc feeds WPR. WPR feeds PM_Forecast. PM_Forecast picks one estimate at completion, and that single number feeds every finance tab. Change one cell at the bottom and the CFO's conversation at the top rewrites itself.</p>
+<h3>The colour code you will see everywhere</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Look</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Blue text on yellow</td>
+<td>A basic unit you type: hours, dates, % complete, rates. Change it and everything recalculates.</td>
+</tr>
+<tr>
+<td>Black text</td>
+<td>A formula. Never type over it.</td>
+</tr>
+<tr>
+<td>Green text</td>
+<td>A link pulled from another tab. Follow it with Ctrl + [ .</td>
+</tr>
+<tr>
+<td>Red triangle in the corner</td>
+<td>A note. Hover over it.</td>
+</tr>
+<tr>
+<td>A cell that shows a message when clicked</td>
+<td>A tooltip, built as an input message.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Counselor's first rule, which he would say to Rami within ten minutes at the café, belongs here too: <strong>a number you cannot trace is an opinion.</strong> This workbook was built so every number can be traced.</p>
+</section><section class="chap"><h2 id="chapter-1">Chapter 1 — The Status Date</h2>
+<p class="tabs">Tabs covered: Guide, Inputs</p>
+<p>The café on Tahlia Street had one table at the back that nobody wanted, because it faced the kitchen door. Samer was already sitting at it, with two cups of Saudi coffee and no phone in sight.</p>
+<p>"Open it," he said. No greeting.</p>
+<p>Rami turned the laptop. The Guide tab glowed between them.</p>
+<p>"Before you read a single number," Samer said, "tell me the date."</p>
+<p>"Today's the seventh."</p>
+<p>"No. Tell me <em>the workbook's</em> date."</p>
+<p>Rami frowned and clicked to <strong>Inputs</strong>. Cell C5 read <code>07-May-26</code>. Status (data) date.</p>
+<p>"Every number in this file is a photograph," Samer said. "That cell is the moment the shutter clicked. Change it, and every photograph is retaken. PV moves. Planned percentages move. The S-curve moves. If you walk into Nadia's room without knowing which day your numbers describe, you have already lost."</p>
+<p>He slid a paper napkin across the table and wrote one line on it in neat Arabic numerals:</p>
+<blockquote class="napkin">
+<p><strong>A number you cannot trace is an opinion.</strong></p>
+</blockquote>
+<p>"Now," he said. "Trace."</p>
+<h3 class="tab">Inside the tab: Guide</h3>
+<p>The Guide tab is the table of contents for the original engine. It says three things.</p>
+<p><strong>First, the order of the tabs.</strong> Inputs, Plan, Actuals, EVM_Calc, Rollup, S_Curve, Milestones, WPR, Trace and Exam_Tips. Each name in the list is a clickable link.</p>
+<p><strong>Second, how the numbers flow.</strong> This is the most important picture in the file, and it fits in five steps:</p>
+<ol>
+<li>Planned <strong>hours</strong> × <strong>rate</strong> + <strong>materials</strong> → task BAC → the sum of all tasks = project BAC.</li>
+<li>Task BAC × <strong>planned %</strong> (from baseline dates and the status date) → task PV → sum = PV.</li>
+<li>Task BAC × <strong>earned %</strong> (physical %, 0/100, 50/50 or LOE) → task EV → sum = EV.</li>
+<li><strong>Actual hours</strong> × rate + <strong>actual materials</strong> → task AC → sum = AC.</li>
+<li>EV, PV, AC and BAC → CV, SV, CPI and SPI → EAC, ETC, VAC and TCPI → the WPR.</li>
+</ol>
+<p>Notice what sits at the bottom of every step: <strong>basic units</strong>. Hours. Rates. Dates. A percentage someone walked the floor to measure. An invoice. Nothing at the top of the report is typed. Everything at the top is <em>built</em>.</p>
+<p><strong>Third, the colour code.</strong> Blue text on a yellow fill means "type here". Black means "formula, hands off". Green means "link from another tab". A red triangle means a note. Some columns also show a tooltip when you click them.</p>
+<p>"Why does the colour matter?" Rami asked.</p>
+<p>"Because one day a consultant will type a number over a formula to make a total look right," Samer said. "It will be black text with a number in it. You will spot it from across the room. That is what the colour code is for."</p>
+<p>Rami laughed. Samer did not.</p>
+<h3 class="tab">Inside the tab: Inputs</h3>
+<p>Inputs holds everything that is true for the whole project.</p>
+<p><strong>Project parameters, rows 4 to 7.</strong> The project name (Al-Noor Trading – Dynamics 365 Finance &amp; Operations ERP rollout), the status date (7 May 2026), the currency (SAR) and the reporting cycle (monthly Work Performance Report).</p>
+<p><strong>The rate card, rows 9 to 16.</strong> Seven roles, each with a code and a cost rate per hour.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Code</th>
+<th>Role</th>
+<th>Rate (SAR / hour)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PM</td>
+<td>Project Manager</td>
+<td>300</td>
+</tr>
+<tr>
+<td>SA</td>
+<td>Solution Architect</td>
+<td>350</td>
+</tr>
+<tr>
+<td>FC</td>
+<td>Functional Consultant (D365 F&amp;O)</td>
+<td>250</td>
+</tr>
+<tr>
+<td>DEV</td>
+<td>Technical Developer (X++ / Azure)</td>
+<td>220</td>
+</tr>
+<tr>
+<td>DM</td>
+<td>Data Migration Specialist</td>
+<td>230</td>
+</tr>
+<tr>
+<td>QA</td>
+<td>Test Analyst</td>
+<td>160</td>
+</tr>
+<tr>
+<td>TR</td>
+<td>Trainer / Change Lead</td>
+<td>180</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are <strong>fully loaded cost rates</strong>: salary plus overhead. They are not the price the client pays. Hold on to that distinction. It becomes the plot of Chapter 10.</p>
+<p><strong>The EV method rules, rows 19 to 23.</strong> This is the quietest table in the workbook and the most dangerous. It defines four ways to decide how much of a task's budget you have <em>earned</em>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>EV method</th>
+<th>How earned % is decided</th>
+<th>Typical use</th>
+<th>The trap</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical %</td>
+<td>% complete measured on the ground (7 of 20 objects done = 35%)</td>
+<td>Long tasks</td>
+<td>Most accurate, but only if someone measures honestly</td>
+</tr>
+<tr>
+<td>0/100</td>
+<td>0% until finished, then 100%</td>
+<td>Short tasks, purchases</td>
+<td>Conservative – no credit until done</td>
+</tr>
+<tr>
+<td>50/50</td>
+<td>50% when started, 100% when finished</td>
+<td>Short-to-medium tasks</td>
+<td>Front-loads credit – EV can run ahead of PV</td>
+</tr>
+<tr>
+<td>LOE</td>
+<td>Level of effort: earned % = planned %</td>
+<td>PM, support</td>
+<td>SV is always zero – it hides schedule problems</td>
+</tr>
+</tbody>
+</table></div>
+<p>"Read the last column twice," Samer said. "Every one of those traps is in your project. You just haven't met them yet."</p>
+<h3 class="clinic">KPI clinic: the four basic units</h3>
+<p>No KPI exists yet in this chapter. Only the raw material that every KPI is built from. A senior leader should be able to name them without looking.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Basic unit</th>
+<th>Where it lives</th>
+<th>Who owns it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planned hours per task</td>
+<td>Plan, column F</td>
+<td>The estimator, then frozen in the baseline</td>
+</tr>
+<tr>
+<td>Cost rate per role</td>
+<td>Inputs, column D</td>
+<td>Finance / HR</td>
+</tr>
+<tr>
+<td>Baseline start and finish dates</td>
+<td>Plan, columns K and L</td>
+<td>The scheduler, frozen in the baseline</td>
+</tr>
+<tr>
+<td>Status date</td>
+<td>Inputs, C5</td>
+<td>The PM, every reporting cycle</td>
+</tr>
+<tr>
+<td>Actual hours and actual materials</td>
+<td>Actuals, columns F and G</td>
+<td>Timesheets and accounts payable</td>
+</tr>
+<tr>
+<td>Physical % complete</td>
+<td>Actuals, column H</td>
+<td>Whoever walks the floor</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the only basic unit that is a <em>judgement</em>. Every other one is a record. Remember that. The judgement row is where twists hide.</p>
+<h3 class="twist">The first twist</h3>
+<p>Rami scrolled through Inputs while Samer ordered dates. Something caught his eye in the EV method table.</p>
+<p>"Task 3.4," he said slowly. "The Power BI reports. Tariq set it to 50/50."</p>
+<p>"And?"</p>
+<p>"And they started on 26 April. Tariq logged forty hours. Under 50/50 that task is already earning half its budget. That's SAR 22,000 of earned value for forty hours of work."</p>
+<p>Samer took a date from the plate and said nothing for five full seconds. It was a long five seconds.</p>
+<p>"So your project looks better than it is," he said finally. "In one place, at least. The question is where else."</p>
+<h3 class="move">The Counselor's move: lead with the date</h3>
+<p>In the <em>Communicate with Authority</em> lessons, the first move is <strong>lead with the verdict</strong>: the room should sense that the thinking is already done. With a performance report, the verdict starts with the photograph's date.</p>
+<p>Weak opening: <em>"So, I think we're roughly where we expected, give or take."</em></p>
+<p>Counselor opening: ==🟠"As of 7 May, the project has earned SAR 608,000 of a SAR 1.18 million budget. Here is what that means."==</p>
+<p>The second version uses two <strong>load-bearing nouns</strong>: a date and an amount. Nobody can argue with a date. They can only argue with your conclusions, and those come next, on your terms.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> Before you read any KPI, know three things: the status date, which cells are inputs, and which EV method each task uses. The method decides what "earned" means.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-2">Chapter 2 — The Baseline</h2>
+<p class="tabs">Tab covered: Plan</p>
+<p>"Who built this plan?" Samer asked.</p>
+<p>"Faris. During pre-sales. I inherited it at kick-off."</p>
+<p>"Then you inherited a promise. Do you know what it promises?"</p>
+<p>Rami opened the <strong>Plan</strong> tab. Eighteen rows, one per work package, from "Project kickoff &amp; charter" to "Hypercare support". He had looked at it a hundred times as a schedule. He had never looked at it as money.</p>
+<p>"A baseline," Samer said, "is three things frozen together: scope, time and cost. Your client signed off on the first. Your company signed off on all three. The day you accepted this file, you accepted its arithmetic."</p>
+<h3 class="tab">Inside the tab: Plan</h3>
+<p>Each row of Plan is one task. Read it left to right and you watch a budget being born.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it holds</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A – WBS</td>
+<td>Task ID, 1.1 to 7.1</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>B – Phase</td>
+<td>The control account the task belongs to</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>C – Task</td>
+<td>Work package name</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>D – Role code</td>
+<td>Who does it (PM, SA, FC, DEV, DM, QA, TR)</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>E – EV method</td>
+<td>Physical %, 0/100, 50/50 or LOE</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>F – Planned hours</td>
+<td>The estimate</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>G – Rate</td>
+<td>Looked up from Inputs by role code</td>
+<td>Green link</td>
+</tr>
+<tr>
+<td>H – Planned labour</td>
+<td>F × G</td>
+<td>Formula</td>
+</tr>
+<tr>
+<td>I – Planned materials</td>
+<td>Licences, travel, materials</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>J – Task BAC</td>
+<td>H + I</td>
+<td>Formula (green fill)</td>
+</tr>
+<tr>
+<td>K, L – Baseline start and finish</td>
+<td>The schedule</td>
+<td>Input</td>
+</tr>
+<tr>
+<td>M – Duration</td>
+<td>L − K + 1, in calendar days</td>
+<td>Formula</td>
+</tr>
+</tbody>
+</table></div>
+<p>The rate in column G uses <code>INDEX(Inputs!$D$10:$D$16, MATCH(D5, Inputs!$B$10:$B$16, 0))</code>. In plain words: find this task's role code in the rate card and return its rate. Change the DEV rate on Inputs and every developer task re-prices itself.</p>
+<h3 class="clinic">KPI clinic: BAC — Budget at Completion</h3>
+<p><strong>What it stands for.</strong> Budget at Completion.</p>
+<p><strong>What it means.</strong> The total approved budget for all the work, as <em>loaded cost</em>. Not the price. Not the cost plus profit.</p>
+<p><strong>The formula.</strong></p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Task BAC = Planned hours × Rate + Planned materials</p>
+<p>BAC = add up the Task BAC of all 18 tasks</p>
+</blockquote>
+<p><strong>The worked number.</strong> Plan!J23 = <strong>SAR 1,177,400</strong>. It splits into SAR 1,042,400 of labour (4,296 hours) and SAR 135,000 of materials. Of the materials, SAR 120,000 is D365 licences and Azure environments on task 2.3, and SAR 15,000 is training materials on task 6.1.</p>
+<p><strong>How to read it.</strong> BAC is fixed. It moves only through a formally approved change request (a re-baseline). If the project overruns, BAC does not grow. The <em>forecast</em> grows (Chapter 6). That is the whole point: BAC is the yardstick, and a yardstick that stretches measures nothing.</p>
+<p>Here is BAC by phase. You can rebuild this from the Plan rows yourself.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phase (control account)</th>
+<th>Tasks</th>
+<th>BAC (SAR)</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Initiation &amp; Analysis</td>
+<td>1.1–1.3</td>
+<td>144,000</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>2 Design</td>
+<td>2.1–2.3</td>
+<td>250,800</td>
+<td>21%</td>
+</tr>
+<tr>
+<td>3 Build</td>
+<td>3.1–3.4</td>
+<td>308,800</td>
+<td>26%</td>
+</tr>
+<tr>
+<td>4 Data Migration</td>
+<td>4.1–4.2</td>
+<td>119,600</td>
+<td>10%</td>
+</tr>
+<tr>
+<td>5 Testing</td>
+<td>5.1–5.2</td>
+<td>124,000</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>6 Training &amp; Deployment</td>
+<td>6.1–6.3</td>
+<td>134,200</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>7 Project Management</td>
+<td>7.1</td>
+<td>96,000</td>
+<td>8%</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td>18 tasks</td>
+<td><strong>1,177,400</strong></td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+<h3>What BAC is not</h3>
+<p>Samer drew three stacked boxes on the back of the napkin.</p>
+<p>"Bottom box: your BAC. That is the <strong>cost baseline</strong> – the S-curve you will meet in Chapter 5. Middle box: <strong>management reserve</strong>. Money the sponsor holds for things nobody can name yet. It is <em>not</em> in your BAC and it is <em>not</em> yours. Top box: <strong>profit</strong>. The difference between what the client pays and what the whole thing costs."</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Project budget = Cost baseline (BAC) + Management reserve</p>
+<p>Price = Project budget + Profit</p>
+</blockquote>
+<p>"The PMP exam will ask you this," Samer said. "Nadia will ask it differently. She will ask: <em>whose money is the overrun?</em>"</p>
+<h3 class="clinic">KPI clinic: Duration and planned percentage</h3>
+<p>Column M gives each task a duration in calendar days, <em>including</em> both the start and the finish day.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Duration = Baseline finish − Baseline start + 1</p>
+</blockquote>
+<p>Task 3.2, Custom extensions (X++), runs from 29 March to 4 June: <strong>68 days</strong>. That duration drives the planned percentage you will meet in Chapter 4. The workbook assumes work is spread evenly across those 68 days. A straight line. Real work never runs in a straight line, which is why a PM learns to look at PV with one eyebrow raised.</p>
+<h3 class="twist">The second twist</h3>
+<p>Rami was tracing task 3.2 when he stopped.</p>
+<p>"Four hundred and eighty hours for twenty custom extensions," he said. "That's twenty-four hours each. Design, code, code review, unit test, deploy."</p>
+<p>"Is it enough?"</p>
+<p>"It's enough for a demo. Not for a Saudi VAT-compliant invoice extension with three approval levels." He scrolled. "And 3.3. Integrations build. Three hundred and sixty hours. The API specs didn't even arrive until April."</p>
+<p>Samer leaned back.</p>
+<p>"So the baseline was sold, not estimated," he said. "That happens. It does not change your obligation to it. What it changes is what you say on Sunday."</p>
+<p>"What do I say?"</p>
+<p>"Not yet. First you learn what the plan <em>says</em>. Then you learn what the timesheets say. Then you learn the gap between them. Only then do you speak."</p>
+<h3 class="move">The Counselor's move: constraint, not complaint</h3>
+<p>The <em>Words of the Counselor</em> lesson lists anchoring nouns that carry weight under pressure: <strong>requirement</strong>, <strong>constraint</strong>, <strong>precedent</strong>, <strong>objective</strong>. A PM who inherits a thin baseline has two ways to say it.</p>
+<p>The defendant says: <em>"Honestly, the estimate was never realistic, pre-sales just made it up."</em></p>
+<p>The Counselor says: <em>"The baseline allows 24 hours per extension. That is the constraint we are measured against. Where the work requires more, it will show up as a cost variance, and I will bring it to you as one."</em></p>
+<p>The second version blames nobody. It names the constraint, accepts it as the yardstick, and promises the evidence. It moves the argument from people to numbers. Numbers do not get defensive.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> BAC is loaded cost, built bottom-up from hours × rate + materials. It excludes management reserve and profit. It is fixed until a change request moves it. When the baseline is thin, you do not argue with it – you measure against it.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-3">Chapter 3 — Timesheets Don't Lie</h2>
+<p class="tabs">Tab covered: Actuals</p>
+<p>Friday morning in Riyadh is quiet. Rami was back in the office at seven, alone again, with Samer's napkin taped to the edge of his monitor.</p>
+<p>He opened <strong>Actuals</strong>. If Plan is the promise, Actuals is the confession.</p>
+<h3 class="tab">Inside the tab: Actuals</h3>
+<p>Actuals has one row per task, mirroring Plan row for row. The first three columns are green links back to Plan (WBS, task name, EV method), so the two tabs can never drift apart. Then come the basic units of reality:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it holds</th>
+<th>Source in real life</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D – Actual start</td>
+<td>The day work really began</td>
+<td>Team lead</td>
+</tr>
+<tr>
+<td>E – Actual finish</td>
+<td>Blank until the task is done</td>
+<td>Team lead, confirmed by sign-off</td>
+</tr>
+<tr>
+<td>F – Actual hours to date</td>
+<td>Timesheet hours</td>
+<td>Time-tracking system</td>
+</tr>
+<tr>
+<td>G – Actual materials to date</td>
+<td>Invoices received</td>
+<td>Accounts payable</td>
+</tr>
+<tr>
+<td>H – Physical % complete</td>
+<td>Measured progress, for Physical % tasks only</td>
+<td>Whoever walks the floor</td>
+</tr>
+<tr>
+<td>I – Status</td>
+<td>Complete / In progress / Not started</td>
+<td>Formula from D and E</td>
+</tr>
+<tr>
+<td>J – Progress note</td>
+<td>One honest sentence</td>
+<td>The PM</td>
+</tr>
+</tbody>
+</table></div>
+<p>The status formula is simple and strict: <code>IF(E&lt;&gt;"","Complete",IF(D&lt;&gt;"","In progress","Not started"))</code>. A finish date means complete. A start date means in progress. Nothing else counts. Nobody can type "95% done, basically finished" into column I.</p>
+<h3>What the timesheets said</h3>
+<p>Rami read every row, out loud, the way Samer had told him to.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>WBS</th>
+<th>Task</th>
+<th>Planned h</th>
+<th>Actual h</th>
+<th>Physical %</th>
+<th>Status</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1.1</td>
+<td>Kickoff &amp; charter</td>
+<td>80</td>
+<td>90</td>
+<td>– (0/100)</td>
+<td>Complete</td>
+<td>Done</td>
+</tr>
+<tr>
+<td>1.2</td>
+<td>Process workshops</td>
+<td>240</td>
+<td>260</td>
+<td>100%</td>
+<td>Complete</td>
+<td>20 h over</td>
+</tr>
+<tr>
+<td>1.3</td>
+<td>Requirements &amp; fit-gap</td>
+<td>240</td>
+<td>270</td>
+<td>100%</td>
+<td>Complete</td>
+<td>7 days late, extra workshops</td>
+</tr>
+<tr>
+<td>2.1</td>
+<td>Solution blueprint</td>
+<td>200</td>
+<td>210</td>
+<td>100%</td>
+<td>Complete</td>
+<td>One week late</td>
+</tr>
+<tr>
+<td>2.2</td>
+<td>Integration design</td>
+<td>160</td>
+<td>180</td>
+<td>100%</td>
+<td>Complete</td>
+<td>Waited for 3rd-party API specs</td>
+</tr>
+<tr>
+<td>2.3</td>
+<td>Licences &amp; environments</td>
+<td>16</td>
+<td>20</td>
+<td>– (0/100)</td>
+<td>Complete</td>
+<td>Licence price rise, +SAR 8,000</td>
+</tr>
+<tr>
+<td>3.1</td>
+<td>Finance &amp; procurement config</td>
+<td>320</td>
+<td>230</td>
+<td>60%</td>
+<td>In progress</td>
+<td>60% of config items signed off</td>
+</tr>
+<tr>
+<td>3.2</td>
+<td>Custom extensions (X++)</td>
+<td>480</td>
+<td>210</td>
+<td>35%</td>
+<td>In progress</td>
+<td>Started a week late, 7 of 20 reviewed</td>
+</tr>
+<tr>
+<td>3.3</td>
+<td>Integrations build</td>
+<td>360</td>
+<td>70</td>
+<td>15%</td>
+<td>In progress</td>
+<td></td>
+</tr>
+<tr>
+<td>3.4</td>
+<td>Power BI reports</td>
+<td>200</td>
+<td>40</td>
+<td>– (50/50)</td>
+<td>In progress</td>
+<td></td>
+</tr>
+<tr>
+<td>4.1</td>
+<td>Data mapping &amp; cleansing</td>
+<td>240</td>
+<td>230</td>
+<td>85%</td>
+<td>In progress</td>
+<td></td>
+</tr>
+<tr>
+<td>4.2 – 6.3</td>
+<td>Remaining 6 tasks</td>
+<td>1,840</td>
+<td>0</td>
+<td>0%</td>
+<td>Not started</td>
+<td></td>
+</tr>
+<tr>
+<td>7.1</td>
+<td>PM &amp; PMO (LOE)</td>
+<td>320</td>
+<td>140</td>
+<td>– (LOE)</td>
+<td>In progress</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>4,296</strong></td>
+<td><strong>1,950</strong></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Total invoices received: <strong>SAR 128,000</strong>, all on task 2.3.</p>
+<p>Every single completed task had run over its hours. Not by much. Ten hours here, thirty there. That was the trouble: nothing big enough to escalate, and everything pointing the same way.</p>
+<h3 class="clinic">KPI clinic: Physical % complete</h3>
+<p><strong>What it means.</strong> The share of a task's <em>output</em> that exists today, measured by counting something real. Not hours spent. Not "feels like".</p>
+<p><strong>How it should be measured.</strong> Pick a countable unit before the task starts. For configuration (3.1), it is configuration items signed off by key users: 60% means 60% of the list is signed. For X++ extensions (3.2), it is extensions through code review: 7 of 20 = 35%. For data cleansing (4.1), it is data objects cleansed and accepted.</p>
+<p><strong>Why it matters.</strong> Physical % feeds earned value directly (Chapter 4). Overstate it by ten points on a SAR 100,000 task and you invent SAR 10,000 of value that does not exist.</p>
+<p><strong>The rule Samer taught.</strong> Hours spent are never evidence of progress. A task at 230 of 320 hours (72% of the hours) and 60% complete is a task burning hours faster than it delivers.</p>
+<h3>The phone call</h3>
+<p>At 8:15, Rami called Lina Qasim, the data migration specialist. He had spoken to her twice in four months.</p>
+<p>"Lina, task 4.1 says 85%. Is that real?"</p>
+<p>A pause. Then words that had clearly been waiting for someone to ask.</p>
+<p>"The <em>mapping</em> is 85% done. The <em>cleansing</em> isn't. The vendor master has 4,100 suppliers and about a third have duplicate VAT numbers. I raised it in March. Tariq said it was the client's problem."</p>
+<p>"Whose problem is it?"</p>
+<p>"It's the mock load's problem. Task 4.2 starts on 3 May. Mock load can't pass with that data. And Milestone M3, 'Data migration ready', depends on the mock load."</p>
+<p>Rami looked at the Actuals row. Physical % complete: 85%. Status: In progress. Progress note: empty.</p>
+<p>The number was not a lie. It just measured the wrong thing.</p>
+<h3 class="twist">The third twist</h3>
+<p>Rami wrote it in his notebook, under the line about task 3.4:</p>
+<ol>
+<li>Task 3.4 earns 50% on 40 hours because of the 50/50 rule.</li>
+<li>Task 4.1 earns 85% because we measure mapping, not cleansing.</li>
+<li>Every completed task overran its hours.</li>
+</ol>
+<p>Three separate facts. Together they made one sentence he did not want to say out loud: <em>the project is worse than the report says, and the report already says it's behind.</em></p>
+<h3 class="move">The Counselor's move: burden of proof</h3>
+<p>When Rami told Samer about the call, Samer asked one question.</p>
+<p>"When Tariq said the data was the client's problem, what was his evidence?"</p>
+<p>"He didn't give any."</p>
+<p>"Then he shifted the burden to you without paying for it. The <em>Burden Shifting</em> lesson has a formula for this: acknowledge the question, name the correct owner of the data, close with finality." He wrote it on a fresh napkin:</p>
+<blockquote class="quote">
+<p><em>"Data quality on the vendor master sits with Al-Noor's data owner. The requirement is a cleansed file before the mock load can run, and the mock load was due to start on 3 May. I will put that in front of Hessa on Sunday."</em></p>
+</blockquote>
+<p>"Notice," Samer said, "you are not arguing with Tariq. You are not arguing with the client. You are naming who owns the evidence, and the date it is required. The argument disappears."</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> Actuals holds the basic units of reality: actual dates, timesheet hours, invoices and physical % complete. Hours and invoices are records. Physical % is a judgement, so ask <em>what was counted</em>. The status column is strict on purpose: only dates decide whether a task is complete.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-4">Chapter 4 — The Engine Room</h2>
+<p class="tabs">Tab covered: EVM_Calc</p>
+<p>Samer arrived at the office at ten, carrying a paper bag of ka'ak and an air of someone who had not been in that building for two years and did not miss it.</p>
+<p>"Now the engine," he said, and opened <strong>EVM_Calc</strong> himself.</p>
+<p>Twenty-one columns across. Eighteen task rows. One project total row. Three coloured bands above the headers: FROM THE BASELINE, PLANNED VALUE, EARNED VALUE, ACTUAL COST, VARIANCES &amp; INDICES.</p>
+<p>"Every number Nadia will quote on Sunday is a sum of this tab," Samer said. "Not an average. A sum. Remember that word."</p>
+<h3 class="tab">Inside the tab: EVM_Calc</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Band</th>
+<th>Columns</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>From the baseline</td>
+<td>A–G</td>
+<td>Task BAC, dates and duration copied from Plan</td>
+</tr>
+<tr>
+<td>Planned value</td>
+<td>H–I</td>
+<td>Planned % at the status date, then PV</td>
+</tr>
+<tr>
+<td>Earned value</td>
+<td>J–K</td>
+<td>Earned % by the task's EV method, then EV</td>
+</tr>
+<tr>
+<td>Actual cost</td>
+<td>L–P</td>
+<td>Actual hours × rate + actual materials = AC</td>
+</tr>
+<tr>
+<td>Variances &amp; indices</td>
+<td>Q–U</td>
+<td>CV, SV, CPI, SPI and a plain-English task health</td>
+</tr>
+</tbody>
+</table></div>
+<p>The project total row (23) is a <strong>sum</strong> of each money column. The project indices are then calculated from those sums. Below the table, an info box (from row 29) explains PV, EV and AC in plain words, with a live worked example.</p>
+<p>Now the KPIs, one by one. These five are the alphabet. Everything else in the book is spelled with them.</p>
+<h3 class="clinic">KPI clinic: PV — Planned Value</h3>
+<p><strong>What it stands for.</strong> Planned Value.</p>
+<p><strong>What it means.</strong> The budget value of the work the baseline said would be done by the status date. It is a commitment, not a wish.</p>
+<p><strong>The formula.</strong> First the planned %, then PV:</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Planned % =</p>
+<ul>
+<li>0%, if the status date is before the task starts</li>
+<li>100%, if the status date is on or after the task finishes</li>
+<li>otherwise: (status date − start + 1) ÷ duration</li>
+</ul>
+<p>PV = Task BAC × Planned %</p>
+</blockquote>
+<p><strong>The worked number.</strong> Task 3.2 started on 29 March and runs 68 days. On 7 May it is on day 40, so planned % = 40 ÷ 68 = 58.8%. PV = 105,600 × 58.8% = <strong>SAR 62,118</strong>. For the whole project, PV = <strong>SAR 683,172</strong>, which is 58.0% of BAC.</p>
+<p><strong>How to read it.</strong> PV is where you should be. It does not change when the team works harder. It changes only when the status date moves or the baseline changes.</p>
+<h3 class="clinic">KPI clinic: EV — Earned Value</h3>
+<p><strong>What it stands for.</strong> Earned Value.</p>
+<p><strong>What it means.</strong> The <em>budget</em> value of the work actually done. It is measured in the same currency as the budget, so you can compare it with PV and AC.</p>
+<p><strong>The formula.</strong></p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>EV = Task BAC × Earned %</p>
+</blockquote>
+<p>The earned % depends on the task's EV method:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Earned %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical %</td>
+<td>The measured % complete from Actuals!H</td>
+</tr>
+<tr>
+<td>0/100</td>
+<td>100% if there is an actual finish date, otherwise 0%</td>
+</tr>
+<tr>
+<td>50/50</td>
+<td>100% if finished, 50% if started, 0% if not started</td>
+</tr>
+<tr>
+<td>LOE</td>
+<td>Equal to planned % (so EV always equals PV)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The worked number.</strong> Task 3.2: 35% physical × 105,600 = <strong>SAR 36,960</strong>. Project EV = <strong>SAR 608,176</strong>, which is 51.7% of BAC.</p>
+<p><strong>How to read it.</strong> EV is where you are. It is the only one of the three measures that depends on judgement (physical %), so it is the one to audit.</p>
+<h3 class="clinic">KPI clinic: AC — Actual Cost</h3>
+<p><strong>What it stands for.</strong> Actual Cost.</p>
+<p><strong>What it means.</strong> What was really spent to do the work so far.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>AC = Actual hours × Rate + Actual materials</p>
+</blockquote>
+<p><strong>The worked number.</strong> Task 3.2: 210 h × 220 = <strong>SAR 46,200</strong>. Project AC = 1,950 h of labour worth SAR 524,800, plus SAR 128,000 of invoices = <strong>SAR 652,800</strong>.</p>
+<p><strong>How to read it.</strong> AC is what it cost to get here. It is a record, not an estimate.</p>
+<h3 class="clinic">KPI clinic: CV and SV — the two variances</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>CV = EV − AC</p>
+<p>SV = EV − PV</p>
+</blockquote>
+<p><strong>Cost Variance (CV)</strong> asks: for the work done, did we spend more or less than budgeted? Project CV = 608,176 − 652,800 = <strong>−SAR 44,624</strong>. Negative means over budget.</p>
+<p><strong>Schedule Variance (SV)</strong> asks: is the work done worth more or less than the work planned? Project SV = 608,176 − 683,172 = <strong>−SAR 74,996</strong>. Negative means behind schedule, expressed in money.</p>
+<p>The exam habit: <strong>EV always comes first.</strong> If you remember only one thing, remember that.</p>
+<h3 class="clinic">KPI clinic: CPI and SPI — the two indices</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>CPI = EV ÷ AC</p>
+<p>SPI = EV ÷ PV</p>
+</blockquote>
+<p><strong>Cost Performance Index (CPI).</strong> Value earned per riyal spent. Project CPI = 608,176 ÷ 652,800 = <strong>0.93</strong>. Every SAR 1 spent buys SAR 0.93 of planned work.</p>
+<p><strong>Schedule Performance Index (SPI).</strong> Pace against the plan. Project SPI = 608,176 ÷ 683,172 = <strong>0.89</strong>. The team is delivering 89% of the planned pace.</p>
+<p>Below 1 is bad for both. Above 1 is good. "Over budget and behind" means both are below 1. That is this project.</p>
+<h3>Four tasks that tell the whole story</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Method</th>
+<th>BAC</th>
+<th>PV</th>
+<th>EV</th>
+<th>AC</th>
+<th>CV</th>
+<th>SV</th>
+<th>CPI</th>
+<th>SPI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>3.2 Custom extensions</td>
+<td>Physical %</td>
+<td>105,600</td>
+<td>62,118</td>
+<td>36,960</td>
+<td>46,200</td>
+<td>−9,240</td>
+<td>−25,158</td>
+<td>0.80</td>
+<td>0.60</td>
+</tr>
+<tr>
+<td>4.1 Data mapping</td>
+<td>Physical %</td>
+<td>55,200</td>
+<td>55,200</td>
+<td>46,920</td>
+<td>52,900</td>
+<td>−5,980</td>
+<td>−8,280</td>
+<td>0.89</td>
+<td>0.85</td>
+</tr>
+<tr>
+<td>3.4 Power BI reports</td>
+<td>50/50</td>
+<td>44,000</td>
+<td>13,200</td>
+<td>22,000</td>
+<td>8,800</td>
+<td>+13,200</td>
+<td>+8,800</td>
+<td>2.50</td>
+<td>1.67</td>
+</tr>
+<tr>
+<td>7.1 PM &amp; PMO</td>
+<td>LOE</td>
+<td>96,000</td>
+<td>47,616</td>
+<td>47,616</td>
+<td>42,000</td>
+<td>+5,616</td>
+<td>0</td>
+<td>1.13</td>
+<td>1.00</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rami stared at the last two rows.</p>
+<p>"The two best-looking tasks in my project," he said, "are the two where the rules flatter us."</p>
+<p>"Say it as a finding," Samer said.</p>
+<p>"Task 3.4 shows CPI 2.5 because the 50/50 rule credits half the budget on day one. Task 7.1 shows SV zero because level-of-effort tasks earn exactly what they plan. Neither number tells me anything about performance."</p>
+<p>"Good. Now: what if 3.4 were measured honestly?"</p>
+<p>Rami did the arithmetic on paper. If the Power BI reports were 20% done, EV on 3.4 would be SAR 8,800, not SAR 22,000. Project EV would drop by SAR 13,200, to SAR 594,976. Project CPI would fall from 0.93 to <strong>0.91</strong>.</p>
+<h3>The trap the exam loves</h3>
+<p>The project CPI is <strong>not</strong> the average of the task CPIs. Average the eleven started tasks and task 3.4's 2.5 drags the average up. The workbook does it correctly: sum EV, sum AC, then divide.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Project CPI = (EV of all tasks added up) ÷ (AC of all tasks added up)</p>
+<p>Not the average of the task CPIs.</p>
+</blockquote>
+<h3 class="move">The Counselor's move: the sharp concession</h3>
+<p>"On Sunday," Samer said, "someone will point at task 3.4 and say <em>look, the reports are flying</em>. What do you do?"</p>
+<p>"Correct them?"</p>
+<p>"You concede first. The <em>Conceding With Authority</em> lesson: high-status people fear being inaccurate, not being wrong. Yield the small point so sharply that your big point gets stronger."</p>
+<blockquote class="quote">
+<p><em>"You're right that 3.4 shows a CPI of 2.5. That number comes from the 50/50 rule, not from delivery. Measured on output, the project CPI is closer to 0.91 than 0.93. I'd rather report the lower number."</em></p>
+</blockquote>
+<p>"You just made your own report look worse," Samer said, "and the room trusts you more. That is the trade."</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> PV = where you should be. EV = where you are. AC = what it cost to get here. CV and SV are the gaps in money. CPI and SPI are the same gaps as ratios. Always build project totals by summing, never by averaging. And check which EV method sits behind any task that looks too good.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-5">Chapter 5 — Control Accounts</h2>
+<p class="tabs">Tabs covered: Rollup, S_Curve, Milestones</p>
+<p>By noon on Friday, Rami had filled four pages of notes. Samer flipped through them, unimpressed.</p>
+<p>"You are drowning in tasks," he said. "Nadia does not care about task 3.2. Nadia cares about <em>Build</em>. Sponsors manage phases. Phases are where money is controlled. That is why the PMBOK calls them <strong>control accounts</strong>."</p>
+<p>He clicked to <strong>Rollup</strong>.</p>
+<h3 class="tab">Inside the tab: Rollup</h3>
+<p>Rollup groups the eighteen tasks into seven phases. Every figure is a <code>SUMIFS</code> over EVM_Calc where the phase matches. Row 12 adds the phases up, and row 13 checks that the total reconciles with EVM_Calc. On 7 May it shows <strong>✔ reconciles</strong>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>BAC</th>
+<th>PV</th>
+<th>EV</th>
+<th>AC</th>
+<th>CV</th>
+<th>SV</th>
+<th>CPI</th>
+<th>SPI</th>
+<th>% complete</th>
+<th>% spent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Initiation &amp; Analysis</td>
+<td>144,000</td>
+<td>144,000</td>
+<td>144,000</td>
+<td>159,500</td>
+<td>−15,500</td>
+<td>0</td>
+<td>0.90</td>
+<td>1.00</td>
+<td>100%</td>
+<td>111%</td>
+</tr>
+<tr>
+<td>2 Design</td>
+<td>250,800</td>
+<td>250,800</td>
+<td>250,800</td>
+<td>270,500</td>
+<td>−19,700</td>
+<td>0</td>
+<td>0.93</td>
+<td>1.00</td>
+<td>100%</td>
+<td>108%</td>
+</tr>
+<tr>
+<td>3 Build</td>
+<td>308,800</td>
+<td>178,705</td>
+<td>118,840</td>
+<td>127,900</td>
+<td>−9,060</td>
+<td>−59,865</td>
+<td>0.93</td>
+<td>0.67</td>
+<td>38%</td>
+<td>41%</td>
+</tr>
+<tr>
+<td>4 Data Migration</td>
+<td>119,600</td>
+<td>62,051</td>
+<td>46,920</td>
+<td>52,900</td>
+<td>−5,980</td>
+<td>−15,131</td>
+<td>0.89</td>
+<td>0.76</td>
+<td>39%</td>
+<td>44%</td>
+</tr>
+<tr>
+<td>5 Testing</td>
+<td>124,000</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>6 Training &amp; Deployment</td>
+<td>134,200</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>n/a</td>
+<td>n/a</td>
+<td>0%</td>
+<td>0%</td>
+</tr>
+<tr>
+<td>7 Project Management</td>
+<td>96,000</td>
+<td>47,616</td>
+<td>47,616</td>
+<td>42,000</td>
+<td>+5,616</td>
+<td>0</td>
+<td>1.13</td>
+<td>1.00</td>
+<td>50%</td>
+<td>44%</td>
+</tr>
+<tr>
+<td><strong>Project</strong></td>
+<td><strong>1,177,400</strong></td>
+<td><strong>683,172</strong></td>
+<td><strong>608,176</strong></td>
+<td><strong>652,800</strong></td>
+<td><strong>−44,624</strong></td>
+<td><strong>−74,996</strong></td>
+<td><strong>0.93</strong></td>
+<td><strong>0.89</strong></td>
+<td><strong>52%</strong></td>
+<td><strong>55%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: % complete and % spent</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>% complete = EV ÷ BAC</p>
+<p>% spent = AC ÷ BAC</p>
+</blockquote>
+<p>These two are the plainest KPIs in the workbook, and the easiest to say in a boardroom. Initiation is 100% complete and 111% spent: the phase is finished and cost 11% more than its budget. Build is 38% complete and 41% spent. When % spent runs ahead of % complete, money is moving faster than work.</p>
+<h3>Reading Rollup like a sponsor</h3>
+<p>Rami read the table twice and saw three things.</p>
+<p><strong>Every finished phase overran.</strong> Initiation by SAR 15,500 and Design by SAR 19,700. Together that is SAR 35,200 of the SAR 44,624 cost variance, locked in and gone for good.</p>
+<p><strong>Build owns the schedule problem.</strong> Build's SV is −SAR 59,865 out of a project SV of −SAR 74,996. That is 80% of the lateness in one phase. Its SPI is 0.67.</p>
+<p><strong>Project Management looks great.</strong> CPI 1.13, SV zero. That is the LOE rule again. The PM line always earns exactly what it plans, so it can never be late on paper.</p>
+<p>"So when someone asks <em>where is the problem?</em>" Samer said, "you do not say <em>a bit everywhere</em>. You say: <em>cost overruns are locked into the two finished phases; the schedule problem is Build.</em> Two sentences. Two load-bearing nouns."</p>
+<h3 class="tab">Inside the tab: S_Curve</h3>
+<p>The S_Curve tab shows how PV accumulates over time. Each cell of its matrix is a task's BAC multiplied by the share of the task's duration that has elapsed by that month end. Summing the matrix down gives the cumulative PV curve in row 23. Rows 24 and 25 hold cumulative EV and AC at each month end up to the status date. Row 26 draws BAC as a flat line at SAR 1,177,400.</p>
+<p>Here are the curves, in SAR, at each month end. The column for 7 May is the status date.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Month end</th>
+<th>31 Jan</th>
+<th>28 Feb</th>
+<th>31 Mar</th>
+<th>30 Apr</th>
+<th>7 May</th>
+<th>31 May</th>
+<th>30 Jun</th>
+<th>31 Jul</th>
+<th>31 Aug</th>
+<th>30 Sep</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cumulative PV</td>
+<td>95,941</td>
+<td>184,350</td>
+<td>452,700</td>
+<td>635,603</td>
+<td>683,172</td>
+<td>830,474</td>
+<td>938,097</td>
+<td>1,066,741</td>
+<td>1,155,378</td>
+<td>1,177,400</td>
+</tr>
+<tr>
+<td>Cumulative EV</td>
+<td>92,000</td>
+<td>172,000</td>
+<td>405,000</td>
+<td>560,000</td>
+<td>608,176</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Cumulative AC</td>
+<td>98,000</td>
+<td>186,000</td>
+<td>435,000</td>
+<td>601,000</td>
+<td>652,800</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: the S-curve and the cost baseline</h3>
+<p><strong>What it is.</strong> The S-curve is the cumulative PV plotted against time. It is called an S because projects spend slowly at the start, fast in the middle, and slowly at the end. In the PMBOK it is the <strong>cost baseline</strong>: BAC spread across time.</p>
+<p><strong>How to read the three lines.</strong></p>
+<ul>
+<li>EV below PV = behind schedule. The vertical gap is SV.</li>
+<li>AC above EV = over budget. The vertical gap is CV.</li>
+<li>Both gaps widening month after month = a trend, not a blip.</li>
+</ul>
+<p>In this project the PV–EV gap was SAR 3,941 in January and SAR 74,996 in May. The AC–EV gap was SAR 6,000 in January and SAR 44,624 in May. Both gaps have grown every single month.</p>
+<p>"That," Samer said, tapping the screen, "is the sentence Nadia needs. Not <em>we are behind</em>. <em>The gap has widened every month since January.</em> A trend is a verdict. A snapshot is an excuse."</p>
+<h3 class="tab">Inside the tab: Milestones</h3>
+<p>Milestones lists six events. Each one is completed by a specific WBS task. The baseline date is pulled from that task's baseline finish on Plan. The forecast date is typed by the PM.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Milestone</th>
+<th>Baseline</th>
+<th>Actual / forecast</th>
+<th>Achieved?</th>
+<th>Variance (days)</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>Requirements signed off</td>
+<td>26 Feb</td>
+<td>5 Mar</td>
+<td>Yes</td>
+<td>+7</td>
+<td>AMBER – achieved late</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>Solution design approved</td>
+<td>26 Mar</td>
+<td>2 Apr</td>
+<td>Yes</td>
+<td>+7</td>
+<td>AMBER – achieved late</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>Data migration ready (mock load passed)</td>
+<td>18 Jun</td>
+<td>25 Jun</td>
+<td>No</td>
+<td>+7</td>
+<td>AMBER – at risk</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>Build complete</td>
+<td>11 Jun</td>
+<td>25 Jun</td>
+<td>No</td>
+<td>+14</td>
+<td>RED – forecast late</td>
+</tr>
+<tr>
+<td>M5</td>
+<td>UAT sign-off</td>
+<td>30 Jul</td>
+<td>6 Aug</td>
+<td>No</td>
+<td>+7</td>
+<td>AMBER – at risk</td>
+</tr>
+<tr>
+<td>M6</td>
+<td>Go-live</td>
+<td>20 Aug</td>
+<td>27 Aug</td>
+<td>No</td>
+<td>+7</td>
+<td>AMBER – at risk</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: milestone variance and RAG</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Milestone variance (days) = Actual or forecast date − Baseline date</p>
+</blockquote>
+<p>The status rule is in column H. Achieved milestones are GREEN if on time and AMBER if late. Open milestones are GREEN if forecast on time, AMBER if up to a week late, and RED beyond that. Milestones measure <em>time</em> directly, so they never drift back to "on plan" the way SPI does at the end of a late project.</p>
+<h3 class="twist">The fourth twist</h3>
+<p>Rami pointed at M3.</p>
+<p>"Twenty-fifth of June. I typed that in April. Before Lina told me about the vendor master."</p>
+<p>"So the forecast date is…"</p>
+<p>"A guess. Another judgement cell. The status formula is perfect. The input it reads is stale." He sat back. "M3 is not amber. If the vendor master isn't fixed, M3 is red. And M3 sits between Build and UAT. If M3 slips, M5 and M6 slip with it."</p>
+<p>Samer nodded slowly.</p>
+<p>"Then you have found the most dangerous thing in any report," he said. "A correct formula reading a wrong input. Nobody audits a formula that works."</p>
+<h3 class="move">The Counselor's move: one idea per move</h3>
+<p>The <em>One Idea Per Move</em> lesson says each sentence in a high-stakes room carries one load. Rami's instinct was to say everything at once. Samer made him rewrite it as three moves:</p>
+<ol>
+<li><em>"Two finished phases overran by SAR 35,200. That cost is locked in."</em></li>
+<li><em>"Build carries 80% of the schedule variance. Its SPI is 0.67."</em></li>
+<li><em>"M3's forecast date predates a data-quality issue. I am treating it as red until the vendor master is cleansed."</em></li>
+</ol>
+<p>Three moves. Three facts. Each one closed before the next opens.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> Rollup turns tasks into control accounts, where sponsors make decisions. The S-curve turns snapshots into trends: watch whether the gaps widen. Milestones measure time directly, but their forecast dates are inputs – a perfect formula can read a stale guess.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-6">Chapter 6 — The Report</h2>
+<p class="tabs">Tabs covered: WPR, Trace, Exam_Tips, EVM_Summary, EVM_Example, EVM_FAQ</p>
+<p>At 4 p.m. Rami's phone rang. Faris Mansour, Head of Delivery. His boss.</p>
+<p>"I hear you've been sitting with Samer." Faris's voice was warm, which was never a good sign. "Listen. Sunday is a quarter-end review. Nadia's board pack closes on the twelfth. The licence price rise was a one-off, yes? So the overrun is a one-off. Let's not paint the project red because of a Microsoft invoice."</p>
+<p>"The WPR shows red, Faris. The rule is in the cell."</p>
+<p>"Rules have judgement. Think about it." He hung up.</p>
+<p>Samer, who had heard every word, finished his tea.</p>
+<p>"Now you need the report," he said. "Then we deal with Faris."</p>
+<h3 class="tab">Inside the tab: WPR — the Work Performance Report</h3>
+<p>The <strong>WPR</strong> is the only tab designed to leave the building. Everything else feeds it. Its header line is a live formula: project name, status date, currency. Below that sit four blocks.</p>
+<p><strong>Block 1 – Metrics (rows 5–22).</strong> Each row has the metric, its abbreviation, the live value, the formula, the basic units it is built from, and a sentence for the decision-maker that rewrites itself when the numbers change.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Abbr.</th>
+<th>Value (7 May)</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Budget at Completion</td>
+<td>BAC</td>
+<td>1,177,400</td>
+<td>Σ task BAC</td>
+</tr>
+<tr>
+<td>Planned Value</td>
+<td>PV</td>
+<td>683,172</td>
+<td>Σ task BAC × planned %</td>
+</tr>
+<tr>
+<td>Earned Value</td>
+<td>EV</td>
+<td>608,176</td>
+<td>Σ task BAC × earned %</td>
+</tr>
+<tr>
+<td>Actual Cost</td>
+<td>AC</td>
+<td>652,800</td>
+<td>Σ hours × rate + materials</td>
+</tr>
+<tr>
+<td>Cost Variance</td>
+<td>CV</td>
+<td>−44,624</td>
+<td>EV − AC</td>
+</tr>
+<tr>
+<td>Cost Variance %</td>
+<td>CV%</td>
+<td>−7.3%</td>
+<td>CV ÷ EV</td>
+</tr>
+<tr>
+<td>Schedule Variance</td>
+<td>SV</td>
+<td>−74,996</td>
+<td>EV − PV</td>
+</tr>
+<tr>
+<td>Schedule Variance %</td>
+<td>SV%</td>
+<td>−11.0%</td>
+<td>SV ÷ PV</td>
+</tr>
+<tr>
+<td>Cost Performance Index</td>
+<td>CPI</td>
+<td>0.93</td>
+<td>EV ÷ AC</td>
+</tr>
+<tr>
+<td>Schedule Performance Index</td>
+<td>SPI</td>
+<td>0.89</td>
+<td>EV ÷ PV</td>
+</tr>
+<tr>
+<td>EAC – typical</td>
+<td>EAC</td>
+<td>1,263,790</td>
+<td>BAC ÷ CPI</td>
+</tr>
+<tr>
+<td>EAC – atypical</td>
+<td>EAC</td>
+<td>1,222,024</td>
+<td>AC + (BAC − EV)</td>
+</tr>
+<tr>
+<td>EAC – CPI and SPI</td>
+<td>EAC</td>
+<td>1,339,133</td>
+<td>AC + (BAC − EV) ÷ (CPI × SPI)</td>
+</tr>
+<tr>
+<td>Estimate to Complete</td>
+<td>ETC</td>
+<td>610,990</td>
+<td>EAC − AC</td>
+</tr>
+<tr>
+<td>Variance at Completion</td>
+<td>VAC</td>
+<td>−86,390</td>
+<td>BAC − EAC</td>
+</tr>
+<tr>
+<td>To-Complete Performance Index</td>
+<td>TCPI</td>
+<td>1.09</td>
+<td>(BAC − EV) ÷ (BAC − AC)</td>
+</tr>
+<tr>
+<td>% complete</td>
+<td></td>
+<td>51.7%</td>
+<td>EV ÷ BAC</td>
+</tr>
+<tr>
+<td>% budget spent</td>
+<td></td>
+<td>55.4%</td>
+<td>AC ÷ BAC</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Block 2 – Overall health (row 24).</strong> One word: <strong>RED</strong>. The rule is GREEN if CPI and SPI are both at least 0.95, AMBER if both are at least 0.90, and RED otherwise. CPI is 0.93, but SPI is 0.89, so the project is RED. It missed AMBER by one hundredth.</p>
+<p><strong>Block 3 – Milestone status (rows 26–32).</strong> Pulled live from the Milestones tab.</p>
+<p><strong>Block 4 – Top three variances (rows 34–38).</strong> The worst three tasks by CV and by SV, found with <code>SMALL</code> and <code>INDEX/MATCH</code>. Worst cost: 3.1 configuration (−SAR 9,500), 3.2 extensions (−SAR 9,240), 2.3 licences (−SAR 9,200). Worst schedule: 3.2 (−SAR 25,158), 3.3 integrations (−SAR 21,877), 3.1 (−SAR 21,630).</p>
+<p><strong>Block 5 – Decisions requested (rows 40–43).</strong> Typed by the PM. This is what a WPR is <em>for</em>: add one developer for six weeks under a change request; escalate vendor-master data quality; steering committee to note EAC against BAC and decide on management reserve.</p>
+<p>Rami looked at the worst-cost list again. <strong>The licence is third.</strong> Two labour tasks overran more than the Microsoft invoice did.</p>
+<h3 class="clinic">KPI clinic: CV% and SV%</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>CV% = CV ÷ EV</p>
+<p>SV% = SV ÷ PV</p>
+</blockquote>
+<p>Percentages make variances comparable across projects of different sizes. CV% = −7.3%: of every SAR 100 of work earned, about SAR 7 was lost to overspend. SV% = −11.0%: 11% of the work planned to date is still outstanding.</p>
+<h3 class="clinic">KPI clinic: EAC — Estimate at Completion</h3>
+<p><strong>What it means.</strong> The forecast of the total final cost: money already spent plus cost still to come. BAC is what you promised. EAC is what you now expect.</p>
+<p><strong>The three formula versions on the WPR.</strong></p>
+<blockquote class="formula">
+<p><strong>Formula – three ways to forecast the final cost</strong></p>
+<p>Typical: EAC = BAC ÷ CPI = 1,177,400 ÷ 0.9316 = 1,263,790</p>
+<p>Atypical: EAC = AC + (BAC − EV) = 652,800 + 569,224 = 1,222,024</p>
+<p>CPI × SPI: EAC = AC + (BAC − EV) ÷ (CPI × SPI) = 652,800 + 569,224 ÷ (0.9316 × 0.8902) = 1,339,133</p>
+</blockquote>
+<p><strong>How to choose.</strong> Typical assumes today's efficiency continues; it is the default. Atypical assumes the overrun was a one-off and the rest runs exactly to budget. The CPI × SPI version assumes you will pay extra to recover the schedule. Chapter 8 adds a fourth: the bottom-up re-estimate.</p>
+<h3 class="clinic">KPI clinic: ETC, VAC and TCPI</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>ETC = EAC − AC = 1,263,790 − 652,800 = 610,990</p>
+</blockquote>
+<p><strong>ETC (Estimate to Complete, also called Cost to Complete)</strong> is the money still needed to finish. It moves every month as work is delivered and estimates are refreshed.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>VAC = BAC − EAC = 1,177,400 − 1,263,790 = −86,390</p>
+</blockquote>
+<p><strong>VAC (Variance at Completion)</strong> is the forecast overrun at the end. Negative means overrun.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>TCPI = (BAC − EV) ÷ (BAC − AC) = work left ÷ money left = 569,224 ÷ 524,600 = 1.09</p>
+</blockquote>
+<p><strong>TCPI (To-Complete Performance Index)</strong> is the efficiency the remaining work must achieve to land exactly on BAC. The numerator is the work left (at budget). The denominator is the money left. Here there is SAR 569,224 of work and SAR 524,600 of money: every remaining riyal must earn SAR 1.09. The team is earning SAR 0.93 today. A TCPI above about 1.10 is rarely achieved in practice.</p>
+<h3 class="tab">Inside the tab: Trace</h3>
+<p>Trace is a microscope. Type a WBS ID in the yellow cell and it walks you through 23 steps for that task, from planned hours to SPI, each with its source cell. It ends with a reconciliation check against EVM_Calc and a paragraph in plain English. For task 3.2 the steps end: CV −SAR 9,240, SV −SAR 25,158, CPI 0.80, SPI 0.60.</p>
+<p>"Use Trace when someone challenges a number," Samer said. "You do not defend it. You <em>trace</em> it. Live, on the screen, step by step. Nobody argues with step 14."</p>
+<h3 class="tab">Inside the tabs: Exam_Tips, EVM_Summary, EVM_Example, EVM_FAQ</h3>
+<p>These four tabs teach.</p>
+<ul>
+<li><strong>Exam_Tips</strong> holds the PMP formulas and traps: EV always comes first; project CPI is ΣEV ÷ ΣAC, never an average; SPI drifts back to 1.0 at the end of a late project; LOE hides slippage; 50/50 front-loads credit. It also explains the PMBOK chain: work performance <em>data</em> becomes work performance <em>information</em>, which becomes work performance <em>reports</em>.</li>
+<li><strong>EVM_Summary</strong> is a cheat sheet. One row per acronym: what it stands for, plain meaning, formula, what it looks at (baseline, plan, reality, comparison or forecast, colour-coded), and then a two-line exchange between a sponsor and a PM. The reply in each exchange is a live formula quoting today's numbers.</li>
+<li><strong>EVM_Example</strong> strips everything back to ten identical features worth SAR 100,000 each. It shows three scenarios side by side – today, one more feature delivered, and the team re-estimating the remaining work – plus a live column for your project. It proves that BAC never moves, EV jumps when a feature is delivered, and ETC can be replaced by a bottom-up estimate.</li>
+<li><strong>EVM_FAQ</strong> answers ten questions, such as "Is CTC more like PV or BAC?" (neither – it is a forecast) and "Does PV look at the future and EV at the past?" (no – both are read at the same status date).</li>
+</ul>
+<p>The memory aid at the bottom of EVM_Summary is worth tattooing: <strong>PV = where you should be. EV = where you are. AC = what it cost to get here. ETC = what it will cost from here.</strong></p>
+<h3 class="twist">The fifth twist</h3>
+<p>Rami looked again at the atypical EAC: SAR 1,222,024. That was Faris's number. <em>The overrun was a one-off.</em> It made the forecast SAR 41,766 better than the typical EAC.</p>
+<p>But the WPR's own worst-cost list put the licence third. And the materials variance was SAR 8,000 against a cost variance of SAR 44,624. The licence was 18% of the problem.</p>
+<p>"Faris is not lying," Samer said. "He is choosing a formula. That is worse, because it looks like method."</p>
+<h3 class="move">The Counselor's move: the ARC protocol under pressure</h3>
+<p>Samer opened the <em>Stay Grounded</em> page in Rami's notes (the ARC Library) and read the <strong>False deadline</strong> entry aloud. Then the <strong>Moral attack</strong> entry. Together they gave Rami a three-step reply to Faris:</p>
+<ul>
+<li><strong>A – Acknowledge.</strong> <em>"I hear the concern about painting the project red over one invoice."</em></li>
+<li><strong>R – Reframe.</strong> <em>"The licence is SAR 8,000 of a SAR 44,624 variance. The atypical forecast only holds if the other SAR 36,624 never happens again – and it has happened every month since January."</em></li>
+<li><strong>C – Close.</strong> <em>"I'll report the typical EAC and show the atypical one beside it, labelled."</em></li>
+</ul>
+<p>"Notice what you did not say," Samer said. "You did not say <em>you're wrong</em>. You did not say <em>I'm not comfortable</em>. You put the evidence on the table and closed. If he pushes again, you use the hammer ladder: shorter each time. <em>The forecast remains as stated.</em>"</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> The WPR is the one tab built to leave the building. It turns the engine's sums into variances, indices and forecasts, a RAG status, the worst tasks and the decisions you need. EAC has more than one formula, and choosing the formula is a judgement – so always show which one you used and why.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-7">Chapter 7 — People or Prices?</h2>
+<p class="tabs">Tabs covered: KPI_Hub (first look), PM_KPI_Summary (first look), PM_Resources</p>
+<p>Saturday. Rami slept four hours and dreamed of S-curves.</p>
+<p>At eight he opened the workbook and, for the first time, clicked past EVM_FAQ into the coloured tabs. The first one was gold: <strong>KPI_Hub</strong>.</p>
+<h3 class="tab">Inside the tab: KPI_Hub</h3>
+<p>KPI_Hub is a front door. Across the top sits a row of live headline tiles. Under them are two groups of tabs, each with a link, a description and a line on when to open it.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tile</th>
+<th>Value on 7 May</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPI</td>
+<td>0.93</td>
+<td>Cost efficiency to date</td>
+</tr>
+<tr>
+<td>SPI(t)</td>
+<td>0.91</td>
+<td>Schedule pace measured in time (Chapter 9)</td>
+</tr>
+<tr>
+<td>TCPI</td>
+<td>1.09</td>
+<td>Efficiency the rest of the job needs to hit budget</td>
+</tr>
+<tr>
+<td>EAC (selected)</td>
+<td>1,263,790</td>
+<td>The forecast final cost every finance tab uses</td>
+</tr>
+<tr>
+<td>Forecast GM %</td>
+<td>21.0%</td>
+<td>Gross margin at that forecast (Chapter 10)</td>
+</tr>
+<tr>
+<td>Peak funding</td>
+<td>448,282</td>
+<td>Most cash the project will tie up (Chapter 12)</td>
+</tr>
+<tr>
+<td>Deal NPV</td>
+<td>505,189</td>
+<td>Value of the whole deal today (Chapter 12)</td>
+</tr>
+<tr>
+<td>PM health</td>
+<td>AMBER</td>
+<td>One colour from CPI, SPI(t) and TCPI</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Group 1</strong> is blue: the PM tabs. <strong>Group 2</strong> is green: the finance tabs. A gold <strong>Margin_Calculator</strong> stands alone. A short "how the numbers flow" block explains that changing the forecast method on PM_Forecast cell C12 changes every finance number and every line of dialogue.</p>
+<p>Rami read the tiles twice. <em>Forecast GM %.</em> <em>Peak funding.</em> <em>Deal NPV.</em> Nobody had ever asked him for these. Nadia would.</p>
+<h3>A first look at PM_KPI_Summary</h3>
+<p>The first blue tab, <strong>PM_KPI_Summary</strong>, looked familiar. It used the same layout as EVM_Summary: acronym, stands for, plain-language meaning, formula, "looks at" (colour-coded), an opening line and a live reply. But the conversation had changed. It was no longer sponsor and PM. It was <strong>the CFO and the PM</strong>. And it went further than EVM_Summary, with 19 KPIs beyond the basics, a live value and a GREEN / AMBER / RED signal for each.</p>
+<p>Row 13 stopped him cold:</p>
+<blockquote class="quote">
+<p><strong>CFO:</strong> Is the overrun people or prices? <strong>PM:</strong> Mostly people. We earned 1,813 hours of plan for 1,950 hours worked: PI 0.93, effort variance −137 h. Functional consultants are at 0.88 and data migration at 0.89.</p>
+</blockquote>
+<p>The workbook had already written the answer he was afraid of.</p>
+<h3 class="tab">Inside the tab: PM_Resources</h3>
+<p>PM_Resources rebuilds earned value in <strong>hours</strong>, one row per role. Strip the prices out and only productivity is left.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it holds</th>
+<th>How it is built</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>D – Planned hours</td>
+<td>The role's hours on Plan</td>
+<td><code>SUMIF</code> over Plan by role code</td>
+</tr>
+<tr>
+<td>E – Earned hours</td>
+<td>Planned hours × each task's earned %</td>
+<td><code>SUMPRODUCT</code> with EVM_Calc column J</td>
+</tr>
+<tr>
+<td>F – Actual hours</td>
+<td>Timesheet hours</td>
+<td><code>SUMIF</code> over Actuals by role</td>
+</tr>
+<tr>
+<td>G – Effort variance</td>
+<td>E − F</td>
+<td>Negative = more hours than the work was worth</td>
+</tr>
+<tr>
+<td>H – Productivity index</td>
+<td>E ÷ F</td>
+<td>Below 0.95 shades red</td>
+</tr>
+<tr>
+<td>I – Hours burn %</td>
+<td>F ÷ D</td>
+<td>Share of the role's hours used</td>
+</tr>
+<tr>
+<td>J – Remaining planned hours</td>
+<td>D − E</td>
+<td>Work left, in plan hours</td>
+</tr>
+<tr>
+<td>K – ETC hours at current productivity</td>
+<td>J ÷ H</td>
+<td>The trend forecast</td>
+</tr>
+<tr>
+<td>L – PM re-estimate</td>
+<td><strong>Blue input</strong></td>
+<td>What the team leads say they still need</td>
+</tr>
+<tr>
+<td>M – Re-estimate vs trend</td>
+<td>L − K</td>
+<td>Is the PM more or less optimistic than the trend?</td>
+</tr>
+<tr>
+<td>N – Bottom-up labour ETC</td>
+<td>L × rate</td>
+<td>Money still needed, per the PM</td>
+</tr>
+<tr>
+<td>O–R</td>
+<td>Planned, earned and actual labour (SAR), labour CPI</td>
+<td>The same story in riyals</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: earned hours, effort variance and productivity index</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Earned hours = for each task, planned hours × earned %, then add them up</p>
+<p>Effort variance = Earned hours − Actual hours</p>
+<p>PI = Earned hours ÷ Actual hours</p>
+</blockquote>
+<p><strong>What PI means.</strong> The hours version of CPI. A PI of 0.88 means the role needs 1 ÷ 0.88 = 1.14 hours for every hour the plan allowed. Because actual hours are costed at plan rates in this workbook, labour CPI equals PI for every role. Any cost variance left over must therefore come from materials – from <em>prices</em>.</p>
+<h3>What the hours said</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Planned h</th>
+<th>Earned h</th>
+<th>Actual h</th>
+<th>Effort variance</th>
+<th>PI</th>
+<th>Burn %</th>
+<th>Remaining h</th>
+<th>Trend h</th>
+<th>PM re-estimate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PM</td>
+<td>536</td>
+<td>255</td>
+<td>250</td>
+<td>+5</td>
+<td>1.02</td>
+<td>47%</td>
+<td>281</td>
+<td>276</td>
+<td>300</td>
+</tr>
+<tr>
+<td>SA</td>
+<td>360</td>
+<td>360</td>
+<td>390</td>
+<td>−30</td>
+<td>0.92</td>
+<td>108%</td>
+<td>0</td>
+<td>0</td>
+<td>40</td>
+</tr>
+<tr>
+<td>FC</td>
+<td>1,200</td>
+<td>672</td>
+<td>760</td>
+<td>−88</td>
+<td>0.88</td>
+<td>63%</td>
+<td>528</td>
+<td>597</td>
+<td>600</td>
+</tr>
+<tr>
+<td>DEV</td>
+<td>1,040</td>
+<td>322</td>
+<td>320</td>
+<td>+2</td>
+<td>1.01</td>
+<td>31%</td>
+<td>718</td>
+<td>714</td>
+<td>760</td>
+</tr>
+<tr>
+<td>DM</td>
+<td>520</td>
+<td>204</td>
+<td>230</td>
+<td>−26</td>
+<td>0.89</td>
+<td>44%</td>
+<td>316</td>
+<td>356</td>
+<td>340</td>
+</tr>
+<tr>
+<td>QA</td>
+<td>400</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>n/a</td>
+<td>0%</td>
+<td>400</td>
+<td>400</td>
+<td>420</td>
+</tr>
+<tr>
+<td>TR</td>
+<td>240</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>n/a</td>
+<td>0%</td>
+<td>240</td>
+<td>240</td>
+<td>240</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>4,296</strong></td>
+<td><strong>1,813</strong></td>
+<td><strong>1,950</strong></td>
+<td><strong>−137</strong></td>
+<td><strong>0.93</strong></td>
+<td><strong>45%</strong></td>
+<td><strong>2,483</strong></td>
+<td><strong>2,583</strong></td>
+<td><strong>2,700</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="twist">The sixth twist</h3>
+<p>Rami had spent three months defending the functional consultants and worrying about the developers. The developers were behind schedule, yes – they had started late – but they were <em>efficient</em>. PI 1.01. Every hour they billed delivered an hour of plan.</p>
+<p>The functional consultants were the opposite. PI 0.88. Eighty-eight hours burned beyond the value they had earned. That was SAR 22,000 at SAR 250 an hour. Tariq's team.</p>
+<p>The licence had cost SAR 8,000. The consultants had cost SAR 22,000. The solution architect, SAR 10,500. Data migration, SAR 5,980.</p>
+<p>"Add it up," Samer said, arriving with coffee.</p>
+<p>Rami did. Labour CV = SAR 488,176 earned − SAR 524,800 actual = <strong>−SAR 36,624</strong>. Materials variance = <strong>−SAR 8,000</strong>. Together, <strong>−SAR 44,624</strong>. The project's whole cost variance, split cleanly: 82% people, 18% prices.</p>
+<h3 class="clinic">KPI clinic: materials variance and the bottom-up EAC</h3>
+<p>The lower block of PM_Resources adds the money side.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>How it is built</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Planned materials &amp; licences</td>
+<td>135,000</td>
+<td>Plan!I23</td>
+</tr>
+<tr>
+<td>Actual materials to date</td>
+<td>128,000</td>
+<td>Actuals!G23</td>
+</tr>
+<tr>
+<td>Materials variance on items bought</td>
+<td>−8,000</td>
+<td>Planned materials on invoiced tasks − actual invoices</td>
+</tr>
+<tr>
+<td>Remaining planned materials</td>
+<td>15,000</td>
+<td>Materials on tasks not yet complete (training)</td>
+</tr>
+<tr>
+<td>Bottom-up labour ETC</td>
+<td>609,800</td>
+<td>Σ re-estimated hours × rate</td>
+</tr>
+<tr>
+<td>Bottom-up ETC</td>
+<td>624,800</td>
+<td>Labour ETC + remaining materials</td>
+</tr>
+<tr>
+<td><strong>Bottom-up EAC</strong></td>
+<td><strong>1,277,600</strong></td>
+<td>AC + bottom-up ETC</td>
+</tr>
+<tr>
+<td>Hours at completion</td>
+<td>4,650</td>
+<td>Actual hours + re-estimated hours</td>
+</tr>
+<tr>
+<td>Productivity index (project)</td>
+<td>0.93</td>
+<td>Earned ÷ actual hours</td>
+</tr>
+<tr>
+<td>Effort variance (project)</td>
+<td>−137 h</td>
+<td>Earned − actual hours</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Bottom-up EAC = AC + (re-estimated hours × rate, added up for every role) + remaining materials = 652,800 + 609,800 + 15,000 = 1,277,600</p>
+</blockquote>
+<p>The bottom-up EAC of SAR 1,277,600 is SAR 13,810 <em>above</em> the CPI trend. The team leads think the remaining work is harder than the past.</p>
+<h3 class="twist">The seventh twist (Samer's)</h3>
+<p>Samer ran his finger down column M, "Re-estimate vs trend".</p>
+<p>"Data migration. Your re-estimate is 340 hours. The trend says 356. You are <em>more</em> optimistic than the trend, on the one workstream where you know the vendor master is dirty."</p>
+<p>Rami opened his mouth and closed it.</p>
+<p>"Every other role you padded. That one you shaved. Why?"</p>
+<p>"Because Lina's estimate felt like an admission."</p>
+<p>"It is an admission. That is what an estimate is." Samer sat back. "If cleansing needs another 80 hours, the bottom-up EAC rises by 80 × 230 = SAR 18,400, to about SAR 1,296,000. Know that number before Nadia asks."</p>
+<h3 class="move">The Counselor's move: authoritative contribution under uncertainty</h3>
+<p>The <em>Authoritative Contribution Under Uncertainty</em> lesson says you do not hide uncertainty with softeners. You bound it with numbers.</p>
+<p>The weak line: <em>"Data migration might need a bit more time, maybe, depending on the client."</em></p>
+<p>The Counselor line: <em>"Data migration carries between 340 and 420 remaining hours. The difference is SAR 18,400 and turns on one requirement: a cleansed vendor master by 21 May."</em></p>
+<p>The second sentence has a range, an amount, a requirement and a date. It is uncertain and authoritative at the same time.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> PM_Resources answers the question every CFO asks: is it people or prices? Earned hours and the productivity index isolate efficiency from rates. Here the answer is 82% people – functional consultants and the architect – and 18% licences. The PM re-estimate column turns judgement into a bottom-up EAC, so check whether your own re-estimates are honest.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-8">Chapter 8 — Four Futures</h2>
+<p class="tabs">Tab covered: PM_Forecast, sections A and B</p>
+<p>At two o'clock on Saturday, Faris walked onto the eleventh floor in a weekend polo shirt. That alone was a warning.</p>
+<p>"Working hard," he said. It was not a question. He pulled a chair next to Rami's and looked at the screen. "Ah. The new tabs. Good. Show me where the forecast is chosen."</p>
+<p>Rami clicked to <strong>PM_Forecast</strong>. Cell C12, blue on yellow, held a dropdown: <em>Typical (CPI continues)</em>.</p>
+<p>"Switch it to the atypical one," Faris said pleasantly. "The licence was a one-off. We agreed."</p>
+<p>"We didn't agree, Faris."</p>
+<p>"Then agree now. I'll see you at nine tomorrow." He tapped the desk twice and left.</p>
+<p>Rami looked at Samer, who had sat through the whole exchange in the corner with a newspaper.</p>
+<p>"Before you decide anything," Samer said, without lowering the paper, "find out what that cell <em>does</em>."</p>
+<h3 class="tab">Inside the tab: PM_Forecast, section A — four ways to forecast</h3>
+<p>Section A puts the four EAC methods side by side, each with its own ETC, VAC, the TCPI needed to hit it, the gross margin it implies and when to use it.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Formula</th>
+<th>EAC</th>
+<th>ETC</th>
+<th>VAC</th>
+<th>TCPI to hit it</th>
+<th>Forecast GM</th>
+<th>GM %</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Typical (CPI continues)</td>
+<td>BAC ÷ CPI</td>
+<td>1,263,790</td>
+<td>610,990</td>
+<td>−86,390</td>
+<td>0.93</td>
+<td>336,210</td>
+<td>21.0%</td>
+</tr>
+<tr>
+<td>Atypical (one-off overrun)</td>
+<td>AC + (BAC − EV)</td>
+<td>1,222,024</td>
+<td>569,224</td>
+<td>−44,624</td>
+<td>1.00</td>
+<td>377,976</td>
+<td>23.6%</td>
+</tr>
+<tr>
+<td>Composite (CPI × SPI)</td>
+<td>AC + (BAC − EV) ÷ (CPI × SPI)</td>
+<td>1,339,133</td>
+<td>686,333</td>
+<td>−161,733</td>
+<td>0.83</td>
+<td>260,867</td>
+<td>16.3%</td>
+</tr>
+<tr>
+<td>Bottom-up re-estimate</td>
+<td>AC + Σ re-estimated hours × rate + materials</td>
+<td>1,277,600</td>
+<td>624,800</td>
+<td>−100,200</td>
+<td>0.91</td>
+<td>322,400</td>
+<td>20.2%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Row 10 shows the <strong>spread</strong>: the gap between the highest and lowest EAC, <strong>SAR 117,109</strong>.</p>
+<p>Row 12 is the selector. Rows 13 to 15 show the selected EAC, ETC and VAC. And the tab's note says plainly: <em>this EAC flows into FIN_PnL, FIN_Cashflow, FIN_KPI_Summary and the CFO review.</em></p>
+<p>Rami read that sentence twice. The cell Faris wanted changed was not a PM setting. It was the number the CFO's whole margin report would be built on.</p>
+<h3 class="clinic">KPI clinic: the four EACs, and what each one assumes</h3>
+<p>Every EAC formula is a <em>story about the future</em>. Pick the formula and you have picked the story.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>The story it tells</th>
+<th>When it is honest</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Typical</td>
+<td>The future will look like the past.</td>
+<td>Performance has been steady for several months.</td>
+</tr>
+<tr>
+<td>Atypical</td>
+<td>The past was an accident; the future goes exactly to plan.</td>
+<td>You can prove the cause is gone for good.</td>
+</tr>
+<tr>
+<td>Composite</td>
+<td>We will pay extra to keep the date.</td>
+<td>The deadline is fixed and you will add resource or overtime.</td>
+</tr>
+<tr>
+<td>Bottom-up</td>
+<td>The team re-planned the remaining work.</td>
+<td>After a re-plan, or when the trend no longer describes what is left.</td>
+</tr>
+</tbody>
+</table></div>
+<p>The atypical EAC is honest only if the variance has a single, finished cause. Here, 82% of the variance is labour productivity (Chapter 7), and it has appeared every month since January (Chapter 5). The atypical story does not survive contact with the data.</p>
+<h3 class="clinic">KPI clinic: TCPI to hit each EAC</h3>
+<p>The column "TCPI to hit this EAC" is the cleverest column on the tab.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>TCPI to hit an EAC = (BAC − EV) ÷ (EAC − AC) = work left ÷ money the forecast allows</p>
+</blockquote>
+<p>It asks: <em>to land on this forecast, how efficient must the remaining work be?</em></p>
+<ul>
+<li>Typical: 0.93. Exactly today's CPI. That is the definition of "efficiency continues".</li>
+<li>Atypical: <strong>1.00</strong>. The team must perform exactly to plan from tomorrow onwards. They have never done that.</li>
+<li>Composite: 0.83. Worse than today, because you are buying speed.</li>
+<li>Bottom-up: 0.91. The team expects to be slightly less efficient than today.</li>
+</ul>
+<p>"So the atypical forecast requires a team that has never once hit plan to hit it every week until September," Rami said.</p>
+<p>"That," said Samer, "is the sentence. Write it down."</p>
+<h3 class="clinic">KPI clinic: EAC spread</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>EAC spread = highest EAC − lowest EAC = 1,339,133 − 1,222,024 = 117,109</p>
+</blockquote>
+<p><strong>What it means.</strong> How much the methods disagree. Here the spread is 10% of BAC. The forecast is a judgement call, so you must say which method you report and why. The signal on PM_KPI_Summary turns AMBER above 5% of BAC and RED above 10%.</p>
+<h3 class="tab">Inside the tab: section B — to-complete performance</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>TCPI to finish on BAC</td>
+<td>1.09</td>
+<td>(BAC − EV) ÷ (BAC − AC)</td>
+</tr>
+<tr>
+<td>Current CPI</td>
+<td>0.93</td>
+<td>EV ÷ AC</td>
+</tr>
+<tr>
+<td>Efficiency stretch needed</td>
+<td>+0.15</td>
+<td>TCPI − CPI</td>
+</tr>
+<tr>
+<td>Stretch as % improvement on today</td>
+<td>+16.5%</td>
+<td>TCPI ÷ CPI − 1</td>
+</tr>
+<tr>
+<td>TCPI to hit the selected EAC</td>
+<td>0.93</td>
+<td>(BAC − EV) ÷ (EAC − AC)</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: TCPI − CPI, the efficiency stretch</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Stretch = TCPI − CPI = 1.085 − 0.932 = +0.15</p>
+</blockquote>
+<p><strong>What it means.</strong> How much better than today the team must work to hit budget. A stretch of +0.15 is a 16.5% improvement in output per riyal, sustained for four months. The PM_KPI_Summary signal is GREEN up to +0.05, AMBER up to +0.10 and RED beyond. This project is <strong>RED</strong>.</p>
+<p>On PM_KPI_Summary, the exchange for this row reads:</p>
+<blockquote class="quote">
+<p><strong>PM:</strong> The team knows it has to work smarter in the second half. <strong>CFO:</strong> Smarter by how much? TCPI − CPI = +0.15. That is not a pep talk, it is 16.5% more output per riyal, starting now. Show me which roles deliver it.</p>
+</blockquote>
+<h3 class="twist">The eighth twist</h3>
+<p>Samer folded the newspaper.</p>
+<p>"Do the experiment," he said. "Switch C12 to atypical. Watch what moves. Then switch it back."</p>
+<p>Rami switched it. KPI_Hub's EAC tile dropped to SAR 1,222,024. Forecast GM jumped from 21.0% to 23.6%. On FIN_PnL, the margin erosion shrank by 2.6 points. On FIN_KPI_Summary, the percentage-of-completion row changed its wording: <em>"The ledger is 1.8 pts ahead of delivered work because the EAC we report is optimistic. Revenue is being booked before it is earned."</em></p>
+<p>Rami went cold. "It changes the revenue."</p>
+<p>"It changes the revenue Nadia will book this quarter," Samer said. "Faris doesn't want a nicer colour. He wants a nicer quarter. By Sunday night you will understand exactly how."</p>
+<p>Rami switched C12 back to <em>Typical (CPI continues)</em>.</p>
+<h3 class="move">The Counselor's move: holding ground under push</h3>
+<p>The <em>Holding Ground Under Push</em> lesson describes the <strong>Reasonableness Trap</strong>: the other side labels your position as difficult, and you rush to prove you're a team player. Faris would not argue about numbers. He would argue about loyalty.</p>
+<p>Samer scripted the three likely pushes and the hammer ladder for each.</p>
+<ol>
+<li><strong>Push:</strong> <em>"Come on, Rami, we're a team. Don't make me look bad in front of Nadia."</em> <strong>Full ARC:</strong> <em>"I hear that. The typical forecast needs a TCPI of 0.93, which matches our track record. The atypical one needs 1.00, which we've never hit. I'll show both, labelled, and report the typical."</em></li>
+<li><strong>Push:</strong> <em>"You're being rigid."</em> <strong>Short ARC:</strong> <em>"I understand. The method has to match the evidence. It stays typical."</em></li>
+<li><strong>Push:</strong> <em>"Change it."</em> <strong>Strike:</strong> <em>"The forecast is typical."</em> Then a neutral nod, and silence: the <strong>deadbolt</strong>.</li>
+</ol>
+<p>"Each step is shorter," Samer said. "Shorter is stronger. The moment you add a sentence, you're the defendant again."</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> PM_Forecast section A shows four EACs, four stories about the future. The TCPI-to-hit column exposes how much each story demands of the team. The selector in C12 is not cosmetic: it drives margin, revenue recognition and cash on every finance tab. Choose the method the evidence supports, and show the others beside it.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-9">Chapter 9 — Days, Not Riyals</h2>
+<p class="tabs">Tab covered: PM_Forecast, sections C, D and E</p>
+<p>At 7:30 on Saturday evening, a WhatsApp message arrived from Hessa Al-Dosari, the client's PMO lead.</p>
+<blockquote class="napkin">
+<p><em>Rami – board confirmed go-live 20 August. Not negotiable. Please confirm on Sunday you are on track.</em></p>
+</blockquote>
+<p>The baseline go-live was 20 August. The Milestones tab already forecast 27 August. Rami's thumb hovered over the reply box.</p>
+<p>"Don't," Samer said. "Not until you know the real date. Your SPI is 0.89. Tell me: in days, how late are you?"</p>
+<p>Rami opened his mouth. Nothing came out. SPI was a ratio of money. It did not have days in it.</p>
+<p>"Exactly," said Samer. "Section C."</p>
+<h3>Why SPI lies late in a project</h3>
+<p>SPI = EV ÷ PV. At the end of any project, even a late one, all the work is eventually done. EV then equals BAC, and PV also equals BAC. So SPI drifts back to 1.00, however many months late you finish. The Exam_Tips tab warns about this. In the last third of a project, money SPI stops measuring time.</p>
+<p>Earned Schedule fixes this. Walt Lipke introduced it in 2003, and PMI's Practice Standard for EVM now includes it. It turns earned value back into a <strong>date</strong>.</p>
+<h3 class="tab">Inside the tab: section C — earned schedule</h3>
+<p>Rows 25 and 26 build a small time-phased curve: the project start (4 January, PV = 0), then every month end and the status date from S_Curve, with cumulative PV at each point.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Date</th>
+<th>Cumulative PV</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>4 Jan</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2</td>
+<td>31 Jan</td>
+<td>95,941</td>
+</tr>
+<tr>
+<td>3</td>
+<td>28 Feb</td>
+<td>184,350</td>
+</tr>
+<tr>
+<td>4</td>
+<td>31 Mar</td>
+<td>452,700</td>
+</tr>
+<tr>
+<td>5</td>
+<td>30 Apr</td>
+<td>635,603</td>
+</tr>
+<tr>
+<td>6</td>
+<td>7 May (status)</td>
+<td>683,172</td>
+</tr>
+<tr>
+<td>7–11</td>
+<td>31 May – 30 Sep</td>
+<td>830,474 → 1,177,400</td>
+</tr>
+</tbody>
+</table></div>
+<p>Then the question: <em>on what date did the baseline expect to have earned SAR 608,176?</em> EV sits between 31 March (452,700) and 30 April (635,603).</p>
+<h3 class="clinic">KPI clinic: ES — Earned Schedule</h3>
+<p><strong>What it means.</strong> The date on the baseline when the plan expected to have earned what you have actually earned today.</p>
+<p><strong>The formula.</strong> Find the last curve point where PV is at most EV (point <em>k</em>), then interpolate linearly to the next one:</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Step 1: find the last date on the PV curve where PV is still below EV. Call it point k.</p>
+<p>Step 2: ES = date k + [(EV − PV at k) ÷ (PV at next point − PV at k)] × days between the two points</p>
+</blockquote>
+<p><strong>The worked number.</strong></p>
+<blockquote class="quote">
+<p><strong>Worked out</strong></p>
+<p>ES = 31 Mar + [(608,176 − 452,700) ÷ (635,603 − 452,700)] × 30 days = 31 Mar + (155,476 ÷ 182,903) × 30 = 31 Mar + 25.5 days ≈ 25 Apr</p>
+</blockquote>
+<p><strong>How to read it.</strong> Today is 7 May. The project has done what the plan expected by 25 April.</p>
+<h3 class="clinic">KPI clinic: SV(t) and SPI(t)</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>SV(t) = ES − AT = 25 Apr − 7 May ≈ −11.5 days</p>
+</blockquote>
+<p><strong>Schedule variance in time.</strong> AT is "actual time", the status date. The project is about 11 days behind. That is a number a client understands.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>SPI(t) = (ES − start) ÷ (AT − start) = 111.5 days ÷ 123 days = 0.91</p>
+</blockquote>
+<p><strong>Time-based SPI.</strong> Every 10 calendar days deliver 9.1 days of planned progress. Unlike money SPI, it does not drift back to 1.0 at the end.</p>
+<h3 class="clinic">KPI clinic: IEAC(t) — the forecast finish</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>IEAC(t) = Planned duration ÷ SPI(t) = 249 ÷ 0.907 = 275 days</p>
+<p>Forecast finish = start + IEAC(t) = 4 Jan + 275 days ≈ 5 Oct 2026</p>
+</blockquote>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Finish date</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>10 Sep 2026</td>
+<td>Baseline finish (end of hypercare)</td>
+</tr>
+<tr>
+<td>17 Sep 2026</td>
+<td>Milestone plan: forecast go-live 27 Aug + 21 days of hypercare</td>
+</tr>
+<tr>
+<td>5 Oct 2026</td>
+<td>Earned schedule, if the pace of SPI(t) continues</td>
+</tr>
+</tbody>
+</table></div>
+<p>The slip against the baseline is <strong>26 days</strong>. The gap between earned schedule and the PM's own milestone plan is <strong>19 days</strong>. That gap is risk the PM is carrying without having named it.</p>
+<h3 class="twist">The ninth twist</h3>
+<p>Rami worked backwards. If the whole project finishes 26 days late at today's pace, go-live, which sits three weeks before the end, lands around 15 September. Not 20 August. Not even 27 August.</p>
+<p>"Hessa wants 20 August confirmed," he said.</p>
+<p>"Hessa wants a date she can defend to her board," Samer said. "Give her a true one, and the price of a better one. That is a gift, not a betrayal."</p>
+<h3 class="tab">Inside the tab: section D — burn rate</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Months elapsed since start</td>
+<td>4.0</td>
+<td>(AT − start) ÷ 30.44</td>
+</tr>
+<tr>
+<td>Average monthly burn</td>
+<td>161,541</td>
+<td>AC ÷ months elapsed</td>
+</tr>
+<tr>
+<td>Months left to baseline finish</td>
+<td>4.1</td>
+<td>(baseline finish − AT) ÷ 30.44</td>
+</tr>
+<tr>
+<td>Burn needed to finish on BAC by baseline finish</td>
+<td>126,726</td>
+<td>(BAC − AC) ÷ months left</td>
+</tr>
+<tr>
+<td>Burn implied by the selected forecast</td>
+<td>147,595</td>
+<td>ETC ÷ months left</td>
+</tr>
+<tr>
+<td>Burn acceleration implied</td>
+<td>−8.6%</td>
+<td>Required burn ÷ average burn − 1</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: burn rate and burn acceleration</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Burn acceleration = (ETC ÷ months left) ÷ (AC ÷ months elapsed) − 1 = 147,595 ÷ 161,541 − 1 = −8.6%</p>
+</blockquote>
+<p><strong>What it means.</strong> How much faster (or slower) the project must spend to finish its forecast by the baseline date. A positive number means you must run hotter than you ever have.</p>
+<p><strong>The surprise.</strong> Here it is <strong>negative</strong>: −8.6%. Finishing on time needs SAR 147,595 a month, less than the SAR 161,541 average. Why? The average includes the SAR 128,000 licence invoice in March, a one-time lump.</p>
+<p>So money is not the constraint. The PM_KPI_Summary row says it in the CFO's voice: <em>"The money says yes – SAR 147,595 a month is below your SAR 161,541 average. But earned schedule says you finish 26 days late, so the constraint is output per riyal, not budget per month."</em></p>
+<p>The project can afford to finish on time. It cannot <em>produce</em> fast enough to.</p>
+<h3 class="tab">Inside the tab: section E — execution signals</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>What it says</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tasks due by status date (baseline)</td>
+<td>7</td>
+<td>Baseline finish on or before 7 May</td>
+</tr>
+<tr>
+<td>Tasks completed</td>
+<td>6</td>
+<td>Status = Complete</td>
+</tr>
+<tr>
+<td>BEI – Baseline Execution Index</td>
+<td>0.86</td>
+<td>Completed ÷ due</td>
+</tr>
+<tr>
+<td>Tasks over budget (CV &lt; 0)</td>
+<td>10</td>
+<td>Of 12 started</td>
+</tr>
+<tr>
+<td>Tasks behind schedule (SV &lt; 0)</td>
+<td>5</td>
+<td></td>
+</tr>
+<tr>
+<td>Milestones achieved</td>
+<td>2</td>
+<td>M1, M2</td>
+</tr>
+<tr>
+<td>Milestones late or forecast late</td>
+<td>6</td>
+<td>All of them</td>
+</tr>
+<tr>
+<td>Average milestone slip</td>
+<td>+8.2 days</td>
+<td></td>
+</tr>
+<tr>
+<td>Go-live slip</td>
+<td>+7 days</td>
+<td>Already, before earned schedule</td>
+</tr>
+<tr>
+<td>% complete − % spent</td>
+<td>−3.8 pts</td>
+<td>Money running ahead of progress</td>
+</tr>
+<tr>
+<td>PM health</td>
+<td>AMBER</td>
+<td>CPI, SPI(t) ≥ 0.90 and TCPI ≤ 1.10</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: BEI — Baseline Execution Index</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>BEI = Tasks completed ÷ Tasks the baseline said would be complete = 6 ÷ 7 = 0.86</p>
+</blockquote>
+<p><strong>What it means.</strong> Are you finishing things, or just starting them? BEI comes from the US DCMA 14-point schedule assessment. Below 0.95 means tasks are finishing later than the baseline. The missing task is 4.1, data mapping and cleansing, due 30 April. Lina's task.</p>
+<h3 class="clinic">KPI clinic: PM health</h3>
+<p>The PM health rule on PM_Forecast row 62 is stricter in one way and fairer in another than the WPR's RAG. GREEN needs CPI and SPI(t) both at least 0.95 and TCPI at most 1.05. AMBER needs all three within 10%. The WPR says RED (money SPI 0.89). PM health says AMBER (SPI(t) 0.91). Both are honest. They measure lateness differently, and the time-based one is the one that stays honest to the end.</p>
+<h3 class="move">The Counselor's move: concrete over abstract</h3>
+<p>Rami drafted his reply to Hessa three times. Samer crossed out the first two.</p>
+<p>Draft one: <em>"We're broadly on track with some risks to manage."</em> Abstract. Crossed out.</p>
+<p>Draft two: <em>"There may be some slippage, which we're working hard to recover."</em> Defensive. Crossed out.</p>
+<p>Draft three, the one he sent:</p>
+<blockquote class="quote">
+<p><em>"Hessa – at today's pace the project is 11 days behind its plan, and go-live lands in mid-September, not 20 August. 20 August is achievable on two conditions: a cleansed vendor master by 21 May and one additional developer from 17 May. I will bring both to Sunday's review."</em></p>
+</blockquote>
+<p>"Concrete nouns," Samer said. "Days. Dates. A person. A file. She can say yes or no to each of them. Abstract words give her nothing to decide."</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> Earned schedule turns EV into a date: ES, SV(t) in days, SPI(t) and a forecast finish date that stays honest to the end of the project. Burn rate shows whether money or output is the constraint. BEI and milestone slip show whether work is being finished. Here the answer is clear: money is not the problem, output is.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-10">Chapter 10 — The Other Side of the Table</h2>
+<p class="tabs">Tabs covered: FIN_Inputs, FIN_PnL sections A and B</p>
+<p>At 10:14 on Saturday night, a second email from Nadia arrived.</p>
+<blockquote class="quote">
+<p><strong>Subject:</strong> Before nine Come at 8. Bring the workbook. I'd like to walk you through the green tabs myself. – N.</p>
+</blockquote>
+<p><em>Walk you through.</em> Rami read it to Samer over the phone.</p>
+<p>There was a long silence. Then Samer laughed, the first real laugh Rami had heard from him.</p>
+<p>"She built them," Samer said. "The blue and green tabs. Nadia asked the PMO for them last month. She trained under me for three years before she went into finance. Did you think the Counselor only had one student?"</p>
+<p>Rami stared at the ceiling. The tabs he had been studying for two days were not a tool. They were a <strong>test</strong>. The CFO had built the exam.</p>
+<p>"Then tonight," Samer said, "you learn to think like the person who wrote it."</p>
+<h3 class="tab">Inside the tab: FIN_Inputs</h3>
+<p>FIN_Inputs holds everything the cost model does not know: what the client pays, when, and what the relationship is worth afterwards. It uses the same colour code: blue on yellow for inputs. It has four sections.</p>
+<p><strong>Section 1 – Contract and commercial terms.</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Value</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Contract signed</td>
+<td>21 Dec 2025</td>
+<td>Advance invoice date</td>
+</tr>
+<tr>
+<td>Contract type</td>
+<td>Fixed price (dropdown: Fixed price / T&amp;M / Capped T&amp;M)</td>
+<td>Decides how revenue behaves when cost moves</td>
+</tr>
+<tr>
+<td>Contract price – services</td>
+<td>SAR 1,600,000</td>
+<td>Revenue</td>
+</tr>
+<tr>
+<td>Approved change orders</td>
+<td>0</td>
+<td>Signed changes add to revenue</td>
+</tr>
+<tr>
+<td>Pending change request – price</td>
+<td>SAR 90,000</td>
+<td>One extra developer for 6 weeks</td>
+</tr>
+<tr>
+<td>Probability of approval</td>
+<td>60%</td>
+<td>Judgement</td>
+</tr>
+<tr>
+<td>Extra developer hours</td>
+<td>240</td>
+<td>6 weeks × 40 h</td>
+</tr>
+<tr>
+<td>CR delivery cost</td>
+<td>SAR 52,800</td>
+<td>240 h × DEV rate (formula)</td>
+</tr>
+<tr>
+<td>Management reserve</td>
+<td>SAR 60,000</td>
+<td>Outside BAC; the sponsor's</td>
+</tr>
+<tr>
+<td>Target gross margin</td>
+<td>30%</td>
+<td>Company hurdle</td>
+</tr>
+<tr>
+<td>Overhead allocation</td>
+<td>12% of revenue</td>
+<td>SG&amp;A charge</td>
+</tr>
+<tr>
+<td>Bid / pre-sales cost</td>
+<td>SAR 45,000</td>
+<td>Sunk cost of winning</td>
+</tr>
+<tr>
+<td>Payment terms (DSO)</td>
+<td>60 days</td>
+<td>Invoice to cash</td>
+</tr>
+<tr>
+<td>Cost of capital (WACC)</td>
+<td>10% a year</td>
+<td>Prices the cash gap</td>
+</tr>
+<tr>
+<td>Retention invoice timing</td>
+<td>30 days after hypercare</td>
+<td>Final 5%</td>
+</tr>
+<tr>
+<td>Hours per day</td>
+<td>8</td>
+<td>Turns hourly rates into day rates</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Section 2 – Role commercials.</strong> The cost rate comes from Inputs (green). The sell rate and target utilisation are typed (blue).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Cost / h</th>
+<th>Sell / h</th>
+<th>Utilisation</th>
+<th>Recovery cost / h</th>
+<th>Markup on cost</th>
+<th>Margin at rate card after bench</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PM</td>
+<td>300</td>
+<td>450</td>
+<td>75%</td>
+<td>400</td>
+<td>50%</td>
+<td>11%</td>
+</tr>
+<tr>
+<td>SA</td>
+<td>350</td>
+<td>520</td>
+<td>70%</td>
+<td>500</td>
+<td>49%</td>
+<td>4%</td>
+</tr>
+<tr>
+<td>FC</td>
+<td>250</td>
+<td>380</td>
+<td>80%</td>
+<td>313</td>
+<td>52%</td>
+<td>18%</td>
+</tr>
+<tr>
+<td>DEV</td>
+<td>220</td>
+<td>330</td>
+<td>85%</td>
+<td>259</td>
+<td>50%</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>DM</td>
+<td>230</td>
+<td>340</td>
+<td>80%</td>
+<td>288</td>
+<td>48%</td>
+<td>15%</td>
+</tr>
+<tr>
+<td>QA</td>
+<td>160</td>
+<td>240</td>
+<td>85%</td>
+<td>188</td>
+<td>50%</td>
+<td>22%</td>
+</tr>
+<tr>
+<td>TR</td>
+<td>180</td>
+<td>270</td>
+<td>70%</td>
+<td>257</td>
+<td>50%</td>
+<td>5%</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sections 3 and 4</strong> hold the billing plan and the annuity after go-live. They are the plot of Chapters 11 and 12.</p>
+<h3 class="clinic">KPI clinic: recovery cost and utilisation</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Recovery cost per hour = Loaded cost per hour ÷ Utilisation e.g. FC: 250 ÷ 0.80 = 312.50</p>
+</blockquote>
+<p><strong>What it means.</strong> A consultant is not billable every hour. Leave, training, pre-sales and gaps between projects all have to be paid for. If a functional consultant costs SAR 250 an hour and bills 80% of their hours, each <em>billed</em> hour must recover 250 ÷ 0.80 = <strong>SAR 312.50</strong>.</p>
+<p>The loaded rate in the EVM model assumes 100% utilisation. Finance does not.</p>
+<h3 class="clinic">KPI clinic: markup is not margin</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Markup = (Price − Cost) ÷ Cost</p>
+<p>Margin = (Price − Cost) ÷ Price</p>
+</blockquote>
+<p>The same riyals, divided by a different number. A PM sold at SAR 450 against a SAR 300 cost has a 50% markup but a 33% margin. Sales teams quote markup. Finance reports margin. Confusing the two is the fastest way to lose a CFO's respect.</p>
+<h3 class="tab">Inside the tab: FIN_PnL, section A — the project P&amp;L</h3>
+<p>FIN_PnL compares the project as sold (budget) with the project as forecast (at the EAC selected on PM_Forecast).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Budget (as sold)</th>
+<th>Forecast</th>
+<th>Variance</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue</td>
+<td>1,600,000</td>
+<td>1,600,000</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Labour cost</td>
+<td>1,042,400</td>
+<td>1,120,790</td>
+<td>+78,390</td>
+</tr>
+<tr>
+<td>Materials &amp; licences</td>
+<td>135,000</td>
+<td>143,000</td>
+<td>+8,000</td>
+</tr>
+<tr>
+<td><strong>Total delivery cost (BAC → EAC)</strong></td>
+<td><strong>1,177,400</strong></td>
+<td><strong>1,263,790</strong></td>
+<td><strong>+86,390</strong></td>
+</tr>
+<tr>
+<td><strong>Gross margin</strong></td>
+<td><strong>422,600</strong></td>
+<td><strong>336,210</strong></td>
+<td><strong>−86,390</strong></td>
+</tr>
+<tr>
+<td>Gross margin %</td>
+<td>26.4%</td>
+<td>21.0%</td>
+<td>−5.4 pts</td>
+</tr>
+<tr>
+<td>Markup on cost</td>
+<td>35.9%</td>
+<td>26.6%</td>
+<td>−9.3 pts</td>
+</tr>
+<tr>
+<td>Overhead allocation (12%)</td>
+<td>192,000</td>
+<td>192,000</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Bid cost (sunk)</td>
+<td>45,000</td>
+<td>45,000</td>
+<td>0</td>
+</tr>
+<tr>
+<td><strong>Net project contribution</strong></td>
+<td><strong>185,600</strong></td>
+<td><strong>99,210</strong></td>
+<td><strong>−86,390</strong></td>
+</tr>
+<tr>
+<td>Net contribution %</td>
+<td>11.6%</td>
+<td>6.2%</td>
+<td>−5.4 pts</td>
+</tr>
+<tr>
+<td>Bench cost carried in the rates</td>
+<td>282,685</td>
+<td>309,578</td>
+<td>+26,893</td>
+</tr>
+<tr>
+<td>Gross margin after bench</td>
+<td>8.7%</td>
+<td>1.7%</td>
+<td>−7.0 pts</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: gross margin, net contribution and the true margin</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Gross margin = Revenue − Delivery cost</p>
+<p>GM% = Gross margin ÷ Revenue</p>
+</blockquote>
+<p><strong>Gross margin</strong> is what the project keeps after paying for delivery. On a fixed price, revenue does not move, so every riyal of the SAR 86,390 overrun comes straight out of margin.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Net contribution = Gross margin − Overhead − Bid cost</p>
+</blockquote>
+<p><strong>Net contribution</strong> is what the project adds to the company's operating profit after its share of sales, HR, finance and offices, and the cost of winning it.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Margin after bench = (Gross margin − Bench cost) ÷ Revenue</p>
+</blockquote>
+<p><strong>Margin after bench</strong> is the true economic margin. Bench cost is the cost of the team's unbilled hours, allocated through utilisation: hours × (recovery cost − loaded cost).</p>
+<h3 class="twist">The tenth twist</h3>
+<p>Rami looked at the bottom line twice.</p>
+<p><strong>1.7%.</strong></p>
+<p>The project he had called "going reasonably well" since January would, at its current forecast, earn SAR 336,210 of gross margin. It would also consume about SAR 309,578 of its people's bench time. What was left was SAR 26,632 on a SAR 1.6 million contract.</p>
+<p>"It's breaking even," he said. "Economically, it's breaking even."</p>
+<p>"It was never healthy," Samer said quietly. "Look at the budget column."</p>
+<p>As sold, the margin was 26.4%, already below the 30% target. After bench it was 8.7%. The project had been priced thin before a single hour was worked.</p>
+<h3 class="tab">Inside the tab: FIN_PnL, section B — price, rate and breakeven</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rate-card value of the plan</td>
+<td>1,700,200</td>
+<td>Planned hours × sell rate + materials</td>
+</tr>
+<tr>
+<td>Rate leakage (discount vs rate card)</td>
+<td>5.9%</td>
+<td>1 − revenue ÷ rate-card value</td>
+</tr>
+<tr>
+<td>Blended sell rate</td>
+<td>364 / h</td>
+<td>Rate-card labour ÷ planned hours</td>
+</tr>
+<tr>
+<td>Realised rate per planned hour</td>
+<td>341 / h</td>
+<td>(Revenue − materials) ÷ planned hours</td>
+</tr>
+<tr>
+<td>Realised rate per forecast hour</td>
+<td>313 / h</td>
+<td>(Revenue − materials) ÷ 4,650 forecast hours</td>
+</tr>
+<tr>
+<td>Blended cost rate</td>
+<td>243 / h</td>
+<td>Planned labour ÷ planned hours</td>
+</tr>
+<tr>
+<td>Price floor (zero margin)</td>
+<td>1,263,790</td>
+<td>Equals the forecast EAC</td>
+</tr>
+<tr>
+<td>Price for target margin</td>
+<td>1,805,414</td>
+<td>EAC ÷ (1 − 30%)</td>
+</tr>
+<tr>
+<td>Price gap to target</td>
+<td>205,414</td>
+<td>Target price − revenue</td>
+</tr>
+<tr>
+<td>Discount headroom at budget cost</td>
+<td>−5.1%</td>
+<td>1 − (BAC ÷ 0.70) ÷ revenue</td>
+</tr>
+<tr>
+<td>Cost overrun that wipes out margin</td>
+<td>35.9%</td>
+<td>Revenue ÷ BAC − 1</td>
+</tr>
+<tr>
+<td>Overrun consumed so far</td>
+<td>7.3%</td>
+<td>EAC ÷ BAC − 1</td>
+</tr>
+<tr>
+<td>Share of margin buffer used</td>
+<td>20%</td>
+<td>(EAC − BAC) ÷ (revenue − BAC)</td>
+</tr>
+<tr>
+<td>Overrun the target margin could absorb</td>
+<td>−4.9%</td>
+<td>Revenue × 0.70 ÷ BAC − 1</td>
+</tr>
+<tr>
+<td>Margin of safety</td>
+<td>21.0%</td>
+<td>(Revenue − EAC) ÷ revenue</td>
+</tr>
+<tr>
+<td>Margin erosion</td>
+<td>−5.4 pts</td>
+<td>Forecast GM% − budget GM%</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: realised rate and rate leakage</h3>
+<p><strong>Rate leakage</strong> (5.9%) is the discount given at the sale. <strong>Realised rate</strong> is what you earn per hour after that discount, and it keeps falling as hours grow. Planned: SAR 341 an hour. Forecast: SAR 313 an hour. On a fixed price, every extra hour dilutes the rate. The leak in delivery (SAR 28 an hour) is now bigger than the leak in the sale (SAR 23 an hour).</p>
+<h3 class="clinic">KPI clinic: price floor, target price and overrun tolerance</h3>
+<p>The <strong>price floor</strong> is the lowest price that still breaks even: the forecast cost itself, SAR 1,263,790. The <strong>price for target margin</strong> is what you should have charged to make 30% at today's cost: SAR 1,805,414. The deal is SAR 205,414 under it.</p>
+<p><strong>Overrun tolerance</strong> answers: <em>how far can cost overrun BAC before margin hits zero?</em> Here it is 35.9%. The forecast has used 7.3% of that, which is 20% of the buffer gone at 52% complete. The <strong>overrun the target margin could absorb</strong> is negative (−4.9%): the deal was below target even if delivered perfectly.</p>
+<h3 class="move">The Counselor's move: the gravity audit</h3>
+<p>"Tomorrow, Nadia will not ask what the margin is," Samer said. "She already knows. She will watch whether <em>you</em> know, and how you carry it. The <em>Gravity Audit</em> lesson: strip every word that floats."</p>
+<p>Rami's first draft: <em>"The margin has eroded somewhat due to various delivery challenges."</em></p>
+<p>After the audit: <em>"Gross margin falls from 26.4% sold to 21.0% forecast. After bench cost, the project earns 1.7%. The deal was priced 5.1% below target before delivery began."</em></p>
+<p>"Three sentences," Samer said. "Each one a number. Not one adjective. Now she is auditing the deal, not you."</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> FIN_Inputs adds what the EVM model cannot see: price, sell rates, utilisation, reserve, terms. FIN_PnL turns the selected EAC into margin. Gross margin, net contribution and margin after bench tell three different truths, and here they say 21.0%, 6.2% and 1.7%. The breakeven block shows the deal was priced below target from the start.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-11">Chapter 11 — Revenue You Haven't Earned</h2>
+<p class="tabs">Tabs covered: FIN_Inputs section 3 (billing plan), FIN_PnL section C (revenue recognition)</p>
+<p>Sunday, 8:00 a.m. Nadia Al-Sayegh's office was glass on two sides and books on the other two. She had the workbook open before Rami sat down.</p>
+<p>"Samer told you," she said. Not a question.</p>
+<p>"That you built the tabs. Yes."</p>
+<p>"Good. Then we can skip the part where you pretend to be surprised." She turned her screen towards him. "First question. What did you set PM_Forecast C12 to?"</p>
+<p>"Typical. CPI continues."</p>
+<p>"Did anyone ask you to change it?"</p>
+<p>Rami held her eyes for three seconds. <em>Silence is an ARC,</em> Samer had said. <em>Use it.</em></p>
+<p>"Yes," he said. "I kept it."</p>
+<p>Nadia nodded once and wrote something on a pad. "Then let's talk about revenue."</p>
+<h3>Revenue, billing and cash are three different things</h3>
+<p>Nadia drew three columns on her whiteboard. <strong>Recognised. Billed. Collected.</strong></p>
+<p>"Project managers think these are one number," she said. "They are three. Revenue is what the accounting standard lets me book. Billing is what the contract lets me invoice. Cash is what the client actually pays. They move on three different clocks."</p>
+<h3 class="tab">Inside the tab: FIN_Inputs, section 3 — the billing plan</h3>
+<p>The contract invoices on milestones. Each billing event is tied to a trigger: contract signature (SIGN), a row on the Milestones tab (M1–M6), or the end of hypercare (HYPER).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>Trigger</th>
+<th>%</th>
+<th>Amount (SAR)</th>
+<th>Baseline invoice</th>
+<th>Forecast invoice</th>
+<th>Invoiced by 7 May?</th>
+<th>Forecast cash-in</th>
+<th>Collected by 7 May?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>B0 Advance on signing</td>
+<td>SIGN</td>
+<td>15%</td>
+<td>240,000</td>
+<td>21 Dec 25</td>
+<td>21 Dec 25</td>
+<td>Yes</td>
+<td>19 Feb</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>B1 Requirements signed off</td>
+<td>M1</td>
+<td>10%</td>
+<td>160,000</td>
+<td>26 Feb</td>
+<td>5 Mar</td>
+<td>Yes</td>
+<td>4 May</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>B2 Solution design approved</td>
+<td>M2</td>
+<td>15%</td>
+<td>240,000</td>
+<td>26 Mar</td>
+<td>2 Apr</td>
+<td>Yes</td>
+<td>1 Jun</td>
+<td>No</td>
+</tr>
+<tr>
+<td>B3 Build complete</td>
+<td>M4</td>
+<td>15%</td>
+<td>240,000</td>
+<td>11 Jun</td>
+<td>25 Jun</td>
+<td>No</td>
+<td>24 Aug</td>
+<td>No</td>
+</tr>
+<tr>
+<td>B4 Data migration ready</td>
+<td>M3</td>
+<td>10%</td>
+<td>160,000</td>
+<td>18 Jun</td>
+<td>25 Jun</td>
+<td>No</td>
+<td>24 Aug</td>
+<td>No</td>
+</tr>
+<tr>
+<td>B5 UAT sign-off</td>
+<td>M5</td>
+<td>15%</td>
+<td>240,000</td>
+<td>30 Jul</td>
+<td>6 Aug</td>
+<td>No</td>
+<td>5 Oct</td>
+<td>No</td>
+</tr>
+<tr>
+<td>B6 Go-live</td>
+<td>M6</td>
+<td>15%</td>
+<td>240,000</td>
+<td>20 Aug</td>
+<td>27 Aug</td>
+<td>No</td>
+<td>26 Oct</td>
+<td>No</td>
+</tr>
+<tr>
+<td>B7 Hypercare exit (retention)</td>
+<td>HYPER</td>
+<td>5%</td>
+<td>80,000</td>
+<td>10 Oct</td>
+<td>17 Oct</td>
+<td>No</td>
+<td>16 Dec</td>
+<td>No</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td><strong>100%</strong></td>
+<td><strong>1,600,000</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>The formulas do the work. The forecast invoice date reads the milestone's actual or forecast date from the Milestones tab. An invoice counts as raised only if its milestone is achieved ("Yes" on Milestones). It counts as collected only if invoice date + 60 days falls on or before the status date.</p>
+<p>"See it?" Nadia asked. "Every time you slip a milestone, the invoice slips with it, and the cash slips 60 days after that. Your milestone slips are my cash slips."</p>
+<h3 class="clinic">KPI clinic: revenue recognition under IFRS 15, cost-to-cost</h3>
+<p><strong>The principle.</strong> Under IFRS 15, a services contract like this one transfers control <em>over time</em>, so revenue is recognised as the work progresses. The workbook uses the <strong>input method, cost-to-cost</strong>: progress is measured by cost incurred against total expected cost.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>POC = AC ÷ EAC = 652,800 ÷ 1,263,790 = 51.7%</p>
+<p>Revenue recognised to date = POC × Forecast revenue = 51.7% × 1,600,000 = 826,466</p>
+<p>Gross profit recognised = 826,466 − 652,800 = 173,666 (21.0%)</p>
+</blockquote>
+<p><strong>How to read it.</strong> POC is the accountant's % complete. EV % complete (EV ÷ BAC) is the project manager's. They are different measures that should tell the same story.</p>
+<h3 class="tab">Inside the tab: FIN_PnL, section C</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Percentage of completion (cost-to-cost)</td>
+<td>51.7%</td>
+<td>AC ÷ EAC</td>
+</tr>
+<tr>
+<td>Revenue recognised to date</td>
+<td>826,466</td>
+<td>POC × forecast revenue</td>
+</tr>
+<tr>
+<td>Cost recognised to date</td>
+<td>652,800</td>
+<td>Equals AC</td>
+</tr>
+<tr>
+<td>Gross profit recognised to date</td>
+<td>173,666</td>
+<td>Revenue − cost</td>
+</tr>
+<tr>
+<td>Billed to date</td>
+<td>640,000</td>
+<td>Invoiced milestones</td>
+</tr>
+<tr>
+<td>Contract asset – unbilled revenue (WIP)</td>
+<td>186,466</td>
+<td>Recognised − billed, if positive</td>
+</tr>
+<tr>
+<td>Contract liability – billed ahead of work</td>
+<td>0</td>
+<td>Billed − recognised, if positive</td>
+</tr>
+<tr>
+<td>Collected to date</td>
+<td>400,000</td>
+<td>Cash received</td>
+</tr>
+<tr>
+<td>Trade receivables outstanding</td>
+<td>240,000</td>
+<td>Billed − collected</td>
+</tr>
+<tr>
+<td>Project cash position</td>
+<td>−252,800</td>
+<td>Collected − AC</td>
+</tr>
+<tr>
+<td>WIP days</td>
+<td>29</td>
+<td>Contract asset ÷ (revenue ÷ planned duration)</td>
+</tr>
+<tr>
+<td>Onerous contract provision required</td>
+<td>0</td>
+<td>MAX(0, EAC − revenue)</td>
+</tr>
+<tr>
+<td>Recognition ahead of earned progress</td>
+<td>0.0 pts</td>
+<td>POC − EV % complete</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: contract asset and contract liability</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Contract asset = Recognised − Billed (only if positive, otherwise zero) = 826,466 − 640,000 = 186,466</p>
+</blockquote>
+<p>Revenue the company has earned in its books but cannot invoice yet, because the triggering milestone has not been reached. It sits on the balance sheet, and the company finances it. A <strong>contract liability</strong> is the opposite: money billed before the work is done, such as an advance.</p>
+<p><strong>WIP days</strong> turns the contract asset into time: SAR 186,466 is about <strong>29 days</strong> of this project's revenue sitting unbilled.</p>
+<h3 class="clinic">KPI clinic: the onerous contract test</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Onerous provision = EAC − Revenue (only if positive, otherwise zero) = 1,263,790 − 1,600,000 → negative → provision = 0</p>
+</blockquote>
+<p>Under IAS 37, if total forecast cost exceeds revenue, the whole expected loss is booked <em>now</em>, not spread over the remaining months. Here EAC (SAR 1,263,790) is below revenue (SAR 1,600,000), so no provision is needed. It would take another 26.6% overrun to make the contract onerous.</p>
+<h3 class="twist">The eleventh twist</h3>
+<p>"Now," Nadia said, "do what Faris asked. Switch C12 to atypical."</p>
+<p>Rami did. The numbers on FIN_PnL changed.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Typical EAC</th>
+<th>Atypical EAC</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>EAC</td>
+<td>1,263,790</td>
+<td>1,222,024</td>
+</tr>
+<tr>
+<td>POC (AC ÷ EAC)</td>
+<td>51.7%</td>
+<td>53.4%</td>
+</tr>
+<tr>
+<td>Revenue recognised to date</td>
+<td>826,466</td>
+<td>854,705</td>
+</tr>
+<tr>
+<td>Gross profit recognised to date</td>
+<td>173,666</td>
+<td>201,905</td>
+</tr>
+<tr>
+<td>POC minus EV % complete</td>
+<td>0.0 pts</td>
+<td>+1.8 pts</td>
+</tr>
+</tbody>
+</table></div>
+<p>"Twenty-eight thousand riyals," Nadia said. "That's how much extra revenue and profit I would book in this quarter if I used Faris's forecast. Not cash. Not a single extra riyal from the client. Just a different denominator."</p>
+<p>Rami understood it all at once. With the typical EAC, cost-to-cost POC equals EV % complete exactly. That is no coincidence: AC ÷ (BAC ÷ CPI) = AC × CPI ÷ BAC = EV ÷ BAC. The typical forecast keeps the ledger honest by construction. Any <em>more optimistic</em> EAC makes POC run ahead of delivered work, and revenue gets booked before it is earned.</p>
+<p>"And next quarter?" Rami asked.</p>
+<p>"Next quarter, when reality pushes the EAC back up, the revenue I booked early reverses. A loss appears out of nowhere, in someone else's quarter." She switched C12 back herself. "Faris called me on Thursday and suggested we 'use the PM's forecast'. I wanted to see whose forecast it would be."</p>
+<p>The second test. Rami had passed it without knowing it existed.</p>
+<h3 class="move">The Counselor's move: precision Q&amp;A</h3>
+<p>Nadia asked him three questions in a row, fast. Samer's <em>Precision Q&amp;A</em> lesson had prepared him: answer the exact question, with the number first, and stop.</p>
+<blockquote class="quote">
+<p><strong>Nadia:</strong> "What's unbilled?" <strong>Rami:</strong> "SAR 186,466. Twenty-nine days of revenue." <strong>Nadia:</strong> "Why?" <strong>Rami:</strong> "Build and data migration invoices wait for M4 and M3, both forecast for 25 June." <strong>Nadia:</strong> "Onerous?" <strong>Rami:</strong> "No. Another 26.6% overrun before it would be."</p>
+</blockquote>
+<p>No preamble. No "great question". Number, cause, stop. Nadia's pen stopped moving. In her world, that is applause.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> Revenue, billing and cash run on different clocks. IFRS 15 cost-to-cost recognition uses POC = AC ÷ EAC, so the EAC you choose sets the revenue you book. With the typical EAC, POC equals EV %; an optimistic EAC books revenue early, and it reverses later. The contract asset is earned-but-unbilled revenue the company finances. The onerous test asks whether a loss must be booked now.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-12">Chapter 12 — Cash Is a Different Animal</h2>
+<p class="tabs">Tab covered: FIN_Cashflow</p>
+<p>"Profit is an opinion," Nadia said. "Cash is a fact."</p>
+<p>It was 8:35. Thirty-five minutes until the steering review. She opened <strong>FIN_Cashflow</strong>, a wide tab with eighteen monthly columns from January 2026 to June 2027.</p>
+<p>"Treasury called me on Wednesday," she said. "They asked why Al-Noor is drawing on our credit line. I want you to be able to answer that better than I can."</p>
+<h3 class="tab">Inside the tab: FIN_Cashflow</h3>
+<p>The tab has four parts.</p>
+<p><strong>Baseline (rows 9–13): the project as sold.</strong> Each task's BAC is spread evenly across its baseline dates by a helper matrix at the bottom of the tab (rows 70–88). Invoices fall on baseline milestone dates; cash arrives 60 days later. The bid cost (SAR 45,000) sits in month 1.</p>
+<p><strong>Forecast (rows 16–31): actuals plus estimate to complete.</strong> Actual cost to each month end comes from S_Curve row 25. After the status date, the selected ETC is spread evenly from 8 May to the milestone-plan finish (17 September). Invoices fall on <em>forecast</em> milestone dates, cash 60 days later.</p>
+<p><strong>Cash KPIs (rows 35–43):</strong> forecast against baseline.</p>
+<p><strong>Deal economics (rows 46–65):</strong> the three-year annuity after go-live.</p>
+<p>A check cell (row 43) confirms that every riyal of EAC and of BAC lands in a month inside the horizon: <strong>✔ reconciles</strong> on both.</p>
+<h3>The forecast, month by month (SAR)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Month</th>
+<th>Cost</th>
+<th>Invoiced</th>
+<th>Collected</th>
+<th>Net cash</th>
+<th>Cumulative net</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jan-26</td>
+<td>98,000</td>
+<td>240,000</td>
+<td>0</td>
+<td>−143,000</td>
+<td>−143,000</td>
+</tr>
+<tr>
+<td>Feb-26</td>
+<td>88,000</td>
+<td>0</td>
+<td>240,000</td>
+<td>+152,000</td>
+<td>+9,000</td>
+</tr>
+<tr>
+<td>Mar-26</td>
+<td>249,000</td>
+<td>160,000</td>
+<td>0</td>
+<td>−249,000</td>
+<td>−240,000</td>
+</tr>
+<tr>
+<td>Apr-26</td>
+<td>166,000</td>
+<td>240,000</td>
+<td>0</td>
+<td>−166,000</td>
+<td>−406,000</td>
+</tr>
+<tr>
+<td>May-26</td>
+<td>162,054</td>
+<td>0</td>
+<td>160,000</td>
+<td>−2,054</td>
+<td>−408,054</td>
+</tr>
+<tr>
+<td>Jun-26</td>
+<td>137,817</td>
+<td>400,000</td>
+<td>240,000</td>
+<td>+102,183</td>
+<td>−305,871</td>
+</tr>
+<tr>
+<td>Jul-26</td>
+<td>142,411</td>
+<td>0</td>
+<td>0</td>
+<td>−142,411</td>
+<td><strong>−448,282</strong></td>
+</tr>
+<tr>
+<td>Aug-26</td>
+<td>142,411</td>
+<td>480,000</td>
+<td>400,000</td>
+<td>+257,589</td>
+<td>−190,693</td>
+</tr>
+<tr>
+<td>Sep-26</td>
+<td>78,096</td>
+<td>0</td>
+<td>0</td>
+<td>−78,096</td>
+<td>−268,790</td>
+</tr>
+<tr>
+<td>Oct-26</td>
+<td>0</td>
+<td>80,000</td>
+<td>480,000</td>
+<td>+480,000</td>
+<td>+211,210</td>
+</tr>
+<tr>
+<td>Nov-26</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>+211,210</td>
+</tr>
+<tr>
+<td>Dec-26</td>
+<td>0</td>
+<td>0</td>
+<td>80,000</td>
+<td>+80,000</td>
+<td><strong>+291,210</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>(January's net cash includes the SAR 45,000 bid cost. January's invoice is the December advance, which the formula counts in month 1.)</p>
+<p>The final cumulative figure is a neat check: SAR 1,600,000 revenue − SAR 1,263,790 EAC − SAR 45,000 bid = <strong>SAR 291,210</strong>. Cash and profit agree in the end. They disagree, sometimes violently, along the way.</p>
+<h3 class="clinic">KPI clinic: peak funding requirement</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Peak funding = the lowest point of the cumulative net cash line, written as a positive number = lowest point −448,282 (Jul-26) → 448,282</p>
+</blockquote>
+<p><strong>What it means.</strong> The deepest point of the cash curve: the most of the company's own money this project ties up at any moment. Here it is <strong>SAR 448,282 in July 2026</strong>. That is 28% of the contract value, financed by Sahara's credit line.</p>
+<h3 class="clinic">KPI clinic: cost of funding</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>For each month: cash gap (if cumulative net cash is negative) × WACC ÷ 12</p>
+<p>Funding cost = add those monthly amounts up</p>
+</blockquote>
+<p><strong>What it means.</strong> Money tied up is not free. At a 10% cost of capital, carrying this cash gap costs about <strong>SAR 20,089</strong>. It appears in no project P&amp;L. It appears in the company's.</p>
+<h3>Forecast against baseline</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cash KPI</th>
+<th>Forecast</th>
+<th>Baseline</th>
+<th>Difference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Peak funding requirement</td>
+<td>448,282</td>
+<td>471,741</td>
+<td>−23,459</td>
+</tr>
+<tr>
+<td>Month of peak funding</td>
+<td>Jul-26</td>
+<td>Jul-26</td>
+<td></td>
+</tr>
+<tr>
+<td>First cash-positive month after the peak</td>
+<td>Oct-26</td>
+<td>Sep-26</td>
+<td>One month later</td>
+</tr>
+<tr>
+<td>Cost of funding at WACC</td>
+<td>20,089</td>
+<td>15,749</td>
+<td>+4,340</td>
+</tr>
+<tr>
+<td>Services NPV at WACC</td>
+<td>247,855</td>
+<td>331,886</td>
+<td>−84,031</td>
+</tr>
+<tr>
+<td>Services IRR (annualised)</td>
+<td>170%</td>
+<td>303%</td>
+<td></td>
+</tr>
+<tr>
+<td>Cost phasing ends</td>
+<td>17 Sep 26</td>
+<td>10 Sep 26</td>
+<td>+7 days</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="twist">The twelfth twist</h3>
+<p>Rami frowned. "Peak funding is <em>lower</em> than the baseline. Twenty-three thousand lower. How can a late, over-budget project need less cash?"</p>
+<p>"Because you spent less than planned in March and April," Nadia said. "You were <em>slow</em>. Slow is cheap, for a while. And M1 and M2 were invoiced in time to be collected. Look one line down."</p>
+<p>The gap closed a month later. The cost of funding was SAR 4,340 higher. The services NPV was SAR 84,031 lower.</p>
+<p>"A lower peak that lasts longer," she said. "Most PMs would celebrate the first number. Treasury pays for the third."</p>
+<h3 class="clinic">KPI clinic: NPV and IRR of the services project</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>NPV = net cash in month 1 ÷ (1 + WACC/12)</p>
+<ul>
+<li>net cash in month 2 ÷ (1 + WACC/12)²</li>
+<li>…</li>
+<li>net cash in month 18 ÷ (1 + WACC/12)¹⁸</li>
+</ul>
+</blockquote>
+<p><strong>NPV (net present value)</strong> values the monthly cash flows in today's money, at the cost of capital. Forecast: SAR 247,855. The overrun and the delay together cost SAR 84,031 of value against the baseline.</p>
+<p><strong>IRR (internal rate of return)</strong> is the discount rate at which NPV would be zero, annualised: (1 + monthly IRR)¹² − 1. It shows 170%. The workbook's own dialogue warns that this is not a useful number: the advance and milestone billing mean the client finances most of the work. For services projects, <strong>peak funding and its cost are the KPIs to watch</strong>, not IRR.</p>
+<h3 class="tab">Inside the tab: the annuity after go-live</h3>
+<p>Then Nadia scrolled down, and the conversation changed.</p>
+<p>"This," she said, "is why we took a thin deal."</p>
+<p>After go-live, Al-Noor buys two things every year: D365 licences resold by Sahara (SAR 240,000 a year, at a 12% margin) and application managed services, AMS (SAR 216,000 a year, at a 38% margin). Year 1 is committed. Years 2 and 3 renew with 90% probability each year and rise 3% a year.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year after go-live</th>
+<th>Year 1</th>
+<th>Year 2</th>
+<th>Year 3</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Licence revenue (renewal-weighted)</td>
+<td>240,000</td>
+<td>222,480</td>
+<td>206,239</td>
+<td>668,719</td>
+</tr>
+<tr>
+<td>Licence margin</td>
+<td>28,800</td>
+<td>26,698</td>
+<td>24,749</td>
+<td>80,246</td>
+</tr>
+<tr>
+<td>AMS revenue (renewal-weighted)</td>
+<td>216,000</td>
+<td>200,232</td>
+<td>185,615</td>
+<td>601,847</td>
+</tr>
+<tr>
+<td>AMS margin</td>
+<td>82,080</td>
+<td>76,088</td>
+<td>70,534</td>
+<td>228,702</td>
+</tr>
+<tr>
+<td>Recurring margin (expected)</td>
+<td>110,880</td>
+<td>102,786</td>
+<td>95,282</td>
+<td>308,948</td>
+</tr>
+<tr>
+<td>Discount factor at 10%</td>
+<td>0.909</td>
+<td>0.826</td>
+<td>0.751</td>
+<td></td>
+</tr>
+<tr>
+<td>PV of recurring margin</td>
+<td>100,800</td>
+<td>84,947</td>
+<td>71,587</td>
+<td><strong>257,334</strong></td>
+</tr>
+<tr>
+<td>PV if go-live goes badly (70% renewal)</td>
+<td>100,800</td>
+<td>66,070</td>
+<td>43,306</td>
+<td><strong>210,176</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: ARR, TCV and deal NPV</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ARR at go-live</td>
+<td>456,000</td>
+<td>Licence ACV + AMS fee</td>
+</tr>
+<tr>
+<td>TCV – services + committed recurring</td>
+<td>2,968,000</td>
+<td>Revenue + (ACV + AMS) × 3 years</td>
+</tr>
+<tr>
+<td>Services share of TCV</td>
+<td>54%</td>
+<td>Services revenue ÷ TCV</td>
+</tr>
+<tr>
+<td>Deal NPV – services + annuity</td>
+<td>505,189</td>
+<td>Services NPV + PV of recurring margin</td>
+</tr>
+<tr>
+<td>Annuity at risk from a poor go-live</td>
+<td>47,158</td>
+<td>PV at 90% renewal − PV at 70% renewal</td>
+</tr>
+<tr>
+<td>CAC payback</td>
+<td>4.9 months</td>
+<td>Bid cost ÷ monthly recurring margin in year 1</td>
+</tr>
+<tr>
+<td>Blended deal margin (services + 3 years)</td>
+<td>22.5%</td>
+<td>All margin ÷ all revenue</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>ARR (annual recurring revenue)</strong> is the yearly value of the subscription and support streams. <strong>TCV (total contract value)</strong> adds the services price to the committed recurring revenue. <strong>Deal NPV</strong> values the whole relationship today. <strong>Annuity at risk</strong> puts a riyal value on a bad go-live: if the client's renewal odds fall from 90% to 70%, Sahara loses SAR 47,158 of present value. <strong>CAC payback</strong> (customer acquisition cost payback) says how many months of recurring margin repay the bid cost.</p>
+<h3 class="twist">The thirteenth twist</h3>
+<p>Rami read the annuity table and finally understood the pressure from every direction. Hessa wanted 20 August. Faris wanted a nicer quarter. The cheapest way to give them both was to cut UAT short.</p>
+<p>And cutting UAT was the fastest way to lose SAR 47,158 of annuity, which is more than the whole management reserve.</p>
+<p>"The services project is worth SAR 247,855," Nadia said. "The annuity is worth SAR 257,334. Half of this deal's value only exists if go-live is <em>good</em>. Not early. Good."</p>
+<h3 class="move">The Counselor's move: lead with the verdict</h3>
+<p>Nadia turned to him. "Thirty seconds. Treasury is on the phone. What do you say?"</p>
+<p>Rami did not reach for context. He led with the verdict, the way Samer had drilled him:</p>
+<blockquote class="quote">
+<p><em>"Al-Noor ties up SAR 448,000 at its peak in July and turns cash-positive in October, a month later than planned. The gap costs SAR 20,000 at our cost of capital. It closes when M3 and M4 are signed off and invoiced in June."</em></p>
+</blockquote>
+<p>Twenty-nine seconds. Three facts and a condition. Nadia smiled for the first time.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> Cash runs on invoice dates plus DSO, not on cost or revenue. Peak funding is how much company money the project ties up; funding cost is what that costs. NPV values the cash flows today; IRR flatters milestone-billed services. Above all, the annuity after go-live (ARR, deal NPV, annuity at risk) is often where a thin services deal earns its keep, so protect the quality of go-live.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-13">Chapter 13 — The Steering Committee</h2>
+<p class="tabs">Tabs covered: PM_KPI_Summary, FIN_KPI_Summary, FIN_PnL section D, FIN_CFO_Review</p>
+<p>Nine o'clock. Boardroom 2. Nadia at the head of the table. Faris on her right, jacket on, smiling. Rami on her left. On the screen, Hessa Al-Dosari had joined by video from Al-Noor's offices in Dammam.</p>
+<p>Nadia did not open with small talk. She opened the workbook on the big screen, on a tab called <strong>FIN_CFO_Review</strong>, and said: "We'll use the script."</p>
+<p>Faris's smile tightened by a millimetre.</p>
+<h3 class="tab">Inside the tabs: the two KPI cheat sheets</h3>
+<p>Before the script, Nadia flicked through the two summary tabs so everyone knew the vocabulary. Both follow the EVM_Summary layout, extended with a live value, a signal and a link to where the KPI is computed.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A – Acronym</td>
+<td>The KPI's short name, with a note explaining it</td>
+</tr>
+<tr>
+<td>B – Stands for</td>
+<td>The full name</td>
+</tr>
+<tr>
+<td>C – Plain-language meaning</td>
+<td>One sentence a board member understands</td>
+</tr>
+<tr>
+<td>D – Formula</td>
+<td>The calculation in words</td>
+</tr>
+<tr>
+<td>E – Looks at</td>
+<td>A colour-coded category: baseline, plan, reality, comparison, forecast, time, people, price &amp; margin, breakeven, recognition, cash, reserve &amp; change, annuity</td>
+</tr>
+<tr>
+<td>F – CFO vs PM opening line</td>
+<td>What one side says</td>
+</tr>
+<tr>
+<td>G – Reply using the acronym</td>
+<td>The answer, as a live formula with today's numbers</td>
+</tr>
+<tr>
+<td>H – Live value</td>
+<td>Read from the engine tab</td>
+</tr>
+<tr>
+<td>I – Signal</td>
+<td>GREEN / AMBER / RED against thresholds in the tooltip, or INFO</td>
+</tr>
+<tr>
+<td>J – Where it is computed</td>
+<td>A link to the engine tab</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both tabs end with "How they fit together" and a memory aid.</p>
+<p><strong>PM_KPI_Summary</strong> carries 19 KPIs: CV%, SV%, TCPI, TCPI − CPI, EAC (atypical), EAC (composite), EAC (bottom-up), EAC spread, ES, SPI(t), IEAC(t), BEI, PI, materials variance, burn, burn acceleration, milestone slip, % complete − % spent, and PM health. Its memory aid: <em>TCPI = what the rest must do. ES = where you are in time. PI = whether the people or the prices broke. Burn ↑ = the bill for keeping the date.</em></p>
+<p><strong>FIN_KPI_Summary</strong> carries 27: revenue, rate leakage, realised rate, GM sold, GM % forecast, margin erosion, markup, net contribution, true margin after bench, price floor, target price, overrun tolerance, POC, revenue to date, contract asset, receivables, cash position, peak funding, funding cost, onerous test, reserve cover, CR value, ARR / TCV, deal NPV, annuity at risk, CAC payback and services IRR. Its memory aid: <em>Margin = what we keep. POC = what we may book. Billing = what we may ask for. Cash = what we actually have. Annuity = why we took the deal.</em></p>
+<h3>The signals on 7 May</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>PM KPIs</th>
+<th>Finance KPIs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RED</td>
+<td>SV%, TCPI − CPI, IEAC(t)</td>
+<td>GM % forecast, margin erosion, true margin, target price gap, cash position, reserve cover, CR value</td>
+</tr>
+<tr>
+<td>AMBER</td>
+<td>CV%, TCPI, EAC spread, ES, SPI(t), BEI, PI, materials variance, milestone slip, % complete − % spent, PM health</td>
+<td>Realised rate, GM sold, net contribution, overrun tolerance</td>
+</tr>
+<tr>
+<td>GREEN</td>
+<td>Burn acceleration</td>
+<td>Rate leakage, POC, contract asset, peak funding, onerous test, deal NPV, CAC payback, IRR</td>
+</tr>
+<tr>
+<td>INFO</td>
+<td>Three EAC methods, burn</td>
+<td>Revenue, markup, price floor, revenue to date, receivables, funding cost, ARR / TCV, annuity at risk</td>
+</tr>
+</tbody>
+</table></div>
+<p>"Read the pattern," Nadia told the room. "Delivery signals are amber. Margin signals are red. Cash is fine for now. The annuity is green. This project is not failing. It is <em>leaking</em>."</p>
+<h3>The script</h3>
+<p>FIN_CFO_Review is a 21-line meeting in which every sentence is a formula. Nadia took the CFO lines. She pointed at Rami for the PM lines. Here is what was said, word for word from the cells.</p>
+<blockquote class="quote">
+<p><strong>CFO:</strong> Let us start with the one number I report upward. What margin will this project make? <strong>PM:</strong> At the selected forecast, gross margin is 21.0% – SAR 336,210 – against 26.4% as sold. That is 5.4 pts of erosion, and 9.0 pts below our 30% target. <strong>CFO:</strong> Why? In March you told me the overrun was the licence price rise. <strong>PM:</strong> The licences are SAR 8,000 of it. Labour is the rest: CPI 0.93, productivity index 0.93. Functional consultants earn 0.88 of an hour of plan per hour worked, data migration 0.89.</p>
+</blockquote>
+<p>Faris cut in. "The consultants have been dealing with a client who changes requirements weekly—"</p>
+<p>Rami did not defend. He used the sharp concession Samer had taught him. "That's fair. Some of the FC overrun comes from scope churn. That churn has no change requests against it, which is why it lands in our cost variance and not in revenue. Which brings us to the next line."</p>
+<p>Nadia read it.</p>
+<blockquote class="quote">
+<p><strong>CFO:</strong> Can the remaining work still come in on budget? <strong>PM:</strong> Only if every remaining riyal earns 1.09 – TCPI – while we earn 0.93 today. A stretch; the recovery plan has to deliver it. The four forecast methods range from SAR 1,222,024 to SAR 1,339,133. <strong>CFO:</strong> And the real end date? Not the one on the slide. <strong>PM:</strong> Earned schedule puts us 11 days behind and finishing on 05-Oct-26. The milestone plan says 17-Sep-26. I am carrying a 19-day gap between the two – that is what the recovery plan has to close.</p>
+</blockquote>
+<p>On the screen, Hessa leaned forward. "October? My board approved 20 August."</p>
+<p>"And 20 August is still possible," Rami said, "on two conditions you can control: a cleansed vendor master by 21 May, and approval of one additional developer."</p>
+<h3 class="tab">Inside the tab: FIN_PnL, section D — change request and reserve</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pending CR price</td>
+<td>90,000</td>
+<td>FIN_Inputs</td>
+</tr>
+<tr>
+<td>Probability of approval</td>
+<td>60%</td>
+<td>FIN_Inputs</td>
+</tr>
+<tr>
+<td>CR delivery cost</td>
+<td>52,800</td>
+<td>240 h × SAR 220</td>
+</tr>
+<tr>
+<td>Gross margin if CR approved</td>
+<td>373,410</td>
+<td>Forecast GM + CR price − CR cost</td>
+</tr>
+<tr>
+<td>Gross margin if CR rejected but resource added</td>
+<td>283,410</td>
+<td>Forecast GM − CR cost</td>
+</tr>
+<tr>
+<td>Probability-weighted gross margin</td>
+<td>337,410</td>
+<td>GM + p × CR price − CR cost</td>
+</tr>
+<tr>
+<td>Probability-weighted gross margin %</td>
+<td>20.4%</td>
+<td>Weighted GM ÷ weighted revenue</td>
+</tr>
+<tr>
+<td>Management reserve</td>
+<td>60,000</td>
+<td>FIN_Inputs</td>
+</tr>
+<tr>
+<td>Forecast overrun vs BAC</td>
+<td>86,390</td>
+<td>EAC − BAC</td>
+</tr>
+<tr>
+<td>Reserve coverage of the overrun</td>
+<td>0.69x</td>
+<td>Reserve ÷ overrun</td>
+</tr>
+<tr>
+<td>Reserve left (+) or shortfall (−)</td>
+<td>−26,390</td>
+<td>Reserve − overrun</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: change request expected value</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Expected GM = Forecast GM + (probability × CR price) − CR cost = 336,210 + (0.6 × 90,000) − 52,800 = 336,210 + 54,000 − 52,800 = 337,410</p>
+</blockquote>
+<p><strong>What it means.</strong> The developer is needed whether or not the client pays for him, so the cost is certain. The price only arrives if the client signs. The expected value is barely better than not raising the CR at all, because 60% is a weak probability. The lever is not the CR. <strong>It is the probability.</strong></p>
+<h3 class="clinic">KPI clinic: reserve coverage</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Reserve coverage = Management reserve ÷ (EAC − BAC) = 60,000 ÷ 86,390 = 0.69x</p>
+</blockquote>
+<p><strong>What it means.</strong> Whether the sponsor's reserve could absorb the forecast overrun. Below 1.0x, it cannot: here the shortfall is SAR 26,390. And management reserve is for unknown-unknowns. A known productivity problem is not one.</p>
+<h3 class="twist">The fourteenth twist</h3>
+<p>Faris made his move. "Then we release the reserve and close the gap. Simple."</p>
+<p>Nadia didn't answer. She looked at Rami.</p>
+<p>Rami heard Samer's voice: <em>burden shifting. Name the owner of the evidence.</em></p>
+<p>"The reserve covers 0.69 times the overrun," Rami said. "Releasing it leaves a SAR 26,000 shortfall and nothing for the risks that haven't happened yet. The variance comes from functional consultant productivity and unpriced scope churn. The owners of those are our delivery practice and the change-control process. That's where the fix sits."</p>
+<p>The room was quiet. Faris was Head of Delivery. <em>Our delivery practice</em> meant him.</p>
+<p>Nadia let the silence run for four seconds. Then she read the decision line from the script.</p>
+<blockquote class="quote">
+<p><strong>CFO:</strong> Decision: submit the change request this week; I will report margin at 21.0%, not the 26.4% we sold; and next month I want CPI moving toward 1.09, not a new story.</p>
+</blockquote>
+<p>She added one sentence of her own. "Faris, you'll own the CR with Hessa. You sold the deal. You know where the scope moved."</p>
+<p>Burden shifted. Not by Rami. By the CFO, using his evidence.</p>
+<h3>The actions</h3>
+<p>The bottom of FIN_CFO_Review holds the actions agreed, each with an owner, the KPI it should move and a due date. The due dates are formulas: the first Saturday after the status date, then weekly.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Owner</th>
+<th>Action</th>
+<th>KPI it should move</th>
+<th>Due</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A1</td>
+<td>PM</td>
+<td>Submit the CR for +240 developer hours</td>
+<td>CR expected value</td>
+<td>Sat 9 May</td>
+</tr>
+<tr>
+<td>A2</td>
+<td>PM</td>
+<td>Recovery plan for functional consultants and data migration: PI ≥ 0.95</td>
+<td>PI, CPI, TCPI</td>
+<td>Sat 9 May</td>
+</tr>
+<tr>
+<td>A3</td>
+<td>PM</td>
+<td>Escalate vendor-master data quality (task 4.1) to Al-Noor's data owner</td>
+<td>SV(t), milestone slip</td>
+<td>Sat 16 May</td>
+</tr>
+<tr>
+<td>A4</td>
+<td>CFO office</td>
+<td>Chase the M2 invoice; re-phase the cash forecast with Treasury</td>
+<td>Peak funding, receivables</td>
+<td>Sat 16 May</td>
+</tr>
+<tr>
+<td>A5</td>
+<td>CFO office</td>
+<td>Report forecast margin; decide on reserve release</td>
+<td>Reserve coverage</td>
+<td>Sat 23 May</td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="move">The Counselor's move: the deadbolt close</h3>
+<p>As the meeting ended, Hessa asked one last question: "So can I tell my board 20 August?"</p>
+<p>The old Rami would have said <em>we'll do our very best</em>. The new one used the <em>Deadbolt Closes</em> lesson: end on a fact, not an invitation.</p>
+<blockquote class="napkin">
+<p><em>"You can tell your board 20 August is conditional on a cleansed vendor master by 21 May. Without it, the date is mid-September."</em></p>
+</blockquote>
+<p>Then he stopped talking. No "does that make sense?" No "happy to discuss". A period, and silence.</p>
+<p>Hessa nodded. "I'll have the data owner call you tomorrow."</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> The two KPI summaries are vocabulary plus evidence: every KPI has a plain meaning, a formula, a live value, a signal and a live reply. Read the signals as a pattern. Change requests should be valued by expected margin, and reserves by coverage. FIN_CFO_Review shows how a steering conversation sounds when every sentence is a number.</p>
+</blockquote>
+</section><section class="chap"><h2 id="chapter-14">Chapter 14 — The Deal Desk</h2>
+<p class="tabs">Tab covered: Margin_Calculator</p>
+<p>Three weeks later, on a Tuesday, Nadia sent a calendar invite with no agenda. <em>Deal desk. Room 4. Bring the calculator.</em></p>
+<p>The vendor master had been cleansed on 20 May, one day early. Hessa's data owner had called Rami at 7 a.m. on the Monday after the steering review and had not stopped calling since. Al-Noor signed the change request on 26 May. The probability had gone from 60% to 100% because the client finally saw what the developer would buy them.</p>
+<p>Room 4 held Nadia, a bid manager named Samira, and a pricing sheet for a new opportunity: a second Dynamics rollout for Al-Noor's sister company, with almost the same team shape.</p>
+<p>"Before we price the new one," Nadia said, "price the old one. Honestly. On the gold tab."</p>
+<h3 class="tab">Inside the tab: Margin_Calculator</h3>
+<p>The Margin_Calculator is a sandbox. Nothing in it touches the EVM or finance tabs. It is prefilled with the Al-Noor team (hours ÷ 8 = days; hourly rates × 8 = day rates), and every blue cell can be typed over.</p>
+<p><strong>Section 1 – Deal set-up (B6:C18).</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Lever</th>
+<th>Prefilled value</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pricing approach</td>
+<td>Roles first</td>
+<td>Roles first: price = rate card − discount + contingency + non-labour. Price first: you type the price.</td>
+</tr>
+<tr>
+<td>Target price (price first only)</td>
+<td>1,600,000</td>
+<td>Used only in "Price first" mode</td>
+</tr>
+<tr>
+<td>Discount off the rate card</td>
+<td>6%</td>
+<td>Concession on labour</td>
+</tr>
+<tr>
+<td>Contingency added to the price</td>
+<td>0%</td>
+<td>Risk premium on a fixed price</td>
+</tr>
+<tr>
+<td>Non-labour cost</td>
+<td>135,000</td>
+<td>Licences, hardware, travel</td>
+</tr>
+<tr>
+<td>Markup on non-labour</td>
+<td>0%</td>
+<td>0% = passed through at cost</td>
+</tr>
+<tr>
+<td>Standing cost per month</td>
+<td>0</td>
+<td>Environments, tooling: costs that run with time</td>
+</tr>
+<tr>
+<td>Overhead weeks</td>
+<td>3</td>
+<td>Mobilisation + hypercare</td>
+</tr>
+<tr>
+<td>Days per week</td>
+<td>5</td>
+<td>Sunday to Thursday</td>
+</tr>
+<tr>
+<td>Target gross margin</td>
+<td>30%</td>
+<td>Hurdle</td>
+</tr>
+<tr>
+<td>Cost basis</td>
+<td>Loaded cost</td>
+<td>Or "Recovery cost", which divides by utilisation</td>
+</tr>
+<tr>
+<td>Scenario – effort overrun</td>
+<td>0%</td>
+<td>What-if on every role's days</td>
+</tr>
+<tr>
+<td>Scenario – cost-rate change</td>
+<td>0%</td>
+<td>What-if on cost per day</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Section 3 – Roles, rates and effort (rows 29–36).</strong> One row per role: heads, allocation, effort days, sell rate per day, loaded cost per day and utilisation (all blue). Then the formulas: cost per day used, effort incl. overrun, revenue at rate card, cost, margin, margin %, weeks needed, and a green column with the live project's days from Plan, for comparison.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Heads</th>
+<th>Allocation</th>
+<th>Days</th>
+<th>Sell / day</th>
+<th>Cost / day</th>
+<th>Weeks needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project Manager</td>
+<td>1</td>
+<td>45%</td>
+<td>67</td>
+<td>3,600</td>
+<td>2,400</td>
+<td>29.8</td>
+</tr>
+<tr>
+<td>Solution Architect</td>
+<td>1</td>
+<td>30%</td>
+<td>45</td>
+<td>4,160</td>
+<td>2,800</td>
+<td>30.0</td>
+</tr>
+<tr>
+<td>Functional Consultant</td>
+<td>2</td>
+<td>50%</td>
+<td>150</td>
+<td>3,040</td>
+<td>2,000</td>
+<td>30.0</td>
+</tr>
+<tr>
+<td>Technical Developer</td>
+<td>1</td>
+<td>100%</td>
+<td>130</td>
+<td>2,640</td>
+<td>1,760</td>
+<td>26.0</td>
+</tr>
+<tr>
+<td>Data Migration Specialist</td>
+<td>1</td>
+<td>50%</td>
+<td>65</td>
+<td>2,720</td>
+<td>1,840</td>
+<td>26.0</td>
+</tr>
+<tr>
+<td>Test Analyst</td>
+<td>1</td>
+<td>60%</td>
+<td>50</td>
+<td>1,920</td>
+<td>1,280</td>
+<td>16.7</td>
+</tr>
+<tr>
+<td>Trainer / Change Lead</td>
+<td>1</td>
+<td>50%</td>
+<td>30</td>
+<td>2,160</td>
+<td>1,440</td>
+<td>12.0</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td></td>
+<td></td>
+<td><strong>537</strong></td>
+<td></td>
+<td></td>
+<td><strong>30.0 (longest)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Weeks needed = Effort days ÷ (Heads × Allocation × Days per week) e.g. FC: 150 ÷ (2 × 50% × 5) = 30 weeks</p>
+</blockquote>
+<h3>Section 2 — the results</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Value</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rate-card value of labour</td>
+<td>1,565,200</td>
+<td>Planned days × sell rates</td>
+</tr>
+<tr>
+<td>Non-labour billed</td>
+<td>135,000</td>
+<td>Non-labour × (1 + markup)</td>
+</tr>
+<tr>
+<td><strong>Price</strong></td>
+<td><strong>1,606,288</strong></td>
+<td>Rate card × (1 − 6%) + non-labour</td>
+</tr>
+<tr>
+<td>Labour cost</td>
+<td>1,042,400</td>
+<td>Days × cost per day</td>
+</tr>
+<tr>
+<td>Total cost</td>
+<td>1,177,400</td>
+<td>Labour + non-labour + standing</td>
+</tr>
+<tr>
+<td>Gross margin</td>
+<td>428,888</td>
+<td>Price − cost</td>
+</tr>
+<tr>
+<td><strong>Gross margin %</strong></td>
+<td><strong>26.7%</strong></td>
+<td>Margin ÷ price</td>
+</tr>
+<tr>
+<td>Markup on cost</td>
+<td>36.4%</td>
+<td>Margin ÷ cost</td>
+</tr>
+<tr>
+<td>Price floor</td>
+<td>1,177,400</td>
+<td>Zero margin</td>
+</tr>
+<tr>
+<td>Price for target margin</td>
+<td>1,682,000</td>
+<td>Cost ÷ (1 − 30%)</td>
+</tr>
+<tr>
+<td>Delivery weeks / total duration</td>
+<td>30 / 33</td>
+<td>Longest role, plus overhead weeks</td>
+</tr>
+<tr>
+<td>Discount headroom to target</td>
+<td>−4.7%</td>
+<td>Already below target</td>
+</tr>
+<tr>
+<td>Effort overrun that wipes out margin</td>
+<td>+41.1%</td>
+<td>Before margin hits zero</td>
+</tr>
+<tr>
+<td>Effort overrun the target absorbs</td>
+<td>−5.1%</td>
+<td>Below target before any overrun</td>
+</tr>
+<tr>
+<td>Realised day rate</td>
+<td>2,740</td>
+<td>(Price − non-labour) ÷ planned days</td>
+</tr>
+<tr>
+<td>Days the price buys at target margin</td>
+<td>510</td>
+<td>Against 537 planned</td>
+</tr>
+<tr>
+<td><strong>Verdict</strong></td>
+<td><strong>⚠ Positive, but 3.3% pts below target</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3 class="clinic">KPI clinic: discount headroom and days the price buys</h3>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Discount headroom = 1 − (Price for target ÷ Price) = 1 − (1,682,000 ÷ 1,606,288) = −4.7%</p>
+</blockquote>
+<p>Negative headroom means the price is already below what the target margin requires. Any further discount is margin the deal does not have.</p>
+<blockquote class="formula">
+<p><strong>Formula</strong></p>
+<p>Days the price buys = [Price × (1 − target margin) − non-labour − standing cost] ÷ labour cost per day = [1,606,288 × 0.70 − 135,000 − 0] ÷ 1,941 ≈ 510 days</p>
+</blockquote>
+<p>This is the "price first" question: if the client fixes the price, how many days of this team mix can you afford at target margin? Here 510, against 537 planned. Cut 27 days or change the mix.</p>
+<h3>Section 4 — the sensitivity grid</h3>
+<p>Each cell shows gross margin % for a discount (rows) combined with an effort overrun (columns). It is colour-scaled from red to green.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Discount ↓ / Effort overrun →</th>
+<th>0%</th>
+<th>10%</th>
+<th>20%</th>
+<th>30%</th>
+<th>40%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>30.7%</td>
+<td>24.6%</td>
+<td>18.5%</td>
+<td>12.4%</td>
+<td>6.2%</td>
+</tr>
+<tr>
+<td>5%</td>
+<td>27.4%</td>
+<td>21.0%</td>
+<td>14.6%</td>
+<td>8.1%</td>
+<td>1.7%</td>
+</tr>
+<tr>
+<td>10%</td>
+<td>23.7%</td>
+<td>17.0%</td>
+<td>10.2%</td>
+<td>3.5%</td>
+<td>−3.3%</td>
+</tr>
+<tr>
+<td>15%</td>
+<td>19.7%</td>
+<td>12.5%</td>
+<td>5.4%</td>
+<td>−1.7%</td>
+<td>−8.8%</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>15.1%</td>
+<td>7.6%</td>
+<td>0.1%</td>
+<td>−7.4%</td>
+<td>−14.9%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only one cell clears 30%: no discount and no overrun. ERP projects rarely deliver both.</p>
+<h3>Section 4 — the driver swing</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Driver</th>
+<th>GM % at −</th>
+<th>GM % at +</th>
+<th>Swing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price ±10%</td>
+<td>18.6%</td>
+<td>33.4%</td>
+<td>14.8 pts</td>
+</tr>
+<tr>
+<td>Labour cost ±10%</td>
+<td>33.2%</td>
+<td>20.2%</td>
+<td>13.0 pts</td>
+</tr>
+<tr>
+<td>Discount ±5 pts</td>
+<td>30.1%</td>
+<td>22.9%</td>
+<td>7.2 pts</td>
+</tr>
+<tr>
+<td>Non-labour ±10%</td>
+<td>27.5%</td>
+<td>25.9%</td>
+<td>1.7 pts</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to read it.</strong> The longest bar is where to negotiate or control hardest. Price and labour dominate. Non-labour barely matters. Every argument about the licence price was an argument about the smallest lever on the board.</p>
+<h3 class="twist">The fifteenth twist</h3>
+<p>"Now switch the cost basis," Nadia said. "Recovery cost."</p>
+<p>Rami changed C16. Every cost per day was divided by its role's utilisation. Labour cost rose from SAR 1,042,400 to about SAR 1,325,000. Gross margin fell from 26.7% to about <strong>9%</strong>.</p>
+<p>Samira stared at the screen. "That's the deal we sold?"</p>
+<p>"That's the deal we sold," Nadia said, "before it overran. Loaded rates hide the bench. The calculator doesn't."</p>
+<p>Then she opened the deal-desk conversation at the bottom of the tab, section 5. Three CFO questions with live bid-lead answers:</p>
+<blockquote class="quote">
+<p><strong>CFO:</strong> What is the most discount I can give and still make 30%? <strong>Bid lead:</strong> The price for target is SAR 1,682,000. We are already 4.7% below it – any further discount is margin we do not have.</p>
+<p><strong>CFO:</strong> How far can delivery overrun before this deal loses money? <strong>Bid lead:</strong> Effort can overrun 41% before margin hits zero, but we are already below target before any overrun – the price, not delivery, is the problem.</p>
+<p><strong>CFO:</strong> If the client fixes the price at SAR 1,606,288, how many days can we afford? <strong>Bid lead:</strong> 510 days of this team mix at target margin, against 537 planned. We need to cut 27 days or change the mix.</p>
+</blockquote>
+<p>"<em>The price, not delivery, is the problem,</em>" Nadia repeated. "Rami spent four months being blamed for an overrun on a deal that was under-priced on day one. Both things are true. Only one of them was his."</p>
+<h3 class="twist">The last twist</h3>
+<p>After Samira left, Nadia closed the laptop.</p>
+<p>"Faris is moving to the sales team," she said. "His idea. He's good at winning deals. He will now win them with this calculator open on the table and me in the room." She paused. "Delivery needs a head who can read a margin. The PMO needs someone who can trace a number. I'd like that to be the same person."</p>
+<p>Rami said nothing for three full seconds. Silence is an ARC.</p>
+<p>"Yes," he said.</p>
+<p>That evening, at the café on Tahlia, he told Samer. The old man pushed the plate of dates across the table and smiled.</p>
+<p>"Do you know where the line on the napkin came from? <em>A number you cannot trace is an opinion.</em>"</p>
+<p>"You."</p>
+<p>"Nadia. Twelve years ago, in her first month in my PMO, she said it to a sponsor who was bullying her about a forecast. I wrote it down. I have been stealing it ever since."</p>
+<h3 class="move">The Counselor's move: closing with finality</h3>
+<p>The last lesson Samer gave him was the shortest. <em>Closing With Finality</em>: when the decision is made, stop selling it.</p>
+<p>At the deal desk for the sister company, a week later, Samira asked for one more percent of discount to win. Rami looked at the grid, then at her.</p>
+<blockquote class="napkin">
+<p><em>"At 7% we are 4.0 points below target before the first hour of delivery. The discount stays at 6%."</em></p>
+</blockquote>
+<p>A period. Silence. The deadbolt.</p>
+<p>Samira wrote down 6%.</p>
+<blockquote class="takeaway">
+<p><strong>Takeaway.</strong> The Margin_Calculator prices a deal before it is signed: roles first or price first, with margin, markup, price floor, target price, discount headroom, overrun tolerance and the days a price buys. The sensitivity grid and driver swing show which levers matter. Switching to recovery cost shows the margin after bench. Most delivery overruns are fought in the project; most margin is won or lost at the deal desk.</p>
+</blockquote>
+</section><section class="chap"><h2 id="epilogue">Epilogue — The Margin Keeper</h2>
+<p>Al-Noor Trading went live on 3 September 2026. That was fourteen days after the date Hessa's board approved, and twelve days before the date earned schedule had predicted. The extra developer, the cleansed vendor master and a functional team re-planned around a weekly productivity target pulled the forecast back, and the workbook measured every week of it.</p>
+<p>UAT was not cut. The client renewed its licences and support for year 2 without a tender.</p>
+<p>The final numbers came in at a gross margin of 22.4%, below the 26.4% sold and above the 21.0% forecast in May. The change request added SAR 90,000 of revenue. Nobody booked a riyal of it before it was earned.</p>
+<p>On Rami's first day as Head of Delivery, he taped a new napkin to his monitor, next to the old one. It said:</p>
+<blockquote class="napkin">
+<p><strong>Margin is won at the deal desk, protected in the timesheets, and reported in verdicts.</strong></p>
+</blockquote>
+<p>It was not his line either. He had taken it from the workbook.</p>
+<hr />
+</section><section class="chap"><h2 id="appendix-a">Appendix A — The KPI glossary</h2>
+<p>Every KPI in the workbook, with its formula, its value on 7 May 2026 and where it lives.</p>
+<h3>Earned value basics (original tabs)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Formula</th>
+<th>Value</th>
+<th>Tab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BAC – Budget at Completion</td>
+<td>Σ (hours × rate + materials)</td>
+<td>1,177,400</td>
+<td>Plan, WPR</td>
+</tr>
+<tr>
+<td>PV – Planned Value</td>
+<td>Σ BAC × planned %</td>
+<td>683,172</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>EV – Earned Value</td>
+<td>Σ BAC × earned %</td>
+<td>608,176</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>AC – Actual Cost</td>
+<td>Σ actual hours × rate + invoices</td>
+<td>652,800</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>CV – Cost Variance</td>
+<td>EV − AC</td>
+<td>−44,624</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>CV%</td>
+<td>CV ÷ EV</td>
+<td>−7.3%</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>SV – Schedule Variance</td>
+<td>EV − PV</td>
+<td>−74,996</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>SV%</td>
+<td>SV ÷ PV</td>
+<td>−11.0%</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>CPI – Cost Performance Index</td>
+<td>EV ÷ AC</td>
+<td>0.93</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>SPI – Schedule Performance Index</td>
+<td>EV ÷ PV</td>
+<td>0.89</td>
+<td>EVM_Calc, WPR</td>
+</tr>
+<tr>
+<td>EAC – typical</td>
+<td>BAC ÷ CPI</td>
+<td>1,263,790</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>EAC – atypical</td>
+<td>AC + (BAC − EV)</td>
+<td>1,222,024</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>EAC – CPI × SPI</td>
+<td>AC + (BAC − EV) ÷ (CPI × SPI)</td>
+<td>1,339,133</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>ETC / CTC – Estimate to Complete</td>
+<td>EAC − AC</td>
+<td>610,990</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>VAC – Variance at Completion</td>
+<td>BAC − EAC</td>
+<td>−86,390</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>TCPI – To-Complete Performance Index</td>
+<td>(BAC − EV) ÷ (BAC − AC)</td>
+<td>1.09</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>% complete</td>
+<td>EV ÷ BAC</td>
+<td>51.7%</td>
+<td>WPR, Rollup</td>
+</tr>
+<tr>
+<td>% spent</td>
+<td>AC ÷ BAC</td>
+<td>55.4%</td>
+<td>WPR, Rollup</td>
+</tr>
+<tr>
+<td>Overall health (RAG)</td>
+<td>CPI &amp; SPI ≥ 0.95 GREEN; ≥ 0.90 AMBER</td>
+<td>RED</td>
+<td>WPR</td>
+</tr>
+<tr>
+<td>Milestone variance</td>
+<td>Forecast − baseline date</td>
+<td>+7 to +14 days</td>
+<td>Milestones</td>
+</tr>
+</tbody>
+</table></div>
+<h3>PM KPIs (blue tabs)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Formula</th>
+<th>Value</th>
+<th>Tab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Earned hours</td>
+<td>Σ planned hours × earned %</td>
+<td>1,813</td>
+<td>PM_Resources</td>
+</tr>
+<tr>
+<td>Effort variance</td>
+<td>Earned hours − actual hours</td>
+<td>−137 h</td>
+<td>PM_Resources</td>
+</tr>
+<tr>
+<td>PI – Productivity index</td>
+<td>Earned hours ÷ actual hours</td>
+<td>0.93</td>
+<td>PM_Resources</td>
+</tr>
+<tr>
+<td>Materials variance</td>
+<td>Planned − actual materials on items bought</td>
+<td>−8,000</td>
+<td>PM_Resources</td>
+</tr>
+<tr>
+<td>EAC – bottom-up</td>
+<td>AC + Σ re-estimated hours × rate + materials</td>
+<td>1,277,600</td>
+<td>PM_Resources, PM_Forecast</td>
+</tr>
+<tr>
+<td>EAC spread</td>
+<td>Max EAC − min EAC</td>
+<td>117,109</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>Selected EAC</td>
+<td>Method chosen in PM_Forecast C12</td>
+<td>1,263,790</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>TCPI − CPI (efficiency stretch)</td>
+<td>TCPI − CPI</td>
+<td>+0.15</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>TCPI to hit an EAC</td>
+<td>(BAC − EV) ÷ (EAC − AC)</td>
+<td>0.83 – 1.00</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>ES – Earned Schedule</td>
+<td>Date where cumulative PV = EV</td>
+<td>25 Apr 2026</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>SV(t)</td>
+<td>ES − status date</td>
+<td>−11.5 days</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>SPI(t)</td>
+<td>(ES − start) ÷ (status − start)</td>
+<td>0.91</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>IEAC(t) and forecast finish</td>
+<td>Planned duration ÷ SPI(t)</td>
+<td>275 days; 5 Oct 2026</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>Average monthly burn</td>
+<td>AC ÷ months elapsed</td>
+<td>161,541</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>Burn acceleration</td>
+<td>(ETC ÷ months left) ÷ average burn − 1</td>
+<td>−8.6%</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>BEI – Baseline Execution Index</td>
+<td>Tasks completed ÷ tasks due</td>
+<td>0.86</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>Average milestone slip</td>
+<td>Mean of milestone variances</td>
+<td>+8.2 days</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>% complete − % spent</td>
+<td>EV ÷ BAC − AC ÷ BAC</td>
+<td>−3.8 pts</td>
+<td>PM_Forecast</td>
+</tr>
+<tr>
+<td>PM health</td>
+<td>CPI, SPI(t) ≥ 0.95 and TCPI ≤ 1.05 GREEN</td>
+<td>AMBER</td>
+<td>PM_Forecast</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Finance KPIs (green tabs)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Formula</th>
+<th>Value</th>
+<th>Tab</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recovery cost per hour</td>
+<td>Loaded cost ÷ utilisation</td>
+<td>e.g. FC 312.50</td>
+<td>FIN_Inputs</td>
+</tr>
+<tr>
+<td>Markup on cost</td>
+<td>(Price − cost) ÷ cost</td>
+<td>35.9% sold / 26.6% forecast</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Gross margin</td>
+<td>Revenue − delivery cost</td>
+<td>422,600 sold / 336,210 forecast</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Gross margin %</td>
+<td>GM ÷ revenue</td>
+<td>26.4% / 21.0%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Margin erosion</td>
+<td>Forecast GM% − sold GM%</td>
+<td>−5.4 pts</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Net contribution</td>
+<td>GM − overhead − bid cost</td>
+<td>99,210 (6.2%)</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Margin after bench</td>
+<td>(GM − bench cost) ÷ revenue</td>
+<td>1.7%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Rate leakage</td>
+<td>1 − revenue ÷ rate-card value</td>
+<td>5.9%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Realised rate per hour</td>
+<td>(Revenue − materials) ÷ hours</td>
+<td>341 planned / 313 forecast</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Price floor</td>
+<td>= forecast EAC</td>
+<td>1,263,790</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Price for target margin</td>
+<td>EAC ÷ (1 − target)</td>
+<td>1,805,414</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Overrun that wipes out margin</td>
+<td>Revenue ÷ BAC − 1</td>
+<td>35.9%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Share of margin buffer used</td>
+<td>(EAC − BAC) ÷ (revenue − BAC)</td>
+<td>20%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Margin of safety</td>
+<td>(Revenue − EAC) ÷ revenue</td>
+<td>21.0%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>POC – percentage of completion</td>
+<td>AC ÷ EAC</td>
+<td>51.7%</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Revenue recognised to date</td>
+<td>POC × revenue</td>
+<td>826,466</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Contract asset (unbilled WIP)</td>
+<td>Recognised − billed</td>
+<td>186,466</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>WIP days</td>
+<td>Contract asset ÷ daily revenue</td>
+<td>29</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Receivables</td>
+<td>Billed − collected</td>
+<td>240,000</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Project cash position</td>
+<td>Collected − AC</td>
+<td>−252,800</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Onerous provision</td>
+<td>MAX(0, EAC − revenue)</td>
+<td>0</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>CR expected margin</td>
+<td>GM + p × CR price − CR cost</td>
+<td>337,410 (20.4%)</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Reserve coverage</td>
+<td>Reserve ÷ (EAC − BAC)</td>
+<td>0.69x</td>
+<td>FIN_PnL</td>
+</tr>
+<tr>
+<td>Peak funding requirement</td>
+<td>−MIN(cumulative net cash)</td>
+<td>448,282 (Jul-26)</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>Cost of funding</td>
+<td>Σ funding need × WACC ÷ 12</td>
+<td>20,089</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>Services NPV</td>
+<td>NPV of monthly net cash at WACC</td>
+<td>247,855</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>Services IRR</td>
+<td>(1 + monthly IRR)¹² − 1</td>
+<td>170% (not meaningful)</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>ARR</td>
+<td>Licence ACV + AMS fee</td>
+<td>456,000</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>TCV</td>
+<td>Revenue + recurring × committed years</td>
+<td>2,968,000</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>Deal NPV</td>
+<td>Services NPV + PV of recurring margin</td>
+<td>505,189</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>Annuity at risk</td>
+<td>PV at normal − PV at bad-go-live renewal</td>
+<td>47,158</td>
+<td>FIN_Cashflow</td>
+</tr>
+<tr>
+<td>CAC payback</td>
+<td>Bid cost ÷ monthly recurring margin</td>
+<td>4.9 months</td>
+<td>FIN_Cashflow</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Margin calculator KPIs (gold tab)</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>KPI</th>
+<th>Formula</th>
+<th>Value (prefilled)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Price (roles first)</td>
+<td>Rate card × (1 − discount) × (1 + contingency) + non-labour</td>
+<td>1,606,288</td>
+</tr>
+<tr>
+<td>Gross margin %</td>
+<td>(Price − cost) ÷ price</td>
+<td>26.7%</td>
+</tr>
+<tr>
+<td>Discount headroom</td>
+<td>1 − target price ÷ price</td>
+<td>−4.7%</td>
+</tr>
+<tr>
+<td>Effort overrun that wipes out margin</td>
+<td>(Price − non-labour − standing) ÷ labour − 1</td>
+<td>41.1%</td>
+</tr>
+<tr>
+<td>Days the price buys at target</td>
+<td>(Price × (1 − target) − non-labour − standing) ÷ cost per day</td>
+<td>510</td>
+</tr>
+<tr>
+<td>Driver swing</td>
+<td>GM% at +10% − GM% at −10%</td>
+<td>Price 14.8 pts, labour 13.0 pts</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+</section><section class="chap"><h2 id="appendix-b">Appendix B — The tab-by-tab cheat sheet</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tab</th>
+<th>Group</th>
+<th>Open it when…</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Guide</td>
+<td>Original</td>
+<td>You need the map and the colour code</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Inputs</td>
+<td>Original</td>
+<td>You change the status date, a rate or an EV rule</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Plan</td>
+<td>Original</td>
+<td>You question the baseline: hours, rates, dates, BAC</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Actuals</td>
+<td>Original</td>
+<td>You update timesheets, invoices or physical %</td>
+<td>3</td>
+</tr>
+<tr>
+<td>EVM_Calc</td>
+<td>Original</td>
+<td>You need PV, EV, AC, CV, SV, CPI, SPI by task</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Rollup</td>
+<td>Original</td>
+<td>You report by phase (control account)</td>
+<td>5</td>
+</tr>
+<tr>
+<td>S_Curve</td>
+<td>Original</td>
+<td>You want the trend, not the snapshot</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Milestones</td>
+<td>Original</td>
+<td>You report dates, not riyals</td>
+<td>5</td>
+</tr>
+<tr>
+<td>WPR</td>
+<td>Original</td>
+<td>The report leaves the building</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Trace</td>
+<td>Original</td>
+<td>Someone challenges a number</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Exam_Tips</td>
+<td>Original</td>
+<td>You revise for the PMP</td>
+<td>6</td>
+</tr>
+<tr>
+<td>EVM_Summary / Example / FAQ</td>
+<td>Original</td>
+<td>You teach or learn the basics</td>
+<td>6</td>
+</tr>
+<tr>
+<td>KPI_Hub</td>
+<td>Hub</td>
+<td>You want the headline in one screen</td>
+<td>7</td>
+</tr>
+<tr>
+<td>PM_KPI_Summary</td>
+<td>PM</td>
+<td>You prepare words and numbers for a steering meeting</td>
+<td>7, 13</td>
+</tr>
+<tr>
+<td>PM_Resources</td>
+<td>PM</td>
+<td>Someone asks "people or prices?"</td>
+<td>7</td>
+</tr>
+<tr>
+<td>PM_Forecast</td>
+<td>PM</td>
+<td>You need a defensible forecast of cost and date</td>
+<td>8, 9</td>
+</tr>
+<tr>
+<td>FIN_Inputs</td>
+<td>Finance</td>
+<td>You change a commercial assumption</td>
+<td>10</td>
+</tr>
+<tr>
+<td>FIN_PnL</td>
+<td>Finance</td>
+<td>Month-end, margin, recognition, CR or reserve</td>
+<td>10, 11, 13</td>
+</tr>
+<tr>
+<td>FIN_Cashflow</td>
+<td>Finance</td>
+<td>Treasury asks how much cash, and when</td>
+<td>12</td>
+</tr>
+<tr>
+<td>FIN_KPI_Summary</td>
+<td>Finance</td>
+<td>The CFO asks a question you must answer in one line</td>
+<td>13</td>
+</tr>
+<tr>
+<td>FIN_CFO_Review</td>
+<td>Finance</td>
+<td>You rehearse a steering committee</td>
+<td>13</td>
+</tr>
+<tr>
+<td>Margin_Calculator</td>
+<td>Standalone</td>
+<td>You price a new deal or a change request</td>
+<td>14</td>
+</tr>
+</tbody>
+</table></div>
+</section><section class="chap"><h2 id="appendix-c">Appendix C — Five exercises to do in the workbook</h2>
+<ul>
+<li>Change PM_Forecast C12 to each of the four methods. Note how forecast GM %, POC and the CFO review lines change.</li>
+<li>On Actuals, set task 3.4's earned value honestly: change its EV method on Plan to Physical % and enter 20% on Actuals. Watch project CPI fall from 0.93 to 0.91.</li>
+<li>On PM_Resources, raise the data migration re-estimate from 340 to 420 hours. Find the new bottom-up EAC (about SAR 1,296,000).</li>
+<li>On Milestones, move M3 and M4 forecast dates two weeks later. Watch the invoices, collections and peak funding move on FIN_Cashflow.</li>
+<li>On Margin_Calculator, switch the cost basis to recovery cost, then find the discount at which the deal still clears 20%.</li>
+</ul>
+</section><section class="chap"><h2 id="appendix-d">Appendix D — The Counselor's moves used in this book</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Move</th>
+<th>Lesson it comes from</th>
+<th>Chapter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lead with the verdict</td>
+<td>Communicate with Authority</td>
+<td>1, 12</td>
+</tr>
+<tr>
+<td>Load-bearing nouns and the anchoring lexicon</td>
+<td>Words of the Counselor</td>
+<td>1, 2</td>
+</tr>
+<tr>
+<td>Burden-of-proof redirection</td>
+<td>Burden Shifting: The Counselor's Redirection Moves</td>
+<td>3, 13</td>
+</tr>
+<tr>
+<td>One idea per move</td>
+<td>Communicate with Authority</td>
+<td>5</td>
+</tr>
+<tr>
+<td>The sharp concession</td>
+<td>Conceding With Authority</td>
+<td>4, 13</td>
+</tr>
+<tr>
+<td>ARC protocol and the hammer ladder</td>
+<td>Stay Grounded – ARC Library</td>
+<td>6, 8</td>
+</tr>
+<tr>
+<td>Holding ground under push (the Reasonableness Trap)</td>
+<td>Holding Ground Under Push</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Authoritative contribution under uncertainty</td>
+<td>Communicate with Authority</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Concrete over abstract</td>
+<td>Communicate with Authority</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Gravity audit</td>
+<td>Communicate with Authority</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Precision Q&amp;A</td>
+<td>Communicate with Authority</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Deadbolt closes and closing with finality</td>
+<td>Communicate with Authority</td>
+<td>13, 14</td>
+</tr>
+</tbody>
+</table></div></section>
+</main>
+</div>
+<div class="end"><span>The Margin Keeper · fiction by Samer Sammour · example data only</span><a href="index.html">Back to the home page</a></div>
+</div>
+<script>
+(function(){
+try{
+var mq=window.matchMedia('(max-width:999px)');
+var d=document.querySelector('.toc details');
+if(mq.matches&&d)d.removeAttribute('open');
+var links=[].slice.call(document.querySelectorAll('.toc li a'));
+var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a});
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.remove('on')});var a=map[e.target.id];if(a)a.classList.add('on')}})},{rootMargin:'0px 0px -80% 0px'});
+document.querySelectorAll('.story h2').forEach(function(h){io.observe(h)});
+}
+}catch(e){}
+})();
+</script>
+</body>
+</html>
