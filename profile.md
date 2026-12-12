@@ -52,7 +52,7 @@ Leader of the P3.express Jordan local chapter, a community for project, programm
 
 ## Contact and profiles
 
-- Email: samersammourwebsite.helium154@passinbox.com
+- Email: hello@samersammour.com
 - LinkedIn: https://www.linkedin.com/in/sam-sammour/
 - YouTube: https://www.youtube.com/@P3.expressJordan/shorts
 - Website: https://samsammour.github.io/
