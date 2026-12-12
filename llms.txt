@@ -6,13 +6,13 @@ Facts are self-reported. The data platform mentioned belongs to 5Y Technology. T
 
 ## Start here
 
-- [Full profile in plain text](https://samsammour.github.io/profile.md): role, track record, skills, credentials, how he works, contact
-- [Home page](https://samsammour.github.io/): the same profile with the four-stage model of how he works
+- [Full profile in plain text](https://samersammour.com/profile.md): role, track record, skills, credentials, how he works, contact
+- [Home page](https://samersammour.com/): the same profile with the four-stage model of how he works
 
 ## Writing that shows how he thinks
 
-- [The Margin Keeper](https://samsammour.github.io/margin-keeper.html): fictional story in fourteen chapters about reading a project in money, with a companion Excel workbook
-- [Before you discount](https://samsammour.github.io/before-you-discount.html): what a discount costs in profit, three price floors, margin of safety
+- [The Margin Keeper](https://samersammour.com/margin-keeper.html): fictional story in fourteen chapters about reading a project in money, with a companion Excel workbook
+- [Before you discount](https://samersammour.com/before-you-discount.html): what a discount costs in profit, three price floors, margin of safety
 
 ## Profiles
 
@@ -22,4 +22,4 @@ Facts are self-reported. The data platform mentioned belongs to 5Y Technology. T
 
 ## Optional
 
-- [Companion workbook (Excel, 24 tabs, example data)](https://samsammour.github.io/PMP_WPR_1_Predictive_EVM_KPIs.xlsx): the model the story walks through
+- [Companion workbook (Excel, 24 tabs, example data)](https://samersammour.com/PMP_WPR_1_Predictive_EVM_KPIs.xlsx): the model the story walks through
