@@ -48,6 +48,7 @@ Leader of the P3.express Jordan local chapter, a community for project, programm
 ## Writing
 
 - [The Margin Keeper](https://samersammour.com/margin-keeper.html). An illustrated fictional story in fifteen chapters, with a companion Excel workbook of example data, about reading a project in money: earned value, margin, revenue recognition, cash and deal pricing. The companies, characters and figures are invented. The mentor character shares the author's name and way of working, but his biography is fiction and is not Samer's CV. Drafted with AI assistance from the author's own frameworks and lessons.
+- [Principle Zero, Chapter 1](https://samersammour.com/principle-zero.html). The free first chapter of an illustrated novel that teaches project management and the PMP mindset. Fiction. The full book is coming soon to Amazon.
 - [Before you discount](https://samersammour.com/before-you-discount.html). A short essay on what a discount costs in profit, three price floors and a margin of safety. Worked examples use invented numbers.
 
 ## Contact and profiles

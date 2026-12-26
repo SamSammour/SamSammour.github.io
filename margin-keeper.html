@@ -41,7 +41,7 @@
   "contentUrl": "https://samersammour.com/PMP_WPR_1_Predictive_EVM_KPIs.xlsx"
  },
  "wordCount": 28000,
- "dateModified": "2026-12-24",
+ "dateModified": "2026-12-26",
  "image": "https://samersammour.com/margin-keeper/share.jpg"
 }
 </script>
@@ -55,6 +55,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 html,body{margin:0}
+html{overflow-x:clip}
 body{overflow-x:clip}
 body{background:var(--paper);color:var(--ink);font:400 17px/1.7 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
@@ -139,7 +140,7 @@ td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top
 <header class="w">
 <div class="bar">
 <a class="name" href="index.html">Samer Sammour</a>
-<nav><a href="index.html">Home</a><a href="index.html#think">How I think</a><a href="PMP_WPR_1_Predictive_EVM_KPIs.xlsx">Workbook</a><a class="hot" href="index.html#contact">Contact ↗</a></nav>
+<nav><a href="index.html">Home</a><a href="index.html#think">How I think</a><a href="PMP_WPR_1_Predictive_EVM_KPIs.xlsx">Workbook</a><a href="principle-zero.html">Principle Zero</a><a class="hot" href="index.html#contact">Contact ↗</a></nav>
 </div>
 <div class="top">
 <div class="hero"><div>
@@ -186,8 +187,8 @@ td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top
 <section class="chap"><h2 id="prologue">Prologue — The Thursday Before Everything</h2>
 <p>The numbers were already wrong. Nobody in the building knew yet.</p>
 <p>At 6:40 on the evening of Thursday 7 May 2026, Rami Haddad sat alone on the eleventh floor of Sahara Systems in Riyadh. The cleaners had come and gone. The air conditioning had switched to its night setting, the one that hums half a tone lower. On his second screen sat a workbook called <code>PMP_WPR_1_Predictive_EVM_KPIs.xlsx</code>.</p>
-<p>Rami had been a project manager for six years. He had delivered four Dynamics 365 rollouts, two of them on time. He had a PMP certificate framed in a drawer he never opened. And in four months he had never once been asked to explain his project in money.</p>
-<p>His father had tried. Issa Haddad had run a hardware shop in Irbid for forty years, and at New Year he had asked his son what the project <em>earned</em>. Rami had said it was complicated. His father had nodded, the way he nodded at customers who said they would pay on Thursday.</p>
+<p>Rami had been a project manager for six years. He had delivered four Dynamics 365 rollouts, two of them on time. He had a PMP certificate in a folder he never opened. And in four months he had never once been asked to explain his project in money.</p>
+<p>His father had tried. Issa Haddad had run a hardware shop in Buraydah for forty years, and at New Year he had asked his son what the project <em>earned</em>. Rami had said it was complicated. His father had nodded, the way he nodded at customers who said they would pay on Thursday.</p>
 <p>That changed at 4:12 that afternoon, with an email of two lines.</p>
 <blockquote class="quote">
 <p><strong>From:</strong> Nadia Al-Sayegh, Chief Financial Officer <strong>Subject:</strong> Al-Noor Steering review Sunday, 9 a.m. Bring the numbers, not the narrative.</p>
@@ -211,7 +212,7 @@ td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top
 </ul>
 <p>The numbers in this book are the numbers in the workbook at its status date of 7 May 2026. Open the workbook beside the story. When a chapter says "look at EVM_Calc row 12", look at it.</p>
 <h3>The cast</h3>
-<figure class="scene"><img alt="The cast: Rami, Samer, Nadia, Faris, Tariq, Lina, Hessa and Samira" decoding="async" height="852" loading="lazy" src="margin-keeper/mk-cast.webp" width="1400"/></figure>
+<figure class="scene"><img alt="The cast: Rami, Samer, Nadia, Faris, Tariq, Lina, Hessa, Abu Fahad, Samira and Issa" decoding="async" height="821" loading="lazy" src="margin-keeper/mk-cast.webp" width="1400"/></figure>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -237,7 +238,7 @@ td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top
 <td>The truth about margin and cash, early</td>
 </tr>
 <tr>
-<td>Faris Mansour</td>
+<td>Faris Al-Mansour</td>
 <td>Head of Delivery, Rami's boss</td>
 <td>A clean quarter</td>
 </tr>
@@ -268,7 +269,7 @@ td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top
 </tr>
 <tr>
 <td>Issa Haddad</td>
-<td>Rami's father, a shopkeeper in Irbid</td>
+<td>Rami's father, a shopkeeper in Buraydah</td>
 <td>A straight answer to a simple question</td>
 </tr>
 </tbody>
@@ -359,7 +360,7 @@ td{padding:9px 14px 9px 0;border-bottom:1px solid var(--line);vertical-align:top
 <p>"No. Tell me <em>the workbook's</em> date."</p>
 <p>Rami frowned and clicked to <strong>Inputs</strong>. Cell C5 read <code>07-May-26</code>. Status (data) date.</p>
 <p>"Every number in this file is a photograph," Samer said. "That cell is the moment the shutter clicked. Change it, and every photograph is retaken. PV moves. Planned percentages move. The S-curve moves. If you walk into Nadia's room without knowing which day your numbers describe, you have already lost."</p>
-<p>He slid a paper napkin across the table and wrote one line on it in neat Arabic numerals:</p>
+<p>He slid a paper napkin across the table and wrote one line on it in small, neat handwriting:</p>
 <blockquote class="napkin">
 <p><strong>A number you cannot trace is an opinion.</strong></p>
 </blockquote>
@@ -708,6 +709,7 @@ D. Positive once it starts  </p>
 <p>Samer drew three stacked boxes on the back of the napkin.</p>
 <figure class="scene"><img alt="Samer draws three boxes on a napkin while Rami holds his head" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-02.webp" width="1400"/></figure>
 <p>"Bottom box: your BAC. That is the <strong>cost baseline</strong> – the S-curve you will meet in Chapter 5. Middle box: <strong>management reserve</strong>. Money the sponsor holds for things nobody can name yet. It is <em>not</em> in your BAC and it is <em>not</em> yours. Top box: <strong>profit</strong>. The difference between what the client pays and what the whole thing costs."</p>
+<figure class="scene"><img alt="Napkin drawing: BAC 1,177,400, reserve 60,000 and profit 362,600 stacked up to the price of 1,600,000" decoding="async" height="875" loading="lazy" src="margin-keeper/mk02-sketch-three-boxes.webp" width="1400"/></figure>
 <blockquote class="formula">
 <p><strong>Formula</strong></p>
 <p>Project budget = Cost baseline (BAC) + Management reserve</p>
@@ -971,7 +973,7 @@ D. Ask the team to work longer until the numbers fit  </p>
 <p>Rami looked at the Actuals row. Physical % complete: 85%. Status: In progress. Progress note: empty.</p>
 <p>The number was not a lie. It just measured the wrong thing.</p>
 <h3 class="twist">The third twist</h3>
-<p>Rami wrote it in his notebook, under the line about task 3.4:</p>
+<p>Rami typed it into his notes, under the line about task 3.4:</p>
 <ol>
 <li>Task 3.4 earns 50% on 40 hours because of the 50/50 rule.</li>
 <li>Task 4.1 earns 85% because we measure mapping, not cleansing.</li>
@@ -1006,7 +1008,7 @@ D. Wait for the next status meeting  </p>
 <p><strong>2: A.</strong> Understand it, then act on it. <strong>B</strong> escalates something you can't yet explain. <strong>C</strong> corrects the messenger.</p>
 </details></section><section class="chap"><h2 id="chapter-4">Chapter 4 — The Engine Room</h2>
 <p class="tabs"><em>Tab covered: EVM_Calc</em></p>
-<p>Samer arrived at the office at ten, carrying a paper bag of ka'ak and an air of someone who had not been in that building for two years and did not miss it.</p>
+<p>Samer arrived at the office at ten, carrying a bag of warm <em>tamees</em> and an air of someone who had not been in that building for two years and did not miss it.</p>
 <p>"Now the engine," he said, and opened <strong>EVM_Calc</strong> himself.</p>
 <p>Twenty-one columns across. Eighteen task rows. One project total row. Three coloured bands above the headers: FROM THE BASELINE, PLANNED VALUE, EARNED VALUE, ACTUAL COST, VARIANCES &amp; INDICES.</p>
 <p>"Every number Nadia will quote on Sunday is a sum of this tab," Samer said. "Not an average. A sum. Remember that word."</p>
@@ -1201,7 +1203,7 @@ D. Wait for the next status meeting  </p>
 <p>"Say it as a finding," Samer said.</p>
 <p>"Task 3.4 shows CPI 2.5 because the 50/50 rule credits half the budget on day one. Task 7.1 shows SV zero because level-of-effort tasks earn exactly what they plan. Neither number tells me anything about performance."</p>
 <p>"Good. Now: what if 3.4 were measured honestly?"</p>
-<p>Rami did the arithmetic on paper. If the Power BI reports were 20% done, EV on 3.4 would be SAR 8,800, not SAR 22,000. Project EV would drop by SAR 13,200, to SAR 594,976. Project CPI would fall from 0.93 to <strong>0.91</strong>.</p>
+<p>Rami did the arithmetic by hand, on his tablet. If the Power BI reports were 20% done, EV on 3.4 would be SAR 8,800, not SAR 22,000. Project EV would drop by SAR 13,200, to SAR 594,976. Project CPI would fall from 0.93 to <strong>0.91</strong>.</p>
 <figure class="scene"><img alt="Rami finds that his best result is false, with Samer behind him" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-04.webp" width="1400"/></figure>
 <figure class="artifact"><img alt="Chart: the engine room" decoding="async" height="1332" loading="lazy" src="margin-keeper/mk04-artifact-engine-room.webp" width="1600"/><figcaption><b>Project artifact: the engine room.</b> Run your eye down the CPI column and stop at the greens. Before you celebrate one, look at the rule beside it.</figcaption></figure>
 <h3>The trap the exam loves</h3>
@@ -1238,7 +1240,7 @@ D. 2.00  </p>
 <p><strong>2: B.</strong> Add first, then divide: 200 ÷ 250 = 0.80. <strong>C</strong> is the average of 2.0 and 0.5, and it turns an overrun into good news.</p>
 </details></section><section class="chap"><h2 id="chapter-5">Chapter 5 — Control Accounts</h2>
 <p class="tabs"><em>Tabs covered: Rollup, S_Curve, Milestones</em></p>
-<p>By noon on Friday, Rami had filled four pages of notes. Samer flipped through them, unimpressed.</p>
+<p>By noon on Friday, Rami had filled four screens of notes. Samer scrolled through them, unimpressed.</p>
 <p>"You are drowning in tasks," he said. "Nadia does not care about task 3.2. Nadia cares about <em>Build</em>. Sponsors manage phases. Phases are where money is controlled. That is why the PMBOK calls them <strong>control accounts</strong>."</p>
 <p>He clicked to <strong>Rollup</strong>.</p>
 <h3 class="tab">Inside the tab: Rollup</h3>
@@ -1377,7 +1379,7 @@ D. 2.00  </p>
 <p>Rami read the table twice and saw three things.</p>
 <p><strong>Every finished phase overran.</strong> Initiation by SAR 15,500 and Design by SAR 19,700. Together that is SAR 35,200 of the SAR 44,624 cost variance, locked in and gone for good.</p>
 <p><strong>Build owns the schedule problem.</strong> Build's SV is −SAR 59,865 out of a project SV of −SAR 74,996. That is 80% of the lateness in one phase. Its SPI is 0.67.</p>
-<p><strong>Project Management looks great.</strong> CPI 1.13, SV zero. That is the LOE rule again. The PM line always earns exactly what it plans, so it can never be late on paper.</p>
+<p><strong>Project Management looks great.</strong> CPI 1.13, SV zero. That is the LOE rule again. The PM line always earns exactly what it plans, so it can never look late in a report.</p>
 <p>"So when someone asks <em>where is the problem?</em>" Samer said, "you do not say <em>a bit everywhere</em>. You say: <em>cost overruns are locked into the two finished phases; the schedule problem is Build.</em> Two sentences. Two load-bearing nouns."</p>
 <h3 class="tab">Inside the tab: S_Curve</h3>
 <p>The S_Curve tab shows how PV accumulates over time. Each cell of its matrix is a task's BAC multiplied by the share of the task's duration that has elapsed by that month end. Summing the matrix down gives the cumulative PV curve in row 23. Rows 24 and 25 hold cumulative EV and AC at each month end up to the status date. Row 26 draws BAC as a flat line at SAR 1,177,400.</p>
@@ -1564,7 +1566,7 @@ D. Mark every milestone red  </p>
 <p><strong>2: C.</strong> A correct formula can read a stale input. Refresh the input with its owner.</p>
 </details></section><section class="chap"><h2 id="chapter-6">Chapter 6 — The Report</h2>
 <p class="tabs"><em>Tabs covered: WPR, Trace, Exam_Tips, EVM_Summary, EVM_Example, EVM_FAQ</em></p>
-<p>At 4 p.m. Rami's phone rang. Faris Mansour, Head of Delivery. His boss.</p>
+<p>At 4 p.m. Rami's phone rang. Faris Al-Mansour, Head of Delivery. His boss.</p>
 <p>"I hear you've been sitting with Samer." Faris's voice was warm, which was never a good sign. "Listen. Sunday is a quarter-end review. Nadia's board pack closes on the twelfth. The licence price rise was a one-off, yes? So the overrun is a one-off. Let's not paint the project red because of a Microsoft invoice."</p>
 <p>"The WPR shows red, Faris. The rule is in the cell."</p>
 <p>"Rules have judgement. Think about it." He hung up.</p>
@@ -2050,22 +2052,22 @@ D. Send the worse one to the sponsor without telling your manager  </p>
 <p>Rami did. Labour CV = SAR 488,176 earned − SAR 524,800 actual = <strong>−SAR 36,624</strong>. Materials variance = <strong>−SAR 8,000</strong>. Together, <strong>−SAR 44,624</strong>. The project's whole cost variance, split cleanly: 82% people, 18% prices.</p>
 <h3 class="twist">Twenty-three favours</h3>
 <p>The build was late, so half the team was in that Saturday. Tariq was at his desk with his headphones on, looking extremely busy.</p>
-<p>Rami had printed one row. He put it down without a word. <em>Functional consultants. 672 earned. 760 worked. 0.88.</em></p>
-<figure class="scene"><img alt="Rami faces Tariq with a printed page while Lina watches" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-07.webp" width="1400"/></figure>
+<p>Rami had filtered the sheet down to one row. He put the tablet down in front of him without a word. <em>Functional consultants. 672 earned. 760 worked. 0.88.</em></p>
+<figure class="scene"><img alt="Rami shows Tariq one row on a tablet while Lina watches" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-07.webp" width="1400"/></figure>
 <p>Two desks away, Lina had stopped typing.</p>
 <p>"That's not fair," Tariq said. He had gone a bad colour. "You don't know what it's like over there. Every workshop there's something. <em>Just move this field. Just add one approval.</em> We don't sit around, Rami."</p>
 <p>It would have been easy to say what Tariq had said about Lina's data. Rami had been looking forward to it since Friday.</p>
 <p>"I know you don't," he said. "Show me the somethings."</p>
-<p>Tariq looked at him for a while. Then he unlocked a drawer and took out a school exercise book. In it, in small neat handwriting, with dates, was every change that Al-Noor had asked for since February and that somebody had simply done. There were twenty-three.</p>
+<p>Tariq looked at him for a while. Then he opened a private note on his laptop, one with a lock on it, and turned the screen round. In it, line after line, with dates, was every change that Al-Noor had asked for since February and that somebody had simply done. There were twenty-three.</p>
 <p>"Did you raise change requests?"</p>
 <p>"For which ones?"</p>
 <p>"For any of them."</p>
-<p>Tariq pulled his headphones off his neck and turned them over in his hands. "Faris told us to keep the client happy," he said at last. "No paper. That was the instruction. I thought, if I wrote them down somewhere, at least one day somebody might ask."</p>
+<p>Tariq pulled his headphones off his neck and turned them over in his hands. "Faris told us to keep the client happy," he said at last. "Nothing in writing. That was the instruction. I thought, if I wrote them down somewhere, at least one day somebody might ask."</p>
 <p>It was the second time in two days that someone on this project had been waiting to be asked.</p>
-<p>"This list goes to Nadia," said Rami. "The dates, the changes, the hours. Your name isn't on it. If she asks me who said <em>no paper</em>, I'm going to tell her."</p>
+<p>"This list goes to Nadia," said Rami. "The dates, the changes, the hours. Your name isn't on it. If she asks me who said <em>nothing in writing</em>, I'm going to tell her."</p>
 <p>"And me?"</p>
 <p>"You wrote it down, Tariq. That's the only reason we can fix it."</p>
-<figure class="artifact"><img alt="Chart: people or prices?" decoding="async" height="1004" loading="lazy" src="margin-keeper/mk07-artifact-people-or-prices.webp" width="1600"/><figcaption><b>Project artifact: people or prices?.</b> The top bar tells you where the money went. The table on the right tells you why, and the why is what you can change.</figcaption></figure>
+<figure class="artifact"><img alt="Chart: people or prices?" decoding="async" height="1004" loading="lazy" src="margin-keeper/mk07-artifact-people-or-prices.webp" width="1600"/><figcaption><b>Project artifact: people or prices?</b> The top bar tells you where the money went. The table on the right tells you why, and the why is what you can change.</figcaption></figure>
 <h3 class="clinic">KPI clinic: materials variance and the bottom-up EAC</h3>
 <p>The lower block of PM_Resources adds the money side.</p>
 <div class="tw"><table>
@@ -2165,15 +2167,15 @@ D. Absorb them, because they are small  </p>
 <p><strong>2: C.</strong> Get the facts, then use the process. <strong>B</strong> starts a fight before you have an impact assessment. <strong>D</strong> is how it began.</p>
 </details></section><section class="chap"><h2 id="chapter-8">Chapter 8 — Four Futures</h2>
 <p class="tabs"><em>Tab covered: PM_Forecast, sections A and B</em></p>
-<p>At two o'clock on Saturday, Faris walked onto the eleventh floor in a weekend polo shirt. That alone was a warning.</p>
+<p>At two o'clock on Saturday, Faris walked onto the eleventh floor in a freshly pressed white thobe and a red-checked shemagh, on his day off. That alone was a warning.</p>
 <p>"Working hard," he said. It was not a question. He pulled a chair next to Rami's and looked at the screen. "Ah. The new tabs. Good. Show me where the forecast is chosen."</p>
 <p>Rami clicked to <strong>PM_Forecast</strong>. Cell C12, blue on yellow, held a dropdown: <em>Typical (CPI continues)</em>.</p>
-<figure class="scene"><img alt="Faris leans over Rami and points at the screen" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-08.webp" width="1400"/></figure>
+<figure class="scene"><img alt="Faris, in a white thobe and red shemagh, leans over Rami and points at the screen" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-08.webp" width="1400"/></figure>
 <p>"Switch it to the atypical one," Faris said pleasantly. "The licence was a one-off. We agreed."</p>
 <p>"We didn't agree, Faris."</p>
 <p>"Then agree now. I'll see you at nine tomorrow." He tapped the desk twice and left.</p>
-<p>Rami looked at Samer, who had sat through the whole exchange in the corner with a newspaper.</p>
-<p>"Before you decide anything," Samer said, without lowering the paper, "find out what that cell <em>does</em>."</p>
+<p>Rami looked at Samer, who had sat through the whole exchange in the corner, reading the news on his tablet.</p>
+<p>"Before you decide anything," Samer said, without lowering the tablet, "find out what that cell <em>does</em>."</p>
 <h3 class="tab">Inside the tab: PM_Forecast, section A — four ways to forecast</h3>
 <p>Section A puts the four EAC methods side by side, each with its own ETC, VAC, the TCPI needed to hit it, the gross margin it implies and when to use it.</p>
 <div class="tw"><table>
@@ -2338,7 +2340,7 @@ D. Absorb them, because they are small  </p>
 <p><strong>PM:</strong> The team knows it has to work smarter in the second half. <strong>CFO:</strong> Smarter by how much? TCPI − CPI = +0.15. That is not a pep talk, it is 16.5% more output per riyal, starting now. Show me which roles deliver it.</p>
 </blockquote>
 <h3 class="twist">The eighth twist</h3>
-<p>Samer folded the newspaper.</p>
+<p>Samer closed the cover of the tablet.</p>
 <p>"Do the experiment," he said. "Switch C12 to atypical. Watch what moves. Then switch it back."</p>
 <p>Rami switched it. KPI_Hub's EAC tile dropped to SAR 1,222,024. Forecast GM jumped from 21.0% to 23.6%. On FIN_PnL, the margin erosion shrank by 2.6 points. On FIN_KPI_Summary, the percentage-of-completion row changed its wording: <em>"The ledger is 1.8 pts ahead of delivered work because the EAC we report is optimistic. Revenue is being booked before it is earned."</em></p>
 <p>Rami went cold. "It changes the revenue."</p>
@@ -2348,10 +2350,10 @@ D. Absorb them, because they are small  </p>
 <h3 class="twist">What a cell can cost</h3>
 <p>Rami sat with his hand still on the mouse.</p>
 <p>"Did anyone ever ask <em>you</em> to change one?" he said.</p>
-<p>Samer folded the newspaper in half, and then in half again.</p>
+<p>Samer turned the tablet over in his hands, and then over again.</p>
 <p>"Two years ago. A different project, a different cell. A director whose name doesn't matter, because he isn't here any more either. He was charming about it. They usually are."</p>
 <p>"What did you say?"</p>
-<p>"I said the number was the number. That was a Monday." He put the newspaper in the bin. "By Thursday I had no department, and there was no farewell lunch. I'd been wondering whether you knew that part."</p>
+<p>"I said the number was the number. That was a Monday." He put the tablet in his bag. "By Thursday I had no department, and there was no farewell lunch. I'd been wondering whether you knew that part."</p>
 <p>Rami hadn't. Nobody had ever said it. They had only ever said that he left.</p>
 <p>"Do you regret it?"</p>
 <p>"I liked that office," said Samer. "It had a window." He stood up and buttoned his jacket. "No. But I'm not going to tell you it's free. People who tell you that haven't paid."</p>
@@ -2381,7 +2383,7 @@ D. Stop sharing forecasts with the colleague  </p>
 <details class="ans"><summary>Answers, and why the tempting one is wrong</summary>
 <p><strong>1: B.</strong> This is the honest home of the atypical formula: one cause, proven, finished.</p>
 <p><strong>2: C.</strong> Keep the number and keep the relationship. <strong>A</strong> saves neither for long.</p>
-</details></section><section class="chap"><h2 id="chapter-9">Chapter 9 — Days, Not Riyals</h2>
+</details><p class="fn">A <strong>thobe</strong> is a long white robe, everyday wear in Riyadh. The <strong>shemagh</strong> is the red and white checked headdress worn with it, held in place by a black cord called an <strong>agal</strong>.</p></section><section class="chap"><h2 id="chapter-9">Chapter 9 — Days, Not Riyals</h2>
 <p class="tabs"><em>Tab covered: PM_Forecast, sections C, D and E</em></p>
 <p>At 7:30 on Saturday evening, a WhatsApp message arrived from Hessa Al-Dosari, the client's PMO lead.</p>
 <blockquote class="napkin">
@@ -2631,8 +2633,8 @@ D. Stop sharing forecasts with the colleague  </p>
 <p>The PM health rule on PM_Forecast row 62 is stricter in one way and fairer in another than the WPR's RAG. GREEN needs CPI and SPI(t) both at least 0.95 and TCPI at most 1.05. AMBER needs all three within 10%. The WPR says RED (money SPI 0.89). PM health says AMBER (SPI(t) 0.91). Both are honest. They measure lateness differently, and the time-based one is the one that stays honest to the end.</p>
 <h3 class="move">The Counselor's move: concrete over abstract</h3>
 <p>Rami drafted his reply to Hessa three times. Samer crossed out the first two.</p>
-<p>Draft one: <em>"We're broadly on track with some risks to manage."</em> Abstract. Crossed out.</p>
-<p>Draft two: <em>"There may be some slippage, which we're working hard to recover."</em> Defensive. Crossed out.</p>
+<p>Draft one: <em>"We're broadly on track with some risks to manage."</em> Abstract. Deleted.</p>
+<p>Draft two: <em>"There may be some slippage, which we're working hard to recover."</em> Defensive. Deleted.</p>
 <p>Draft three, the one he sent:</p>
 <blockquote class="napkin">
 <p><em>"Hessa – at today's pace the project is 11 days behind its plan, and go-live lands in mid-September, not 20 August. 20 August is achievable on two conditions: a cleansed vendor master by 21 May and one additional developer from 17 May. I will bring both to Sunday's review."</em></p>
@@ -2977,15 +2979,15 @@ D. 28 months  </p>
 <p>"It was never healthy," Samer said quietly. "Look at the budget column."</p>
 <p>As sold, the margin was 26.4%, already below the 30% target. After bench it was 8.7%. The project had been priced thin before a single hour was worked.</p>
 <figure class="artifact"><img alt="Chart: where 1.6 million goes" decoding="async" height="1203" loading="lazy" src="margin-keeper/mk10-artifact-true-margin.webp" width="1600"/><figcaption><b>Project artifact: where 1.6 million goes.</b> Read the bars from left to right and watch the price disappear. The last bar is there. You may have to look twice.</figcaption></figure>
-<h3 class="twist">Three lines in a notebook</h3>
-<p>It was past midnight. He rang Irbid anyway, because his father had never in his life gone to bed before the shop's sums were done.</p>
+<h3>Three lines, every night</h3>
+<p>It was past midnight. He rang Buraydah anyway, because his father had never in his life gone to bed before the shop's sums were done.</p>
 <p>"You asked me what the project earns," said Rami. "At New Year."</p>
 <p>"I did."</p>
 <p>"Twenty-six thousand. On one million six hundred."</p>
 <p>There was a silence, and in it the sound of a glass being set down. "So it's a job, not a business," said Issa Haddad, without any unkindness at all.</p>
 <p>"How did <em>you</em> always know?"</p>
-<p>"I wrote three lines every night. What I sold. What people owed me. What was in the drawer." A page turned. He was probably looking at it right now. "They were never the same, habibi. The year I nearly closed was my best year. I sold to every contractor in the city, and not one of them had paid."</p>
-<p>Rami wrote it on the back of an invoice. <em>Sold. Owed. Drawer.</em> He had no idea yet that he had just prepared for the hardest question of the morning.</p>
+<p>"I wrote three lines every night. What I sold. What people owed me. What was in the till." There was a pause, and a small tap. His granddaughter had put all forty years of it on a phone for him, and he was probably scrolling through it right now. "They were never the same, habibi. The year I nearly closed was my best year. I sold to every contractor in the city, and not one of them had paid."</p>
+<p>Rami typed it at the top of his notes. <em>Sold. Owed. Till.</em> He had no idea yet that he had just prepared for the hardest question of the morning.</p>
 <h3 class="tab">Inside the tab: FIN_PnL, section B — price, rate and breakeven</h3>
 <div class="tw"><table>
 <thead>
@@ -3107,7 +3109,7 @@ D. Nobody, because the baseline changes  </p>
 <p><strong>2: C.</strong> On a fixed price, revenue doesn't move unless a change is approved. The overrun comes out of the seller's margin.</p>
 </details></section><section class="chap"><h2 id="chapter-11">Chapter 11 — Revenue You Haven't Earned</h2>
 <p class="tabs"><em>Tabs covered: FIN_Inputs section 3 (billing plan), FIN_PnL section C (revenue recognition)</em></p>
-<p>Sunday, 8:00 a.m. Nadia Al-Sayegh's office was glass on two sides and books on the other two. She had the workbook open before Rami sat down.</p>
+<p>Sunday, 8:00 a.m. Nadia Al-Sayegh's office was glass on two sides and books on the other two. She wore a black abaya with gold embroidery down the front, and an emerald scarf, and she had the workbook open before Rami sat down.</p>
 <p>"Samer told you," she said. Not a question.</p>
 <p>"That you built the tabs. Yes."</p>
 <p>"Good. Then we can skip the part where you pretend to be surprised." She turned her screen towards him. "First question. What did you set PM_Forecast C12 to?"</p>
@@ -3115,15 +3117,16 @@ D. Nobody, because the baseline changes  </p>
 <p>"Did anyone ask you to change it?"</p>
 <p>Rami held her eyes for three seconds. <em>Silence is an ARC,</em> Samer had said. <em>Use it.</em></p>
 <p>"Yes," he said. "I kept it."</p>
-<p>Nadia nodded once and wrote something on a pad. "Then let's talk about revenue."</p>
+<p>Nadia nodded once and made a note on her tablet. "Then let's talk about revenue."</p>
 <h3>Revenue, billing and cash are three different things</h3>
 <p>Nadia drew three columns on her whiteboard. <strong>Recognised. Billed. Collected.</strong></p>
-<figure class="scene"><img alt="Nadia at the board, testing Rami" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-11.webp" width="1400"/></figure>
-<p><em>What I sold. What people owed me. What was in the drawer.</em></p>
+<figure class="scene"><img alt="Nadia, in a black abaya and emerald scarf, at the board, testing Rami" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-11.webp" width="1400"/></figure>
+<p><em>What I sold. What people owed me. What was in the till.</em></p>
 <p>"My father keeps those," said Rami, before he could stop himself. "He has a hardware shop. Three lines, every night. He says his best year nearly closed him."</p>
 <p>Nadia turned round with the pen still in the air. It was the first time that morning that she had looked at him and not at his numbers.</p>
 <p>"Then your father understands IFRS 15," she said, "better than most of the directors in this building."</p>
 <p>"Project managers think these are one number," she said. "They are three. Revenue is what the accounting standard lets me book. Billing is what the contract lets me invoice. Cash is what the client actually pays. They move on three different clocks."</p>
+<figure class="scene"><img alt="Whiteboard: recognised 826,466, billed 640,000, collected 400,000" decoding="async" height="840" loading="lazy" src="margin-keeper/mk11-sketch-three-columns.webp" width="1400"/></figure>
 <h3 class="tab">Inside the tab: FIN_Inputs, section 3 — the billing plan</h3>
 <p>The contract invoices on milestones. Each billing event is tied to a trigger: contract signature (SIGN), a row on the Milestones tab (M1–M6), or the end of hypercare (HYPER).</p>
 <div class="tw"><table>
@@ -3393,7 +3396,7 @@ D. Nobody, because the baseline changes  </p>
 <blockquote class="quote">
 <p><strong>Nadia:</strong> "What's unbilled?" <strong>Rami:</strong> "SAR 186,466. Twenty-nine days of revenue." <strong>Nadia:</strong> "Why?" <strong>Rami:</strong> "Build and data migration invoices wait for M4 and M3, both forecast for 25 June." <strong>Nadia:</strong> "Onerous?" <strong>Rami:</strong> "No. Another 26.6% overrun before it would be."</p>
 </blockquote>
-<p>No preamble. No "great question". Number, cause, stop. Nadia's pen stopped moving. In her world, that is applause.</p>
+<p>No preamble. No "great question". Number, cause, stop. Nadia's stylus stopped moving. In her world, that is applause.</p>
 <blockquote class="takeaway">
 <p><strong>Takeaway.</strong> Revenue, billing and cash run on different clocks. IFRS 15 cost-to-cost recognition uses POC = AC ÷ EAC, so the EAC you choose sets the revenue you book. With the typical EAC, POC equals EV %; an optimistic EAC books revenue early, and it reverses later. The contract asset is earned-but-unbilled revenue the company finances. The onerous test asks whether a loss must be booked now.</p>
 </blockquote>
@@ -3411,7 +3414,7 @@ D. Move costs to another project  </p>
 <details class="ans"><summary>Answers, and why the tempting one is wrong</summary>
 <p><strong>1: B.</strong> Progress = 300 ÷ 600 = 50%, so revenue is 400. Less 350 billed leaves a contract asset of 50.</p>
 <p><strong>2: C.</strong> Expected losses are recognised when they are expected. <strong>D</strong> isn't an option. It is misconduct.</p>
-</details></section><section class="chap"><h2 id="chapter-12">Chapter 12 — Cash Is a Different Animal</h2>
+</details><p class="fn">An <strong>abaya</strong> is the long, loose robe worn over the clothes, often in black with embroidered edges.</p></section><section class="chap"><h2 id="chapter-12">Chapter 12 — Cash Is a Different Animal</h2>
 <p class="tabs"><em>Tab covered: FIN_Cashflow</em></p>
 <p>"Profit is an opinion," Nadia said. "Cash is a fact."</p>
 <p>It was 8:35. Thirty-five minutes until the steering review. She opened <strong>FIN_Cashflow</strong>, a wide tab with eighteen monthly columns from January 2026 to June 2027.</p>
@@ -3774,7 +3777,7 @@ D. The one with the higher cost  </p>
 <p><strong>2: A.</strong> NPV already accounts for time. Payback matters if cash is tight, but that isn't the question.</p>
 </details></section><section class="chap"><h2 id="chapter-13">Chapter 13 — The Steering Committee</h2>
 <p class="tabs"><em>Tabs covered: PM_KPI_Summary, FIN_KPI_Summary, FIN_PnL section D, FIN_CFO_Review</em></p>
-<p>Nine o'clock. Boardroom 2. Nadia at the head of the table. Faris on her right, jacket on, smiling. Rami on her left. On the screen, Hessa Al-Dosari had joined by video from Al-Noor's offices in Dammam.</p>
+<p>Nine o'clock. Boardroom 2. Nadia at the head of the table. Faris on her right, shemagh perfectly straight, smiling. Rami on her left. On the screen, Hessa Al-Dosari had joined by video from Al-Noor's offices in Dammam.</p>
 <p>Nadia did not open with small talk. She opened the workbook on the big screen, on a tab called <strong>FIN_CFO_Review</strong>, and said: "We'll use the script."</p>
 <p>Faris's smile tightened by a millimetre.</p>
 <figure class="scene"><img alt="The steering committee: Faris, Nadia, Hessa on screen, and Rami" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-13.webp" width="1400"/></figure>
@@ -3873,7 +3876,7 @@ D. The one with the higher cost  </p>
 </blockquote>
 <p>Faris cut in. "The consultants have been dealing with a client who changes requirements weekly—"</p>
 <p>Rami did not defend. He used the sharp concession Samer had taught him. "That's fair. Some of the FC overrun comes from scope churn. That churn has no change requests against it, which is why it lands in our cost variance and not in revenue. Which brings us to the next line."</p>
-<p>He laid a single sheet on the table. Twenty-three lines, with dates.</p>
+<p>He shared a single page to the big screen. Twenty-three lines, with dates.</p>
 <p>Nadia read it.</p>
 <blockquote class="quote">
 <p><strong>CFO:</strong> Can the remaining work still come in on budget? <strong>PM:</strong> Only if every remaining riyal earns 1.09 – TCPI – while we earn 0.93 today. A stretch; the recovery plan has to deliver it. The four forecast methods range from SAR 1,222,024 to SAR 1,339,133. <strong>CFO:</strong> And the real end date? Not the one on the slide. <strong>PM:</strong> Earned schedule puts us 11 days behind and finishing on 05-Oct-26. The milestone plan says 17-Sep-26. I am carrying a 19-day gap between the two – that is what the recovery plan has to close.</p>
@@ -3965,12 +3968,12 @@ D. The one with the higher cost  </p>
 <p>Rami heard Samer's voice: <em>burden shifting. Name the owner of the evidence.</em></p>
 <p>"The reserve covers 0.69 times the overrun," Rami said. "Releasing it leaves a SAR 26,000 shortfall and nothing for the risks that haven't happened yet. The variance comes from functional consultant productivity and unpriced scope churn. The owners of those are our delivery practice and the change-control process. That's where the fix sits."</p>
 <p>The room was quiet. Faris was Head of Delivery. <em>Our delivery practice</em> meant him.</p>
-<p>Nadia picked up the sheet of twenty-three lines and read it to the end.</p>
+<p>Nadia opened the list of twenty-three lines on her own tablet and read it to the end.</p>
 <p>"Twenty-three changes and no change request," she said. "Who decided that?"</p>
 <p>It was the question Rami had promised Tariq he would answer. He opened his mouth to do it.</p>
 <p>"I did," said Faris.</p>
 <p>He wasn't smiling. Without the smile he looked ten years older, and a good deal more like somebody you could work for.</p>
-<p>"In February. They were unhappy with the workshops. I told the team to keep them sweet and skip the paper. I thought it would be three or four." He pushed the sheet back across the table with one finger. "I didn't know there was a list."</p>
+<p>"In February. They were unhappy with the workshops. I told the team to keep them sweet and skip the forms. I thought it would be three or four." He pushed the tablet back across the table with one finger. "I didn't know there was a list."</p>
 <p>Nadia let the silence run for four seconds. Then she read the decision line from the script.</p>
 <blockquote class="quote">
 <p><strong>CFO:</strong> Decision: submit the change request this week; I will report margin at 21.0%, not the 26.4% we sold; and next month I want CPI moving toward 1.09, not a new story.</p>
@@ -4060,7 +4063,7 @@ D. −30,000  </p>
 <p>The phone rang at seven on Monday morning.</p>
 <p>"This is Abdulrahman Al-Qahtani, from Al-Noor," said a dry, unhurried voice. "People call me Abu Fahad. Miss Hessa tells me I own four thousand suppliers. I have worked here for nineteen years, and nobody has told me this before. Come and show me what I own."</p>
 <p>By noon Rami and Lina were on the road to Dammam. She held the laptop on her knees for all four hundred kilometres, as if somebody might take it from her.</p>
-<p>Abu Fahad received them in a back office above the port, in a room where the filing cabinets were older than Lina. He poured tea. He put on his reading glasses. He looked at the first page of duplicates for a long time.</p>
+<p>Abu Fahad received them in a back office above the port, in a room where the furniture was older than Lina. He poured tea. He put on his reading glasses. He looked at the first page of duplicates for a long time.</p>
 <p>"This one is not a duplicate," he said. "Two brothers. They stopped speaking in 2011. Same shop, same tax number, two bank accounts. If you merge them, one of them will come here with a stick."</p>
 <p>Lina wrote it down. Then she looked at the next line, and the next, and Rami saw her understand something.</p>
 <p>"We were going to merge them with a script," she said.</p>
@@ -4075,9 +4078,10 @@ D. −30,000  </p>
 <p><strong>2. Merge, never delete.</strong> Old invoices still need the old number.</p>
 <p><strong>3. Count what is accepted.</strong> Not what is "looked at".</p>
 </blockquote>
+<figure class="scene"><img alt="Three rules written on a wall: one owner per record; merge, never delete; count what is accepted" decoding="async" height="752" loading="lazy" src="margin-keeper/mk13b-sketch-three-rules.webp" width="1400"/></figure>
 <p>"The third one is for me," Rami said.</p>
 <p>"The third one is for everybody," said Lina, going pink.</p>
-<p>There were 1,366 duplicates. In the first three days they closed 86. The line on the wall was almost flat, and at night Rami lay in a hotel by the harbour doing sums he didn't like. On Thursday morning Abu Fahad arrived with four women from Accounts Payable, two boxes of pastries, and the paper files.</p>
+<p>There were 1,366 duplicates. In the first three days they closed 86. The line on the wall was almost flat, and at night Rami lay in a hotel by the harbour doing sums he didn't like. On Thursday morning Abu Fahad arrived with four women from Accounts Payable, two boxes of pastries, and a link to nineteen years of scanned supplier files.</p>
 <p>"You were asking me," he explained. "You should have been asking <em>them</em>."</p>
 <p>They closed 290 that day.</p>
 <figure class="artifact"><img alt="Chart: the burndown on the wall" decoding="async" height="940" loading="lazy" src="margin-keeper/mk13b-artifact-vendor-master.webp" width="1600"/><figcaption><b>Project artifact: the burndown on the wall.</b> The dashed line is the pace they needed. Look at the first three days, then at 14 May, when the people who used the records joined the people who were cleaning them.</figcaption></figure>
@@ -4559,22 +4563,22 @@ D. Hide the discount in the contingency  </p>
 <p>He could fix it. He had already found it. But the fix touched the invoice engine, which meant testing the invoice engine again, and there wasn't a week in the world with that many days in it.</p>
 <h3>The room in Dammam</h3>
 <p>Hessa had asked to do it in person. She stood at the head of the training room with both hands on the table. Behind her, at the test computers, people had stopped typing.</p>
-<figure class="scene"><img alt="Hessa and Rami face each other in a training room" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-15.webp" width="1400"/></figure>
-<p>"My chairman has invited the ministry," she said. "Do you understand? There are printed cards. Three scenarios of the seven are <em>cosmetic</em>, you said so yourself. We go live on the twentieth and we fix the rest in September. Every system in the world does this."</p>
+<figure class="scene"><img alt="Hessa and Rami face each other in a training room, a tablet between them" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-15.webp" width="1400"/></figure>
+<p>"My chairman has invited the ministry," she said. "Do you understand? The invitations have gone out. Three scenarios of the seven are <em>cosmetic</em>, you said so yourself. We go live on the twentieth and we fix the rest in September. Every system in the world does this."</p>
 <p>It was a good argument. It was nearly his own voice, from January.</p>
 <p>"In June," said Rami, "you and I wrote down what had to be true. You signed it. So did I."</p>
-<p>He put the sheet in front of her and didn't add anything.</p>
+<p>He put the tablet in front of her, with that page open, and didn't add anything.</p>
 <figure class="artifact"><img alt="Chart: go or no-go" decoding="async" height="1098" loading="lazy" src="margin-keeper/mk15-artifact-go-no-go.webp" width="1600"/><figcaption><b>Project artifact: go or no-go.</b> The third column is the truth on 13 August. Notice when the first column was written, and by whom.</figcaption></figure>
-<p>She didn't look at it. "In June I wasn't standing in front of printed cards."</p>
+<p>She didn't look at it. "In June I hadn't sent the invitations."</p>
 <p>"No. That's why we did it in June."</p>
 <p>Nobody at the computers was even pretending to work now. In the back row sat Faris, who had come to see Hessa about the sister company. Rami had spent a year learning to read that face, and for once he couldn't.</p>
 <p>"If I hold the date," he said, "the first customer who returns a discounted pallet on the twentieth gets a wrong tax document with your name on it. You'll hear about it from the tax authority before you hear about it from me. If I move it two weeks, you'll have one bad phone call. I'm offering you the phone call."</p>
 <p>"It isn't <em>one</em> phone call."</p>
 <p>"Then let me make some of them," said Faris.</p>
 <p>Everyone turned round.</p>
-<p>"I sold you the twentieth," he told Hessa, getting up. He looked uncomfortable, like a man wearing somebody else's jacket. "I sold it before anybody had opened a system. So I'll ring your chairman, and I'll say that. It has the advantage of being true, and I'm told that's quicker."</p>
-<p>Hessa looked from one of them to the other. Then, finally, she looked at the sheet.</p>
-<p>"The third," she said. "Of September. And Rami. If you come to me on the first with another piece of paper—"</p>
+<p>"I sold you the twentieth," he told Hessa, getting up. He looked uncomfortable, like a man wearing somebody else's thobe. "I sold it before anybody had opened a system. So I'll ring your chairman, and I'll say that. It has the advantage of being true, and I'm told that's quicker."</p>
+<p>Hessa looked from one of them to the other. Then, finally, she looked at the page.</p>
+<p>"The third," she said. "Of September. And Rami. If you come to me on the first with another one of your lists—"</p>
 <p>"You'll have it on the twenty-seventh of August," he said, "whichever way it reads."</p>
 <h3>What two weeks cost</h3>
 <p>On the train back he did the sum, because Nadia would ask.</p>
@@ -4591,8 +4595,8 @@ D. Hide the discount in the contingency  </p>
 <p>"VAT's right," said Tariq. Then, louder, as if he hadn't believed himself: "It's <em>right</em>."</p>
 <figure class="scene"><img alt="The team on go-live morning in front of a green screen" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-15b.webp" width="1400"/></figure>
 <p>Lina put both hands over her face. Tariq was laughing and wiping his eyes with his sleeve and telling everybody it was dust. Hessa stood a little apart in the green light from the wall. It was the first time Rami had seen her with nothing in her hands.</p>
-<p>"My chairman says the cards had to be printed again," she told him. "He says the new date looks better on them."</p>
-<p>He wanted to say something the Counselor would have approved of, short, with a noun in it. What came out was, "Thank you for looking at the sheet."</p>
+<p>"My chairman says the invitations had to go out twice," she told him. "He says the new date looks better on them."</p>
+<p>He wanted to say something the Counselor would have approved of, short, with a noun in it. What came out was, "Thank you for looking at the page."</p>
 <p>"Thank you," said Hessa, "for not looking away."</p>
 <h3 class="clinic">KPI clinic: the last SPI lies</h3>
 <p>A week later Rami ran the final report and laughed out loud.</p>
@@ -4638,10 +4642,10 @@ D. Hide the discount in the contingency  </p>
 </tr>
 </tbody>
 </table></div>
-<p>He looked at the last line for a while. In May he had needed 1.09. The team had been efficient, and careful, and better than before, and it had moved the number from 0.93 to 0.94. It was exactly what the typical forecast had said would happen, on a Saturday, while a man in a polo shirt asked him to choose a nicer one.</p>
+<p>He looked at the last line for a while. In May he had needed 1.09. The team had been efficient, and careful, and better than before, and it had moved the number from 0.93 to 0.94. It was exactly what the typical forecast had said would happen, on a Saturday, while a man in a freshly pressed thobe asked him to choose a nicer one.</p>
 <h3 class="move">The Counselor's move: use the promise you made when you were calm</h3>
 <p>"What did you say to her?" Samer asked that evening.</p>
-<p>"Almost nothing. I gave her a sheet of paper from June."</p>
+<p>"Almost nothing. I gave her a page from June."</p>
 <p>"That is the whole lesson. Under pressure, everybody negotiates with the person in front of them. Let them negotiate with themselves instead, two months younger and not tired yet." He was quiet for a moment. "You could have won that argument in August. You won it in June. It's cheaper there."</p>
 <blockquote class="takeaway">
 <p><strong>Takeaway.</strong> Agree on go/no-go criteria early, in writing, with an owner for each line, and then let the criteria speak. Compare the cost of conformance with the cost of poor quality before calling a delay expensive. And don't trust SPI at the end of a project. It forgives everybody.</p>
@@ -4677,8 +4681,9 @@ D. Business lost after a failed launch  </p>
 </blockquote>
 <figure class="scene"><img alt="Rami tapes a second napkin to his monitor beside Lina, with Samer in the doorway" decoding="async" height="788" loading="lazy" src="margin-keeper/mk-scene-16.webp" width="1400"/></figure>
 <p>Lina read it over his shoulder. She had brought two coffees, and she was laughing at him, out loud, in the middle of the office. Nobody who had met her in March would have known the voice.</p>
-<p>Samer had come up to return a visitor's pass. He stood in the doorway for a moment with his coat over his arm, looking at the two napkins. Then he went down to the lobby without saying goodbye, because he had never been any good at that part.</p>
-<p>At six that evening Rami took a photograph of a page and sent it to Irbid. It had three lines on it. <em>Sold. Owed. Drawer.</em></p>
+<p>Samer had come up to return a visitor's pass. He stood in the doorway for a moment with his jacket over his arm, looking at the two napkins. Then he went down to the lobby without saying goodbye, because he had never been any good at that part.</p>
+<figure class="scene"><img alt="Two napkins taped side by side with the two rules of the story" decoding="async" height="840" loading="lazy" src="margin-keeper/mk16-sketch-two-napkins.webp" width="1400"/></figure>
+<p>At six that evening Rami opened his notes and sent one of them to Buraydah. It had three lines on it. <em>Sold. Owed. Till.</em></p>
 <p>His father rang back at once. "The second one is too high," he said. "Who hasn't paid you?"</p>
 <p>It was not his line either. He had taken it from the workbook.</p></section><section class="chap"><h2 id="appendix-a">Appendix A — The KPI glossary</h2>
 <p>Every KPI in the workbook, with its formula, its value on 7 May 2026 and where it lives.</p>
@@ -5424,7 +5429,7 @@ D. Business lost after a failed launch  </p>
 </table></div></section>
 </main>
 </div>
-<div class="end"><span>The Margin Keeper · fiction by Samer Sammour · example data only</span><a href="index.html">Back to the home page</a></div>
+<div class="end"><span>The Margin Keeper · fiction by Samer Sammour · example data only</span><a href="principle-zero.html">Next story: Principle Zero, Chapter 1</a><a href="before-you-discount.html">Before you discount</a><a href="index.html">Back to the home page</a></div>
 </div>
 <script>
 (function(){
